@@ -1293,7 +1293,7 @@ def build_system(
         if re.match(r"\s*(since|because|given that|given|assuming|as)\b", low):
             return None
         # (b) Several requests in one sentence ("... and also ...") are not answered by the
-        #     first keyword alone; they go to the LLM supervisor (a splitter is added later).
+        #     first keyword alone; they go to the LLM supervisor.
         if re.search(r"\band also\b|\balso\b", low):
             return None
         if "validate" in low and "graph" in low:
