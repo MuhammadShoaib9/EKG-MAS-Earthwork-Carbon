@@ -1,0 +1,194 @@
+{
+  "run_id": "588298b4",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q28",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:15:42+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total fuel consumption for the internal scraper hauling is 1.08 liters. There is no data available for borrow hauling in the model.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "list_ifc_entities",
+    "list_ifc_entities",
+    "get_ifc_entity_properties",
+    "calculate_transport_formula"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "list_ifc_entities",
+      "list_ifc_entities",
+      "get_ifc_entity_properties",
+      "calculate_transport_formula"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0031,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "'borrow'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0024,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "'scraper'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0037,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21253",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_formula",
+        "args": [
+          "'[{\"volume_loose_m3\": 18.0, \"round_trip_m\": 1000, \"capacity_m3\": 18.0, \"fuel_rat",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 6,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\",\"name_contains\":\"borrow\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\",\"name_contains\":\"scraper\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21253}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"volume_loose_m3\\\": 18.0, \\\"round_trip_m\\\": 1000, \\\"capacity_m3\\\": 18.0, \\\"fuel_rate_L_per_h\\\": 40.0, \\\"load_factor_loaded\\\": 0.4, \\\"load_factor_empty\\\": 0.75, \\\"speed_loaded_mps\\\": 4.0, \\\"speed_empty_mps\\\": 8.0}]\"}"
+          }
+        ],
+        "input_tokens": 12318,
+        "output_tokens": 339,
+        "total_tokens": 12657,
+        "requests": 6,
+        "model_returned": null,
+        "response_ids": [
+          "resp_02ea32d85eaec066006afd185f39b487d0bec532efc1b190aa",
+          "resp_02ea32d85eaec066006afd186103e487d08dddc3a41f4ce23a",
+          "resp_02ea32d85eaec066006afd186298ac87d0b2bba21f6d76bab0",
+          "resp_02ea32d85eaec066006afd18655e7887d0a276259a19389d8a",
+          "resp_02ea32d85eaec066006afd1867ff3887d08a5d73a8b758433a",
+          "resp_02ea32d85eaec066006afd186a3e9887d0975a29f508980610"
+        ],
+        "request_ids": [
+          "req_8af30aee9d0847e797e390c546d0ab09",
+          "req_c6629aee6477459997de27bbdd6f1449",
+          "req_40b255fb43214aaabce8efdfc317aa31",
+          "req_47af93f6f545473fbe199521de3f783f",
+          "req_ac42af01c9d64106aaddb8b658d61cf9",
+          "req_2451d37d50ac46a0a533bfa262b9bb67"
+        ],
+        "request_seconds": [
+          1.7004,
+          1.6235,
+          2.7384,
+          2.6658,
+          2.2398,
+          1.9501
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 12.9455,
+  "non_db_s": 12.9455,
+  "ended": "2026-11-18T03:15:55+00:00"
+}

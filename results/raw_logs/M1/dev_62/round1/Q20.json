@@ -1,0 +1,166 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q20",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "For each roadpart, show the CO₂ contribution from all three stages side by side.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:53+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"roadpart_stage_breakdown\",\n  \"rows\": [\n    {\n      \"RoadPart\": \"RP_0250_0300\",\n      \"TransportFuel_L\": 753.47,\n      \"TransportCO2_kg\": 1959.03,\n      \"CompactionFuel_L\": 93.33,\n      \"CompactionCO2_kg\": 242.65,\n      \"ExcavationFuel_L\": 0.0,\n      \"ExcavationCO2_kg\": 0.0,\n      \"TotalCO2_kg\": 2201.68,\n      \"TotalFuel_L\": 846.8\n    },\n    {\n      \"RoadPart\": \"RP_0300_0350\",\n      \"TransportFuel_L\": 660.3,\n      \"TransportCO2_kg\": 1716.78,\n      \"CompactionFuel_L\": 81.77,\n      \"CompactionCO2_kg\": 212.59,\n      \"ExcavationFuel_L\": 0.0,\n      \"ExcavationCO2_kg\": 0.0,\n      \"TotalCO2_kg\": 1929.38,\n      \"TotalFuel_L\": 742.07\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"TransportFuel_L\": 301.2,\n      \"TransportCO2_kg\": 783.13,\n      \"CompactionFuel_L\": 88.09,\n      \"CompactionCO2_kg\": 229.04,\n      \"ExcavationFuel_L\": 0.01,\n      \"ExcavationCO2_kg\": 0.03,\n      \"TotalCO2_kg\": 1012.2,\n      \"TotalFuel_L\": 389.31\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"TransportFuel_L\": 200.81,\n      \"TransportCO2_kg\": 522.11,\n      \"CompactionFuel_L\": 26.13,\n      \"CompactionCO2_kg\": 67.95,\n      \"ExcavationFuel_L\": 1.89,\n      \"ExcavationCO2_kg\": 4.91,\n      \"TotalCO2_kg\": 594.97,\n      \"TotalFuel_L\": 228.83\n    },\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"TransportFuel_L\": 0.7,\n      \"TransportCO2_kg\": 1.82,\n      \"CompactionFuel_L\": 2.63,\n      \"CompactionCO2_kg\": 6.83,\n      \"ExcavationFuel_L\": 136.69,\n      \"ExcavationCO2_kg\": 355.4,\n      \"TotalCO2_kg\": 364.05,\n      \"TotalFuel_L\": 140.02\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"TransportFuel_L\": 47.18,\n      \"TransportCO2_kg\": 122.68,\n      \"CompactionFuel_L\": 40.53,\n      \"CompactionCO2_kg\": 105.38,\n      \"ExcavationFuel_L\": 1.74,\n      \"ExcavationCO2_kg\": 4.52,\n      \"TotalCO2_kg\": 232.58,\n      \"TotalFuel_L\": 89.45\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"TransportFuel_L\": 0.43,\n      \"TransportCO2_kg\": 1.12,\n      \"CompactionFuel_L\": 1.75,\n      \"CompactionCO2_kg\": 4.54,\n      \"ExcavationFuel_L\": 83.18,\n      \"ExcavationCO2_kg\": 216.28,\n      \"TotalCO2_kg\": 221.94,\n      \"TotalFuel_L\": 85.36\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"TransportFuel_L\": 4.37,\n      \"TransportCO2_kg\": 11.35,\n      \"CompactionFuel_L\": 13.14,\n      \"CompactionCO2_kg\": 34.18,\n      \"ExcavationFuel_L\": 20.66,\n      \"ExcavationCO2_kg\": 53.72,\n      \"TotalCO2_kg\": 99.26,\n      \"TotalFuel_L\": 38.18\n    }\n  ]\n}",
+  "structured_output": {
+    "type": "roadpart_stage_breakdown",
+    "rows": [
+      {
+        "RoadPart": "RP_0250_0300",
+        "TransportFuel_L": 753.47,
+        "TransportCO2_kg": 1959.03,
+        "CompactionFuel_L": 93.33,
+        "CompactionCO2_kg": 242.65,
+        "ExcavationFuel_L": 0.0,
+        "ExcavationCO2_kg": 0.0,
+        "TotalCO2_kg": 2201.68,
+        "TotalFuel_L": 846.8
+      },
+      {
+        "RoadPart": "RP_0300_0350",
+        "TransportFuel_L": 660.3,
+        "TransportCO2_kg": 1716.78,
+        "CompactionFuel_L": 81.77,
+        "CompactionCO2_kg": 212.59,
+        "ExcavationFuel_L": 0.0,
+        "ExcavationCO2_kg": 0.0,
+        "TotalCO2_kg": 1929.38,
+        "TotalFuel_L": 742.07
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "TransportFuel_L": 301.2,
+        "TransportCO2_kg": 783.13,
+        "CompactionFuel_L": 88.09,
+        "CompactionCO2_kg": 229.04,
+        "ExcavationFuel_L": 0.01,
+        "ExcavationCO2_kg": 0.03,
+        "TotalCO2_kg": 1012.2,
+        "TotalFuel_L": 389.31
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "TransportFuel_L": 200.81,
+        "TransportCO2_kg": 522.11,
+        "CompactionFuel_L": 26.13,
+        "CompactionCO2_kg": 67.95,
+        "ExcavationFuel_L": 1.89,
+        "ExcavationCO2_kg": 4.91,
+        "TotalCO2_kg": 594.97,
+        "TotalFuel_L": 228.83
+      },
+      {
+        "RoadPart": "RP_0000_0050",
+        "TransportFuel_L": 0.7,
+        "TransportCO2_kg": 1.82,
+        "CompactionFuel_L": 2.63,
+        "CompactionCO2_kg": 6.83,
+        "ExcavationFuel_L": 136.69,
+        "ExcavationCO2_kg": 355.4,
+        "TotalCO2_kg": 364.05,
+        "TotalFuel_L": 140.02
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "TransportFuel_L": 47.18,
+        "TransportCO2_kg": 122.68,
+        "CompactionFuel_L": 40.53,
+        "CompactionCO2_kg": 105.38,
+        "ExcavationFuel_L": 1.74,
+        "ExcavationCO2_kg": 4.52,
+        "TotalCO2_kg": 232.58,
+        "TotalFuel_L": 89.45
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "TransportFuel_L": 0.43,
+        "TransportCO2_kg": 1.12,
+        "CompactionFuel_L": 1.75,
+        "CompactionCO2_kg": 4.54,
+        "ExcavationFuel_L": 83.18,
+        "ExcavationCO2_kg": 216.28,
+        "TotalCO2_kg": 221.94,
+        "TotalFuel_L": 85.36
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "TransportFuel_L": 4.37,
+        "TransportCO2_kg": 11.35,
+        "CompactionFuel_L": 13.14,
+        "CompactionCO2_kg": 34.18,
+        "ExcavationFuel_L": 20.66,
+        "ExcavationCO2_kg": 53.72,
+        "TotalCO2_kg": 99.26,
+        "TotalFuel_L": 38.18
+      }
+    ]
+  },
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "rank_roadparts"
+  ],
+  "trace": {
+    "query": "For each roadpart, show the CO₂ contribution from all three stages side by side.",
+    "detected_intents": [
+      "ranking"
+    ],
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "rank_roadparts"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "For each roadpart, show the CO₂ contribution from all three stages side by side.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "roadpart_stage_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.2424,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.2186877999920398,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.2187,
+  "max_turns_reached": false,
+  "latency_s": 0.2427,
+  "non_db_s": 0.024,
+  "ended": "2026-11-18T02:57:53+00:00"
+}

@@ -1,0 +1,195 @@
+{
+  "run_id": "d59e593b",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q61",
+  "category": "Robustness Queries",
+  "query": "What is the excavation fuel consumption for RP_0250_0300?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:22:57+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The excavation task for RP_0250_0300 is not active, and the target cut volume is 0.0 m³. Therefore, there is no fuel consumption for this task.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "ExcavationAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "list_ifc_entities",
+    "get_ifc_entity_properties",
+    "get_related",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties"
+  ],
+  "trace": {
+    "routed_agents": [
+      "ExcavationAgent"
+    ],
+    "functions_called": [
+      "list_ifc_entities",
+      "get_ifc_entity_properties",
+      "get_related",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": true
+    },
+    "parts": [
+      {
+        "text": "What is the excavation fuel consumption for RP_0250_0300?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcTask'",
+          "'EXC_RP_0250_0300'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0034,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21823",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "21823"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "20772",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21578",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 5,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"name_contains\":\"EXC_RP_0250_0300\"}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21823}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":21823}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21578}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":20772}"
+          }
+        ],
+        "input_tokens": 15496,
+        "output_tokens": 197,
+        "total_tokens": 15693,
+        "requests": 5,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0075f8d13e7f7fb6006afd5251965887d0880de1b6146f2ad2",
+          "resp_0075f8d13e7f7fb6006afd525340f487d08e621f7c374d4f67",
+          "resp_0075f8d13e7f7fb6006afd5254f37c87d0a469327b2dc68f4b",
+          "resp_0075f8d13e7f7fb6006afd5256f35c87d0b0f661516fdde890",
+          "resp_0075f8d13e7f7fb6006afd525941a087d081e7041e55e1f763"
+        ],
+        "request_ids": [
+          "req_d9367c203f9e42d2824fb6d5ccfe938f",
+          "req_4051478e203f4399af3b8e2ab042e1a2",
+          "req_d0dd59d8632f4ffbaa2d841b692130d7",
+          "req_5206f8e98e3642f3ac6eebe86462ac6e",
+          "req_56da47cdbd624d8e88f6bde228e3a748"
+        ],
+        "request_seconds": [
+          1.6521,
+          1.7121,
+          1.9749,
+          2.2914,
+          1.8184
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 9.4686,
+  "non_db_s": 9.4686,
+  "ended": "2026-11-18T07:23:06+00:00"
+}

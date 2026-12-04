@@ -1,0 +1,117 @@
+{
+  "run_id": "2ade2f16",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q50",
+  "category": "Compound Queries",
+  "query": "What is the total transport CO2, and also the total compaction CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:31:43+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total transport CO2 is 5.118 tonnes, and the total compaction CO2 is 0.9032 tonnes.",
+  "structured_output": {
+    "raw_text": "The total transport CO2 is 5.118 tonnes, and the total compaction CO2 is 0.9032 tonnes."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total transport CO2, and also the total compaction CO2?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "What is the total transport CO2, and also the total compaction CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0147,
+        "depth": 1
+      },
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0162,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.020174800039967522,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          },
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 2530,
+        "output_tokens": 81,
+        "total_tokens": 2611,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_091bb1636b93a662006afd545fef7487d0af8d1d2b26532feb",
+          "resp_091bb1636b93a662006afd5461888487d0bf157808cccdb844"
+        ],
+        "request_ids": [
+          "req_218949aa88b5444eb13691114a487568",
+          "req_d2664598511c4a90991fb601f03a4bb9"
+        ],
+        "request_seconds": [
+          1.6432,
+          1.8648
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0202,
+  "max_turns_reached": false,
+  "latency_s": 3.5284,
+  "non_db_s": 3.5082,
+  "ended": "2026-11-18T07:31:47+00:00"
+}

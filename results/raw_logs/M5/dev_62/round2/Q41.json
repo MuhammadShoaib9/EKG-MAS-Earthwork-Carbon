@@ -1,0 +1,82 @@
+{
+  "run_id": "43caa9e6",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q41",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:43:25+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To rank the transport parameters by their CO₂ impact at a uniform ±10% perturbation, we need to calculate the CO₂ emissions for each transport task and then determine the effect of a ±10% change in each parameter. The parameters involved in transport CO₂ emissions are:\n\n1. Transport volume (loose)\n2. Carrying capacity\n3. Round trip distance\n4. Speed (loaded and empty)\n5. Load factor (loaded and empty)\n6. Fuel consumption rate\n\n### Steps:\n\n1. **Calculate Base CO₂ Emissions for Each Task:**\n\n   For each transport task, calculate the base CO₂ emissions using the given equations.\n\n2. **Perturb Each Parameter by ±10%:**\n\n   For each parameter, calculate the CO₂ emissions with a +10% and -10% change.\n\n3. **Calculate the Percent Change in CO₂ Emissions:**\n\n   Use the formula for percent change: \n   \\[\n   \\text{Percent Change} = 100 \\times \\frac{\\text{new CO₂} - \\text{base CO₂}}{\\text{base CO₂}}\n   \\]\n\n4. **Rank the Parameters:**\n\n   Rank the parameters based on the absolute value of the percent change in CO₂ emissions.\n\n### Example Calculation for One Task:\n\n#### Task: TT_INTERNAL_RP_0350_0395p24\n\n- **Base Calculation:**\n  - Transport Volume (Loose): 99.264 m³\n  - Carrying Capacity: 18.0 m³\n  - Round Trip Distance: 45.24 m\n  - Speed Loaded: 4.0 m/s\n  - Speed Empty: 8.0 m/s\n  - Load Factor Loaded: 0.4\n  - Load Factor Empty: 0.75\n  - Fuel Consumption Rate: 40.0 L/h\n\n- **Base CO₂ Calculation:**\n  - Trips \\( N = \\lceil \\frac{99.264}{18.0} \\rceil = 6 \\)\n  - One-way Distance \\( D = \\frac{45.24}{2} = 22.62 \\) m\n  - \\( t_{\\text{loaded}} = \\frac{22.62}{4.0 \\times 3600} \\) hours\n  - \\( t_{\\text{empty}} = \\frac{22.62}{8.0 \\times 3600} \\) hours\n  - Fuel \\( F = 6 \\times 40.0 \\times (0.4 \\times t_{\\text{loaded}} + 0.75 \\times t_{\\text{empty}}) \\)\n  - CO₂ = \\( F \\times 2.6 \\)\n\n- **Perturbation:**\n  - Calculate CO₂ for each parameter with ±10% change.\n  - Compute percent change for each perturbation.\n\n### Repeat for All Tasks:\n\nPerform the above calculations for each transport task and rank the parameters based on the absolute percent change in CO₂ emissions.\n\n### Conclusion:\n\nThe parameter with the highest absolute percent change in CO₂ emissions will have the greatest impact when perturbed by ±10%.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18763,
+        "output_tokens": 654,
+        "total_tokens": 19417,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0595d467037f7ea6006afd571df15087d0bbdfc6103d906e27"
+        ],
+        "request_ids": [
+          "req_92335a8601194f5686202ff9872a485b"
+        ],
+        "request_seconds": [
+          7.4036
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 7.4059,
+  "non_db_s": 7.4059,
+  "ended": "2026-11-18T07:43:33+00:00"
+}

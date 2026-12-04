@@ -1,0 +1,125 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q55",
+  "category": "Compound Queries",
+  "query": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance is cut by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:27:52+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total transport CO2 is 5.118 tonnes. \n\nFor the compaction and excavation CO2, as well as the impact of a 10% reduction in haul distance, I don't have the capability to calculate those directly. You might need to consult specific models or experts in those areas for detailed analysis.",
+  "structured_output": {
+    "raw_text": "The total transport CO2 is 5.118 tonnes. \n\nFor the compaction and excavation CO2, as well as the impact of a 10% reduction in haul distance, I don't have the capability to calculate those directly. You might need to consult specific models or experts in those areas for detailed analysis."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance is cut by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0192,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_mode'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0194,
+        "depth": 1
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.018387399992207065,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_mode\"}"
+          }
+        ],
+        "input_tokens": 1445,
+        "output_tokens": 176,
+        "total_tokens": 1621,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_04f5427875793e52006afd5378d76887d096f49edde96612ad",
+          "resp_04f5427875793e52006afd537acb2c87d0a3e3f11eecd63c35",
+          "resp_04f5427875793e52006afd537cfc9887d09f0de0123c56ccc4"
+        ],
+        "request_ids": [
+          "req_58984597cbb44ff2b8d35866e1d8fe05",
+          "req_420f6f238690439a9b9eec3ddfa99544",
+          "req_5c572ed5942a47138db003797c2c7f59"
+        ],
+        "request_seconds": [
+          1.9717,
+          2.1697,
+          1.9567
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0184,
+  "max_turns_reached": false,
+  "latency_s": 6.1252,
+  "non_db_s": 6.1068,
+  "ended": "2026-11-18T07:27:58+00:00"
+}

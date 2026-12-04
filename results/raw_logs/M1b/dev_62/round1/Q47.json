@@ -1,0 +1,125 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q47",
+  "category": "Project-Level Aggregate Queries",
+  "query": "How many litres of diesel do the compactors burn in total?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:03:34+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The compactors burn a total of 347.37 litres of diesel.",
+  "structured_output": {
+    "raw_text": "The compactors burn a total of 347.37 litres of diesel."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How many litres of diesel do the compactors burn in total?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "How many litres of diesel do the compactors burn in total?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0062,
+        "depth": 0
+      },
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0129,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.014764400024432689,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1864,
+        "output_tokens": 63,
+        "total_tokens": 1927,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0cc2c8b3296d0431006afd1586bf1487d09bb20c85740a05d4",
+          "resp_0cc2c8b3296d0431006afd15883ad487d0890846f9d8ecb1d7",
+          "resp_0cc2c8b3296d0431006afd1589af3087d0945f85a5ec432847",
+          "resp_0cc2c8b3296d0431006afd158ae94087d0b5f06f3c52b198f9"
+        ],
+        "request_ids": [
+          "req_e7903a9c37fa41a69edae1260c0bb8ed",
+          "req_2d49f3bc1dbd4d10bcd7bce33a9e8eb6",
+          "req_b4a8e4f92f864ffe870377e778032516",
+          "req_b00d9c5214ce405fbcfdaf683cc86240"
+        ],
+        "request_seconds": [
+          1.433,
+          1.4589,
+          1.2202,
+          1.4951
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0148,
+  "max_turns_reached": false,
+  "latency_s": 5.6397,
+  "non_db_s": 5.6249,
+  "ended": "2026-11-18T03:03:40+00:00"
+}

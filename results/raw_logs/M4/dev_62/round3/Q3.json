@@ -1,0 +1,99 @@
+{
+  "run_id": "e4c95d04",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q3",
+  "category": "Project-Level Aggregate Queries",
+  "query": "How many litres of diesel does the whole project burn?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:02:52+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The entire project burns a total of 2560.02 litres of diesel.",
+  "structured_output": {
+    "raw_text": "The entire project burns a total of 2560.02 litres of diesel."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How many litres of diesel does the whole project burn?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "How many litres of diesel does the whole project burn?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0295,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.013199400040321052,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "get_project_total_co2",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 2529,
+        "output_tokens": 32,
+        "total_tokens": 2561,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0d737b004d183f99006afd69bc92b487d0b242e9cdc403b107",
+          "resp_0d737b004d183f99006afd69be1f8c87d0a670cadb9d77924b"
+        ],
+        "request_ids": [
+          "req_f239bdac41cb4f3b8538a2cc39ee80e4",
+          "req_6765321d2fee43e39582adb52535c404"
+        ],
+        "request_seconds": [
+          1.5206,
+          1.702
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0132,
+  "max_turns_reached": false,
+  "latency_s": 3.2608,
+  "non_db_s": 3.2476,
+  "ended": "2026-11-18T09:02:55+00:00"
+}

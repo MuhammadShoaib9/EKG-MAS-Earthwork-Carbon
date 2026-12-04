@@ -1,0 +1,110 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q17",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "For excavation, show fuel split into idle, move, and work modes.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:59:43+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here's the fuel split for excavation:\n\n- **Idle Mode:**\n  - Fuel: 14.45 L\n  - CO2: 37.57 kg\n\n- **Move Mode:**\n  - Fuel: 21.67 L\n  - CO2: 56.35 kg\n\n- **Work Mode:**\n  - Fuel: 208.05 L\n  - CO2: 540.94 kg\n\nTotal fuel used is 244.17 L, resulting in 634.85 kg of CO2 emissions.",
+  "structured_output": {
+    "raw_text": "Here's the fuel split for excavation:\n\n- **Idle Mode:**\n  - Fuel: 14.45 L\n  - CO2: 37.57 kg\n\n- **Move Mode:**\n  - Fuel: 21.67 L\n  - CO2: 56.35 kg\n\n- **Work Mode:**\n  - Fuel: 208.05 L\n  - CO2: 540.94 kg\n\nTotal fuel used is 244.17 L, resulting in 634.85 kg of CO2 emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "For excavation, show fuel split into idle, move, and work modes.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "For excavation, show fuel split into idle, move, and work modes.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'by_mode'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0206,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.01162480001221411,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"by_mode\"}"
+          }
+        ],
+        "input_tokens": 1239,
+        "output_tokens": 147,
+        "total_tokens": 1386,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0590eee87d119765006afd22af6bd087d0a9f0a8129e9ef4c2",
+          "resp_0590eee87d119765006afd22b0baec87d08c42440a08d85dcc",
+          "resp_0590eee87d119765006afd22b2188887d0af1e3f4dc14d6e27"
+        ],
+        "request_ids": [
+          "req_4fecbe2f400c4aa384054f9995a10013",
+          "req_92986e28da584a4ba98ec05a98bcd00b",
+          "req_7d94f2befd8d4d0b9817773ddbdedfd8"
+        ],
+        "request_seconds": [
+          1.3298,
+          1.3428,
+          1.6811
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0116,
+  "max_turns_reached": false,
+  "latency_s": 4.383,
+  "non_db_s": 4.3714,
+  "ended": "2026-11-18T03:59:47+00:00"
+}

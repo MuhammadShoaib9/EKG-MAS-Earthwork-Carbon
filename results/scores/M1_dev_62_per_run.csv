@@ -1,0 +1,187 @@
+﻿config,queryset,round,qid,category,type,kind,fields_total,fields_matched,agreement,exact,status_strict,status_lenient,premise_value_ok,mape_pct,mae,success,override,routing_path,n_parts,split_ok,fallback_llm,error,max_turns,output_limit,latency_s,cypher_s,non_db_s
+M1,dev_62,1,Q1,Project-Level Aggregate Queries,normal,numeric,2,2,1.0,1,,,,0.0003,0.0006,1,,router,1,,0,,0,0,6.936,6.909,0.027
+M1,dev_62,1,Q10,Project-Level Aggregate Queries,normal,numeric,3,3,1.0,1,,,,0.0005,0.0037,1,,router,1,,0,,0,0,0.063,0.0474,0.0156
+M1,dev_62,1,Q11,Disaggregated Breakdown Queries,normal,numeric,24,24,1.0,1,,,,0.0253,0.0023,1,,router,1,,0,,0,0,0.0255,0.0165,0.009
+M1,dev_62,1,Q12,Disaggregated Breakdown Queries,normal,numeric,30,30,1.0,1,,,,0.0601,0.0023,1,,router,1,,0,,0,0,0.0202,0.0135,0.0067
+M1,dev_62,1,Q13,Disaggregated Breakdown Queries,normal,numeric,24,24,1.0,1,,,,0.0267,0.0032,1,,router,1,,0,,0,0,0.0194,0.0131,0.0063
+M1,dev_62,1,Q14,Disaggregated Breakdown Queries,normal,numeric,42,42,1.0,1,,,,0.2049,0.0025,1,,router,1,,0,,0,0,0.0184,0.0128,0.0056
+M1,dev_62,1,Q15,Disaggregated Breakdown Queries,normal,numeric,18,18,1.0,1,,,,2.6661,0.0031,1,,router,1,,0,,0,0,0.0204,0.0127,0.0077
+M1,dev_62,1,Q16,Disaggregated Breakdown Queries,normal,numeric,18,18,1.0,1,,,,2.6661,0.0031,1,,router,1,,0,,0,0,0.0194,0.0119,0.0075
+M1,dev_62,1,Q17,Disaggregated Breakdown Queries,normal,numeric,6,6,1.0,1,,,,0.0069,0.0026,1,,router,1,,0,,0,0,0.0214,0.015,0.0064
+M1,dev_62,1,Q18,Disaggregated Breakdown Queries,normal,numeric,30,30,1.0,1,,,,0.0601,0.0023,1,,router,1,,0,,0,0,0.0213,0.0143,0.007
+M1,dev_62,1,Q19,Disaggregated Breakdown Queries,normal,numeric,42,42,1.0,1,,,,0.2049,0.0025,1,,router,1,,0,,0,0,0.0188,0.0131,0.0057
+M1,dev_62,1,Q2,Project-Level Aggregate Queries,normal,numeric,10,10,1.0,1,,,,0.0909,0.0126,1,,router,1,,0,,0,0,0.0691,0.0527,0.0164
+M1,dev_62,1,Q20,Disaggregated Breakdown Queries,normal,numeric,38,38,1.0,1,,,,0.3333,0.0031,1,,router,1,,0,,0,0,0.2427,0.2187,0.024
+M1,dev_62,1,Q21,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0002,0.0022,1,,router,1,,0,,0,0,0.1119,0.0939,0.018
+M1,dev_62,1,Q22,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.0004,0.0023,1,,router,1,,0,,0,0,0.0189,0.0121,0.0068
+M1,dev_62,1,Q23,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0025,0.0029,1,,router,1,,0,,0,0,0.0508,0.0335,0.0173
+M1,dev_62,1,Q24,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.056,0.0034,1,,router,1,,0,,0,0,0.0189,0.0132,0.0057
+M1,dev_62,1,Q25,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0008,0.0021,1,,router,1,,0,,0,0,0.0496,0.032,0.0176
+M1,dev_62,1,Q26,Comparative and Hotspot Identification Queries,normal,numeric,2,2,1.0,1,,,,0.0019,0.0047,1,,router,1,,0,,0,0,0.0423,0.0273,0.015
+M1,dev_62,1,Q27,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0002,0.0029,1,,router,1,,0,,0,0,0.0528,0.028,0.0248
+M1,dev_62,1,Q28,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.0004,0.0023,1,,router,1,,0,,0,0,0.0173,0.0107,0.0066
+M1,dev_62,1,Q29,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.0021,0.0041,1,,router,1,,0,,0,0,0.051,0.0276,0.0234
+M1,dev_62,1,Q3,Project-Level Aggregate Queries,reworded,numeric,1,1,1.0,1,,,,0.0002,0.0042,1,,router,1,,0,,0,0,0.0822,0.0671,0.0151
+M1,dev_62,1,Q30,Comparative and Hotspot Identification Queries,normal,numeric,18,18,1.0,1,,,,0.0065,0.0069,1,,router,1,,0,,0,0,0.0513,0.0263,0.025
+M1,dev_62,1,Q31,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0001,0.001,1,,router,1,,0,,0,0,0.0323,0.0204,0.0119
+M1,dev_62,1,Q32,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0062,0.0021,1,,router,1,,0,,0,0,0.0332,0.0222,0.011
+M1,dev_62,1,Q33,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0078,0.0017,1,,router,1,,0,,0,0,0.0356,0.0245,0.0111
+M1,dev_62,1,Q34,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0011,0.0014,1,,router,1,,0,,0,0,0.0342,0.0234,0.0108
+M1,dev_62,1,Q35,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0111,0.0024,1,,router,1,,0,,0,0,0.0294,0.0186,0.0108
+M1,dev_62,1,Q36,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0017,0.0019,1,,router,1,,0,,0,0,0.0278,0.0195,0.0083
+M1,dev_62,1,Q37,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0041,0.002,1,,router,1,,0,,0,0,0.0286,0.0203,0.0083
+M1,dev_62,1,Q38,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0017,0.0024,1,,router,1,,0,,0,0,0.0261,0.018,0.0081
+M1,dev_62,1,Q39,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0026,0.0023,1,,router,1,,0,,0,0,0.0305,0.0173,0.0132
+M1,dev_62,1,Q4,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0,0.0024,1,,router,1,,0,,0,0,0.0236,0.0182,0.0054
+M1,dev_62,1,Q40,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0013,0.0025,1,,router,1,,0,,0,0,0.0307,0.0175,0.0132
+M1,dev_62,1,Q41,Structured Sensitivity Analysis Queries,normal,numeric,140,140,1.0,1,,,,0.0061,0.0021,1,,router,1,,0,,0,0,0.3884,0.2398,0.1486
+M1,dev_62,1,Q42,Structured Sensitivity Analysis Queries,normal,numeric,40,40,1.0,1,,,,0.0022,0.0023,1,,router,1,,0,,0,0,0.1643,0.1159,0.0484
+M1,dev_62,1,Q43,Structured Sensitivity Analysis Queries,normal,numeric,80,80,1.0,1,,,,0.0032,0.0026,1,,router,1,,0,,0,0,0.2121,0.1079,0.1042
+M1,dev_62,1,Q44,Structured Sensitivity Analysis Queries,normal,numeric,10,10,1.0,1,,,,0.0023,0.0019,1,,router,1,,0,,0,0,0.0287,0.0177,0.011
+M1,dev_62,1,Q45,Structured Sensitivity Analysis Queries,normal,numeric,150,150,1.0,1,,,,0.0049,0.0023,1,,router,1,,0,,0,0,0.4088,0.2361,0.1727
+M1,dev_62,1,Q46,Project-Level Aggregate Queries,reworded,numeric,1,1,1.0,1,,,,0.0,0.0024,1,,router,1,,0,,0,0,0.0137,0.0085,0.0052
+M1,dev_62,1,Q47,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0003,0.001,1,,router,1,,0,,0,0,0.0125,0.0085,0.004
+M1,dev_62,1,Q48,Comparative and Hotspot Identification Queries,reworded,numeric,0,0,0.0,0,,,,,,0,,router,1,,0,,0,0,0.0142,0.0089,0.0053
+M1,dev_62,1,Q49,Comparative and Hotspot Identification Queries,reworded,numeric,1,1,1.0,1,,,,0.0041,0.0039,1,,router,1,,0,,0,0,0.0355,0.0184,0.0171
+M1,dev_62,1,Q5,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0005,0.0045,1,,router,1,,0,,0,0,0.0224,0.0181,0.0043
+M1,dev_62,1,Q50,Compound Queries,compound,numeric,2,2,1.0,1,,,,0.0003,0.0035,1,,router,2,1,0,,0,0,0.0271,0.0173,0.0098
+M1,dev_62,1,Q51,Compound Queries,compound,numeric,3,3,1.0,1,,,,0.0008,0.0023,1,,router,2,1,0,,0,0,0.0342,0.0178,0.0164
+M1,dev_62,1,Q52,Compound Queries,compound,numeric,2,2,1.0,1,,,,0.0075,0.0025,1,,router,2,1,0,,0,0,0.0595,0.0344,0.0251
+M1,dev_62,1,Q53,Compound Queries,compound,numeric,4,4,1.0,1,,,,0.0063,0.0021,1,,router,2,1,0,,0,0,0.0305,0.0189,0.0116
+M1,dev_62,1,Q54,Compound Queries,compound,numeric,3,3,1.0,1,,,,0.033,0.0021,1,,router,2,1,0,,0,0,0.0622,0.0352,0.027
+M1,dev_62,1,Q55,Compound Queries,compound,numeric,3,3,1.0,1,,,,0.0005,0.0036,1,,router,3,1,0,,0,0,2.1657,0.0265,2.1392
+M1,dev_62,1,Q56,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.3765,0.0,1.3765
+M1,dev_62,1,Q57,Robustness Queries,not_found,status,,,,,1,1,,,,1,,router,1,,0,,0,0,0.0134,0.0106,0.0028
+M1,dev_62,1,Q58,Robustness Queries,invalid_input,status,,,,,1,1,,,,1,,router,1,,0,,0,0,0.0004,0.0,0.0004
+M1,dev_62,1,Q59,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.4516,0.0,1.4516
+M1,dev_62,1,Q6,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0007,0.0042,1,,router,1,,0,,0,0,0.024,0.0169,0.0071
+M1,dev_62,1,Q60,Robustness Queries,premise_corrected,status,,,,,1,1,1,,,1,,llm,1,,1,,0,0,7.2862,0.0419,7.2443
+M1,dev_62,1,Q61,Robustness Queries,zero_value,numeric,1,1,1.0,1,,,,,,1,,router,1,,0,,0,0,0.0536,0.0372,0.0164
+M1,dev_62,1,Q62,Robustness Queries,not_found,status,,,,,1,1,,,,1,,router,1,,0,,0,0,0.0165,0.014,0.0025
+M1,dev_62,1,Q7,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0,0.0001,1,,router,1,,0,,0,0,0.0276,0.0221,0.0055
+M1,dev_62,1,Q8,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0019,0.0047,1,,router,1,,0,,0,0,0.0282,0.0209,0.0073
+M1,dev_62,1,Q9,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0092,0.0071,1,,router,1,,0,,0,0,0.1262,0.0454,0.0808
+M1,dev_62,2,Q1,Project-Level Aggregate Queries,normal,numeric,2,2,1.0,1,,,,0.0003,0.0006,1,,router,1,,0,,0,0,0.0579,0.0311,0.0268
+M1,dev_62,2,Q10,Project-Level Aggregate Queries,normal,numeric,3,3,1.0,1,,,,0.0005,0.0037,1,,router,1,,0,,0,0,0.035,0.0195,0.0155
+M1,dev_62,2,Q11,Disaggregated Breakdown Queries,normal,numeric,24,24,1.0,1,,,,0.0253,0.0023,1,,router,1,,0,,0,0,0.0159,0.0075,0.0084
+M1,dev_62,2,Q12,Disaggregated Breakdown Queries,normal,numeric,30,30,1.0,1,,,,0.0601,0.0023,1,,router,1,,0,,0,0,0.0135,0.0069,0.0066
+M1,dev_62,2,Q13,Disaggregated Breakdown Queries,normal,numeric,24,24,1.0,1,,,,0.0267,0.0032,1,,router,1,,0,,0,0,0.011,0.0048,0.0062
+M1,dev_62,2,Q14,Disaggregated Breakdown Queries,normal,numeric,42,42,1.0,1,,,,0.2049,0.0025,1,,router,1,,0,,0,0,0.0124,0.006,0.0064
+M1,dev_62,2,Q15,Disaggregated Breakdown Queries,normal,numeric,18,18,1.0,1,,,,2.6661,0.0031,1,,router,1,,0,,0,0,0.0141,0.0056,0.0085
+M1,dev_62,2,Q16,Disaggregated Breakdown Queries,normal,numeric,18,18,1.0,1,,,,2.6661,0.0031,1,,router,1,,0,,0,0,0.0137,0.0059,0.0078
+M1,dev_62,2,Q17,Disaggregated Breakdown Queries,normal,numeric,6,6,1.0,1,,,,0.0069,0.0026,1,,router,1,,0,,0,0,0.0152,0.008,0.0072
+M1,dev_62,2,Q18,Disaggregated Breakdown Queries,normal,numeric,30,30,1.0,1,,,,0.0601,0.0023,1,,router,1,,0,,0,0,0.0143,0.0069,0.0074
+M1,dev_62,2,Q19,Disaggregated Breakdown Queries,normal,numeric,42,42,1.0,1,,,,0.2049,0.0025,1,,router,1,,0,,0,0,0.012,0.0063,0.0057
+M1,dev_62,2,Q2,Project-Level Aggregate Queries,normal,numeric,10,10,1.0,1,,,,0.0909,0.0126,1,,router,1,,0,,0,0,0.0372,0.0199,0.0173
+M1,dev_62,2,Q20,Disaggregated Breakdown Queries,normal,numeric,38,38,1.0,1,,,,0.3333,0.0031,1,,router,1,,0,,0,0,0.0417,0.0177,0.024
+M1,dev_62,2,Q21,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0002,0.0022,1,,router,1,,0,,0,0,0.0325,0.0155,0.017
+M1,dev_62,2,Q22,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.0004,0.0023,1,,router,1,,0,,0,0,0.012,0.0055,0.0065
+M1,dev_62,2,Q23,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0025,0.0029,1,,router,1,,0,,0,0,0.0317,0.0154,0.0163
+M1,dev_62,2,Q24,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.056,0.0034,1,,router,1,,0,,0,0,0.0099,0.0049,0.005
+M1,dev_62,2,Q25,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0008,0.0021,1,,router,1,,0,,0,0,0.0309,0.0145,0.0164
+M1,dev_62,2,Q26,Comparative and Hotspot Identification Queries,normal,numeric,2,2,1.0,1,,,,0.0019,0.0047,1,,router,1,,0,,0,0,0.0458,0.0232,0.0226
+M1,dev_62,2,Q27,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0002,0.0029,1,,router,1,,0,,0,0,0.0513,0.0188,0.0325
+M1,dev_62,2,Q28,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.0004,0.0023,1,,router,1,,0,,0,0,0.0179,0.0074,0.0105
+M1,dev_62,2,Q29,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.0021,0.0041,1,,router,1,,0,,0,0,0.0486,0.0184,0.0302
+M1,dev_62,2,Q3,Project-Level Aggregate Queries,reworded,numeric,1,1,1.0,1,,,,0.0002,0.0042,1,,router,1,,0,,0,0,0.0375,0.0206,0.0169
+M1,dev_62,2,Q30,Comparative and Hotspot Identification Queries,normal,numeric,18,18,1.0,1,,,,0.0065,0.0069,1,,router,1,,0,,0,0,0.0439,0.0173,0.0266
+M1,dev_62,2,Q31,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0001,0.001,1,,router,1,,0,,0,0,0.0225,0.0114,0.0111
+M1,dev_62,2,Q32,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0062,0.0021,1,,router,1,,0,,0,0,0.0214,0.0108,0.0106
+M1,dev_62,2,Q33,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0078,0.0017,1,,router,1,,0,,0,0,0.0195,0.009,0.0105
+M1,dev_62,2,Q34,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0011,0.0014,1,,router,1,,0,,0,0,0.0195,0.0093,0.0102
+M1,dev_62,2,Q35,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0111,0.0024,1,,router,1,,0,,0,0,0.0199,0.0096,0.0103
+M1,dev_62,2,Q36,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0017,0.0019,1,,router,1,,0,,0,0,0.0164,0.0085,0.0079
+M1,dev_62,2,Q37,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0041,0.002,1,,router,1,,0,,0,0,0.0177,0.0098,0.0079
+M1,dev_62,2,Q38,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0017,0.0024,1,,router,1,,0,,0,0,0.0172,0.0091,0.0081
+M1,dev_62,2,Q39,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0026,0.0023,1,,router,1,,0,,0,0,0.0239,0.0093,0.0146
+M1,dev_62,2,Q4,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0,0.0024,1,,router,1,,0,,0,0,0.0155,0.0101,0.0054
+M1,dev_62,2,Q40,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0013,0.0025,1,,router,1,,0,,0,0,0.0238,0.0098,0.014
+M1,dev_62,2,Q41,Structured Sensitivity Analysis Queries,normal,numeric,140,140,1.0,1,,,,0.0061,0.0021,1,,router,1,,0,,0,0,0.2986,0.1354,0.1632
+M1,dev_62,2,Q42,Structured Sensitivity Analysis Queries,normal,numeric,40,40,1.0,1,,,,0.0022,0.0023,1,,router,1,,0,,0,0,0.0953,0.0484,0.0469
+M1,dev_62,2,Q43,Structured Sensitivity Analysis Queries,normal,numeric,80,80,1.0,1,,,,0.0032,0.0026,1,,router,1,,0,,0,0,0.1596,0.0585,0.1011
+M1,dev_62,2,Q44,Structured Sensitivity Analysis Queries,normal,numeric,10,10,1.0,1,,,,0.0023,0.0019,1,,router,1,,0,,0,0,0.0196,0.0092,0.0104
+M1,dev_62,2,Q45,Structured Sensitivity Analysis Queries,normal,numeric,150,150,1.0,1,,,,0.0049,0.0023,1,,router,1,,0,,0,0,0.3529,0.1763,0.1766
+M1,dev_62,2,Q46,Project-Level Aggregate Queries,reworded,numeric,1,1,1.0,1,,,,0.0,0.0024,1,,router,1,,0,,0,0,0.011,0.0059,0.0051
+M1,dev_62,2,Q47,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0003,0.001,1,,router,1,,0,,0,0,0.009,0.0051,0.0039
+M1,dev_62,2,Q48,Comparative and Hotspot Identification Queries,reworded,numeric,0,0,0.0,0,,,,,,0,,router,1,,0,,0,0,0.0105,0.0052,0.0053
+M1,dev_62,2,Q49,Comparative and Hotspot Identification Queries,reworded,numeric,1,1,1.0,1,,,,0.0041,0.0039,1,,router,1,,0,,0,0,0.0272,0.0104,0.0168
+M1,dev_62,2,Q5,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0005,0.0045,1,,router,1,,0,,0,0,0.015,0.0105,0.0045
+M1,dev_62,2,Q50,Compound Queries,compound,numeric,2,2,1.0,1,,,,0.0003,0.0035,1,,router,2,1,0,,0,0,0.0193,0.01,0.0093
+M1,dev_62,2,Q51,Compound Queries,compound,numeric,3,3,1.0,1,,,,0.0008,0.0023,1,,router,2,1,0,,0,0,0.0376,0.0168,0.0208
+M1,dev_62,2,Q52,Compound Queries,compound,numeric,2,2,1.0,1,,,,0.0075,0.0025,1,,router,2,1,0,,0,0,0.0522,0.0255,0.0267
+M1,dev_62,2,Q53,Compound Queries,compound,numeric,4,4,1.0,1,,,,0.0063,0.0021,1,,router,2,1,0,,0,0,0.0248,0.0128,0.012
+M1,dev_62,2,Q54,Compound Queries,compound,numeric,3,3,1.0,1,,,,0.033,0.0021,1,,router,2,1,0,,0,0,0.0472,0.022,0.0252
+M1,dev_62,2,Q55,Compound Queries,compound,numeric,3,3,1.0,1,,,,0.0005,0.0036,1,,router,3,1,0,,0,0,5.4425,0.0182,5.4243
+M1,dev_62,2,Q56,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,2.3309,0.0,2.3309
+M1,dev_62,2,Q57,Robustness Queries,not_found,status,,,,,1,1,,,,1,,router,1,,0,,0,0,0.0101,0.0078,0.0023
+M1,dev_62,2,Q58,Robustness Queries,invalid_input,status,,,,,1,1,,,,1,,router,1,,0,,0,0,0.0003,0.0,0.0003
+M1,dev_62,2,Q59,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.4654,0.0,1.4654
+M1,dev_62,2,Q6,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0007,0.0042,1,,router,1,,0,,0,0,0.0157,0.0089,0.0068
+M1,dev_62,2,Q60,Robustness Queries,premise_corrected,status,,,,,1,1,1,,,1,,llm,1,,1,,0,0,7.4776,0.0385,7.4391
+M1,dev_62,2,Q61,Robustness Queries,zero_value,numeric,1,1,1.0,1,,,,,,1,,router,1,,0,,0,0,0.0341,0.0221,0.012
+M1,dev_62,2,Q62,Robustness Queries,not_found,status,,,,,1,1,,,,1,,router,1,,0,,0,0,0.0097,0.0075,0.0022
+M1,dev_62,2,Q7,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0,0.0001,1,,router,1,,0,,0,0,0.0157,0.0099,0.0058
+M1,dev_62,2,Q8,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0019,0.0047,1,,router,1,,0,,0,0,0.0154,0.0084,0.007
+M1,dev_62,2,Q9,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0092,0.0071,1,,router,1,,0,,0,0,0.1054,0.0228,0.0826
+M1,dev_62,3,Q1,Project-Level Aggregate Queries,normal,numeric,2,2,1.0,1,,,,0.0003,0.0006,1,,router,1,,0,,0,0,0.0442,0.0194,0.0248
+M1,dev_62,3,Q10,Project-Level Aggregate Queries,normal,numeric,3,3,1.0,1,,,,0.0005,0.0037,1,,router,1,,0,,0,0,0.0322,0.0168,0.0154
+M1,dev_62,3,Q11,Disaggregated Breakdown Queries,normal,numeric,24,24,1.0,1,,,,0.0253,0.0023,1,,router,1,,0,,0,0,0.0146,0.0055,0.0091
+M1,dev_62,3,Q12,Disaggregated Breakdown Queries,normal,numeric,30,30,1.0,1,,,,0.0601,0.0023,1,,router,1,,0,,0,0,0.0136,0.0068,0.0068
+M1,dev_62,3,Q13,Disaggregated Breakdown Queries,normal,numeric,24,24,1.0,1,,,,0.0267,0.0032,1,,router,1,,0,,0,0,0.012,0.006,0.006
+M1,dev_62,3,Q14,Disaggregated Breakdown Queries,normal,numeric,42,42,1.0,1,,,,0.2049,0.0025,1,,router,1,,0,,0,0,0.0115,0.006,0.0055
+M1,dev_62,3,Q15,Disaggregated Breakdown Queries,normal,numeric,18,18,1.0,1,,,,2.6661,0.0031,1,,router,1,,0,,0,0,0.0142,0.0059,0.0083
+M1,dev_62,3,Q16,Disaggregated Breakdown Queries,normal,numeric,18,18,1.0,1,,,,2.6661,0.0031,1,,router,1,,0,,0,0,0.0144,0.006,0.0084
+M1,dev_62,3,Q17,Disaggregated Breakdown Queries,normal,numeric,6,6,1.0,1,,,,0.0069,0.0026,1,,router,1,,0,,0,0,0.0135,0.0069,0.0066
+M1,dev_62,3,Q18,Disaggregated Breakdown Queries,normal,numeric,30,30,1.0,1,,,,0.0601,0.0023,1,,router,1,,0,,0,0,0.0141,0.0062,0.0079
+M1,dev_62,3,Q19,Disaggregated Breakdown Queries,normal,numeric,42,42,1.0,1,,,,0.2049,0.0025,1,,router,1,,0,,0,0,0.0106,0.0052,0.0054
+M1,dev_62,3,Q2,Project-Level Aggregate Queries,normal,numeric,10,10,1.0,1,,,,0.0909,0.0126,1,,router,1,,0,,0,0,0.0294,0.0143,0.0151
+M1,dev_62,3,Q20,Disaggregated Breakdown Queries,normal,numeric,38,38,1.0,1,,,,0.3333,0.0031,1,,router,1,,0,,0,0,0.0399,0.0179,0.022
+M1,dev_62,3,Q21,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0002,0.0022,1,,router,1,,0,,0,0,0.0329,0.0161,0.0168
+M1,dev_62,3,Q22,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.0004,0.0023,1,,router,1,,0,,0,0,0.0116,0.0052,0.0064
+M1,dev_62,3,Q23,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0025,0.0029,1,,router,1,,0,,0,0,0.0304,0.0136,0.0168
+M1,dev_62,3,Q24,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.056,0.0034,1,,router,1,,0,,0,0,0.0104,0.0047,0.0057
+M1,dev_62,3,Q25,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0008,0.0021,1,,router,1,,0,,0,0,0.0316,0.0141,0.0175
+M1,dev_62,3,Q26,Comparative and Hotspot Identification Queries,normal,numeric,2,2,1.0,1,,,,0.0019,0.0047,1,,router,1,,0,,0,0,0.0288,0.0138,0.015
+M1,dev_62,3,Q27,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0002,0.0029,1,,router,1,,0,,0,0,0.0365,0.0129,0.0236
+M1,dev_62,3,Q28,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.0004,0.0023,1,,router,1,,0,,0,0,0.0124,0.0058,0.0066
+M1,dev_62,3,Q29,Comparative and Hotspot Identification Queries,normal,numeric,4,4,1.0,1,,,,0.0021,0.0041,1,,router,1,,0,,0,0,0.0363,0.0133,0.023
+M1,dev_62,3,Q3,Project-Level Aggregate Queries,reworded,numeric,1,1,1.0,1,,,,0.0002,0.0042,1,,router,1,,0,,0,0,0.0348,0.0179,0.0169
+M1,dev_62,3,Q30,Comparative and Hotspot Identification Queries,normal,numeric,18,18,1.0,1,,,,0.0065,0.0069,1,,router,1,,0,,0,0,0.0373,0.0135,0.0238
+M1,dev_62,3,Q31,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0001,0.001,1,,router,1,,0,,0,0,0.0216,0.0098,0.0118
+M1,dev_62,3,Q32,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0062,0.0021,1,,router,1,,0,,0,0,0.0196,0.0091,0.0105
+M1,dev_62,3,Q33,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0078,0.0017,1,,router,1,,0,,0,0,0.0191,0.009,0.0101
+M1,dev_62,3,Q34,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0011,0.0014,1,,router,1,,0,,0,0,0.0206,0.0103,0.0103
+M1,dev_62,3,Q35,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0111,0.0024,1,,router,1,,0,,0,0,0.0204,0.0097,0.0107
+M1,dev_62,3,Q36,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0017,0.0019,1,,router,1,,0,,0,0,0.0168,0.0087,0.0081
+M1,dev_62,3,Q37,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0041,0.002,1,,router,1,,0,,0,0,0.0178,0.0096,0.0082
+M1,dev_62,3,Q38,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0017,0.0024,1,,router,1,,0,,0,0,0.0171,0.0087,0.0084
+M1,dev_62,3,Q39,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0026,0.0023,1,,router,1,,0,,0,0,0.0209,0.0077,0.0132
+M1,dev_62,3,Q4,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0,0.0024,1,,router,1,,0,,0,0,0.0132,0.008,0.0052
+M1,dev_62,3,Q40,Structured Sensitivity Analysis Queries,normal,numeric,9,9,1.0,1,,,,0.0013,0.0025,1,,router,1,,0,,0,0,0.0213,0.0082,0.0131
+M1,dev_62,3,Q41,Structured Sensitivity Analysis Queries,normal,numeric,140,140,1.0,1,,,,0.0061,0.0021,1,,router,1,,0,,0,0,0.2483,0.108,0.1403
+M1,dev_62,3,Q42,Structured Sensitivity Analysis Queries,normal,numeric,40,40,1.0,1,,,,0.0022,0.0023,1,,router,1,,0,,0,0,0.0836,0.039,0.0446
+M1,dev_62,3,Q43,Structured Sensitivity Analysis Queries,normal,numeric,80,80,1.0,1,,,,0.0032,0.0026,1,,router,1,,0,,0,0,0.168,0.0666,0.1014
+M1,dev_62,3,Q44,Structured Sensitivity Analysis Queries,normal,numeric,10,10,1.0,1,,,,0.0023,0.0019,1,,router,1,,0,,0,0,0.0205,0.0093,0.0112
+M1,dev_62,3,Q45,Structured Sensitivity Analysis Queries,normal,numeric,150,150,1.0,1,,,,0.0049,0.0023,1,,router,1,,0,,0,0,0.2792,0.1252,0.154
+M1,dev_62,3,Q46,Project-Level Aggregate Queries,reworded,numeric,1,1,1.0,1,,,,0.0,0.0024,1,,router,1,,0,,0,0,0.0117,0.006,0.0057
+M1,dev_62,3,Q47,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0003,0.001,1,,router,1,,0,,0,0,0.0104,0.0062,0.0042
+M1,dev_62,3,Q48,Comparative and Hotspot Identification Queries,reworded,numeric,0,0,0.0,0,,,,,,0,,router,1,,0,,0,0,0.0113,0.0062,0.0051
+M1,dev_62,3,Q49,Comparative and Hotspot Identification Queries,reworded,numeric,1,1,1.0,1,,,,0.0041,0.0039,1,,router,1,,0,,0,0,0.0296,0.0127,0.0169
+M1,dev_62,3,Q5,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0005,0.0045,1,,router,1,,0,,0,0,0.0111,0.007,0.0041
+M1,dev_62,3,Q50,Compound Queries,compound,numeric,2,2,1.0,1,,,,0.0003,0.0035,1,,router,2,1,0,,0,0,0.0211,0.0121,0.009
+M1,dev_62,3,Q51,Compound Queries,compound,numeric,3,3,1.0,1,,,,0.0008,0.0023,1,,router,2,1,0,,0,0,0.0307,0.0145,0.0162
+M1,dev_62,3,Q52,Compound Queries,compound,numeric,2,2,1.0,1,,,,0.0075,0.0025,1,,router,2,1,0,,0,0,0.0463,0.0221,0.0242
+M1,dev_62,3,Q53,Compound Queries,compound,numeric,4,4,1.0,1,,,,0.0063,0.0021,1,,router,2,1,0,,0,0,0.0241,0.0121,0.012
+M1,dev_62,3,Q54,Compound Queries,compound,numeric,3,3,1.0,1,,,,0.033,0.0021,1,,router,2,1,0,,0,0,0.0474,0.022,0.0254
+M1,dev_62,3,Q55,Compound Queries,compound,numeric,3,3,1.0,1,,,,0.0005,0.0036,1,,router,3,1,0,,0,0,3.2912,0.0183,3.2729
+M1,dev_62,3,Q56,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.9149,0.0,1.9149
+M1,dev_62,3,Q57,Robustness Queries,not_found,status,,,,,1,1,,,,1,,router,1,,0,,0,0,0.0099,0.0076,0.0023
+M1,dev_62,3,Q58,Robustness Queries,invalid_input,status,,,,,1,1,,,,1,,router,1,,0,,0,0,0.0002,0.0,0.0002
+M1,dev_62,3,Q59,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,2.0518,0.0,2.0518
+M1,dev_62,3,Q6,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0007,0.0042,1,,router,1,,0,,0,0,0.0129,0.0066,0.0063
+M1,dev_62,3,Q60,Robustness Queries,premise_corrected,status,,,,,1,1,1,,,1,,llm,1,,1,,0,0,5.9745,0.0337,5.9408
+M1,dev_62,3,Q61,Robustness Queries,zero_value,numeric,1,1,1.0,1,,,,,,1,,router,1,,0,,0,0,0.0347,0.0224,0.0123
+M1,dev_62,3,Q62,Robustness Queries,not_found,status,,,,,1,1,,,,1,,router,1,,0,,0,0,0.0115,0.0089,0.0026
+M1,dev_62,3,Q7,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0,0.0001,1,,router,1,,0,,0,0,0.0124,0.0072,0.0052
+M1,dev_62,3,Q8,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0019,0.0047,1,,router,1,,0,,0,0,0.013,0.0066,0.0064
+M1,dev_62,3,Q9,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0092,0.0071,1,,router,1,,0,,0,0,0.0911,0.0161,0.075

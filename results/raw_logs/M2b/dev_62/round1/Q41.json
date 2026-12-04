@@ -1,0 +1,23 @@
+{
+  "run_id": "cac7f272",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q41",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:43:51+00:00",
+  "error": "Max turns (10) exceeded",
+  "error_type": "MaxTurnsExceeded",
+  "answer_text": "",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {},
+  "fallback_llm_used": false,
+  "max_turns_reached": true,
+  "output_limit_reached": false,
+  "latency_s": 27.3943,
+  "ended": "2026-11-18T03:44:18+00:00"
+}

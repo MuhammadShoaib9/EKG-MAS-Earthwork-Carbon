@@ -1,0 +1,122 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q22",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare borrow hauling vs internal hauling emissions.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:29:00+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Borrow hauling emissions are significantly higher than internal hauling emissions. Specifically, borrow hauling accounts for 88.7% of the total CO2 emissions, while internal hauling accounts for only 11.3%.",
+  "structured_output": {
+    "raw_text": "Borrow hauling emissions are significantly higher than internal hauling emissions. Specifically, borrow hauling accounts for 88.7% of the total CO2 emissions, while internal hauling accounts for only 11.3%."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Compare borrow hauling vs internal hauling emissions.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Compare borrow hauling vs internal hauling emissions.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0034,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'internal_vs_borrow'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0116,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.008572699967771769,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"internal_vs_borrow\"}"
+          }
+        ],
+        "input_tokens": 1380,
+        "output_tokens": 106,
+        "total_tokens": 1486,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_026281757a0a87e7006afd45ac993087d08b5b754d4501f3bb",
+          "resp_026281757a0a87e7006afd45aebbd887d08f3b6378f16e5058",
+          "resp_026281757a0a87e7006afd45b196ec87d0b928caad4124921a"
+        ],
+        "request_ids": [
+          "req_1ce1584bcd4b43b1a94ba4215c3d7484",
+          "req_f98154c35f2e42fba64ae46fa01adf1f",
+          "req_0a2b30088cfb439caf8026535391d3c2"
+        ],
+        "request_seconds": [
+          2.1309,
+          2.8315,
+          3.8155
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0086,
+  "max_turns_reached": false,
+  "latency_s": 8.8003,
+  "non_db_s": 8.7917,
+  "ended": "2026-11-18T06:29:09+00:00"
+}

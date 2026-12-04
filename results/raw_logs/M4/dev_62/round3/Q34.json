@@ -1,0 +1,101 @@
+{
+  "run_id": "e4c95d04",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q34",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:05:11+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Increasing the transport loaded load factor by 20% results in an increase of CO₂ emissions by 448.82 kg, which is an 8.77% rise from the baseline.",
+  "structured_output": {
+    "raw_text": "Increasing the transport loaded load factor by 20% results in an increase of CO₂ emissions by 448.82 kg, which is an 8.77% rise from the baseline."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "20.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.01097420003497973,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"transport\",\"param\":\"LF_Loaded\",\"delta_pct\":20}"
+          }
+        ],
+        "input_tokens": 2509,
+        "output_tokens": 67,
+        "total_tokens": 2576,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0e9e2e2695657649006afd6a47765087d0995d4a0556d350a4",
+          "resp_0e9e2e2695657649006afd6a49499c87d083bc9b7286481b0d"
+        ],
+        "request_ids": [
+          "req_c13cbb7eec59482685e6cef28877263b",
+          "req_260af4e9fcf34821bd709786a568766e"
+        ],
+        "request_seconds": [
+          1.7851,
+          1.943
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.011,
+  "max_turns_reached": false,
+  "latency_s": 3.7581,
+  "non_db_s": 3.7471,
+  "ended": "2026-11-18T09:05:14+00:00"
+}

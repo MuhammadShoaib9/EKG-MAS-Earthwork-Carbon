@@ -1,0 +1,101 @@
+{
+  "run_id": "2ade2f16",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q36",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "A contractor proposes increasing compaction passes from the current value by 10%. How does that affect compaction CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:30:50+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Increasing the compaction passes by 10% results in a 10% increase in compaction CO₂ emissions, adding 90.32 kg of CO₂.",
+  "structured_output": {
+    "raw_text": "Increasing the compaction passes by 10% results in a 10% increase in compaction CO₂ emissions, adding 90.32 kg of CO₂."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "A contractor proposes increasing compaction passes from the current value by 10%. How does that affect compaction CO₂?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "A contractor proposes increasing compaction passes from the current value by 10%. How does that affect compaction CO₂?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.01296399999409914,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"compaction\",\"param\":\"Passes_N\",\"delta_pct\":10}"
+          }
+        ],
+        "input_tokens": 2521,
+        "output_tokens": 63,
+        "total_tokens": 2584,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0f33bcf5bf4046cd006afd542af3a887d0b5360905a2f00f23",
+          "resp_0f33bcf5bf4046cd006afd542de6f087d091b555c6075c801c"
+        ],
+        "request_ids": [
+          "req_c829d9a0ddda42cca405098379b9dbaa",
+          "req_432d82a92121460197093664b67a3501"
+        ],
+        "request_seconds": [
+          2.9064,
+          2.5128
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.013,
+  "max_turns_reached": false,
+  "latency_s": 5.4546,
+  "non_db_s": 5.4416,
+  "ended": "2026-11-18T07:30:56+00:00"
+}

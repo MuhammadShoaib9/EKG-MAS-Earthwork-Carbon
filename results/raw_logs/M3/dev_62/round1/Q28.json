@@ -1,0 +1,106 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q28",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:00:30+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total fuel consumption for borrow hauling (transport stage) is significantly higher than the total internal scraper fuel consumption (excavation stage).\n\n- **Borrow Hauling (Transport Stage):** 1968.47 liters\n- **Internal Scraper (Excavation Stage):** 244.17 liters\n\nThe transport stage accounts for the majority of the fuel consumption.",
+  "structured_output": {
+    "raw_text": "The total fuel consumption for borrow hauling (transport stage) is significantly higher than the total internal scraper fuel consumption (excavation stage).\n\n- **Borrow Hauling (Transport Stage):** 1968.47 liters\n- **Internal Scraper (Excavation Stage):** 244.17 liters\n\nThe transport stage accounts for the majority of the fuel consumption."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0353,
+        "depth": 1
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0353,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.01911130003281869,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1117,
+        "output_tokens": 88,
+        "total_tokens": 1205,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_090a15801f7efc6b006afd22df40b487d0b91c4c29e94b521b",
+          "resp_090a15801f7efc6b006afd22e0bb9487d083ecd63467797c50"
+        ],
+        "request_ids": [
+          "req_10ad6e536575451699f4ac567635dda2",
+          "req_f6efe9cf6fd6459baadc7a895b386e78"
+        ],
+        "request_seconds": [
+          1.477,
+          2.8102
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0191,
+  "max_turns_reached": false,
+  "latency_s": 4.33,
+  "non_db_s": 4.3109,
+  "ended": "2026-11-18T04:00:35+00:00"
+}

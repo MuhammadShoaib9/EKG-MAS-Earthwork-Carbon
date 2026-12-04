@@ -1,0 +1,110 @@
+{
+  "run_id": "b7b30e3d",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q16",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show excavation fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:58:58+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here is the breakdown of excavation fuel and CO₂ emissions per task:\n\n1. **RP_0000_0050**\n   - Task: EXC_RP_0000_0050\n   - Fuel: 136.69 L\n   - CO₂: 355.4 kg\n\n2. **RP_0050_0100**\n   - Task: EXC_RP_0050_0100\n   - Fuel: 83.18 L\n   - CO₂: 216.28 kg\n\n3. **RP_0100_0150**\n   - Task: EXC_RP_0100_0150\n   - Fuel: 20.66 L\n   - CO₂: 53.72 kg\n\n4. **RP_0150_0200**\n   - Task: EXC_RP_0150_0200\n   - Fuel: 1.74 L\n   - CO₂: 4.52 kg\n\n5. **RP_0200_0250**\n   - Task: EXC_RP_0200_0250\n   - Fuel: 0.01 L\n   - CO₂: 0.03 kg\n\n6. **RP_0250_0300**\n   - Task: EXC_RP_0250_0300\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n7. **RP_0300_0350**\n   - Task: EXC_RP_0300_0350\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n8. **RP_0350_0395p24**\n   - Task: EXC_RP_0350_0395p24\n   - Fuel: 1.89 L\n   - CO₂: 4.91 kg\n\nTotal fuel consumption is 244.17 L and total CO₂ emissions are 634.85 kg.",
+  "structured_output": {
+    "raw_text": "Here is the breakdown of excavation fuel and CO₂ emissions per task:\n\n1. **RP_0000_0050**\n   - Task: EXC_RP_0000_0050\n   - Fuel: 136.69 L\n   - CO₂: 355.4 kg\n\n2. **RP_0050_0100**\n   - Task: EXC_RP_0050_0100\n   - Fuel: 83.18 L\n   - CO₂: 216.28 kg\n\n3. **RP_0100_0150**\n   - Task: EXC_RP_0100_0150\n   - Fuel: 20.66 L\n   - CO₂: 53.72 kg\n\n4. **RP_0150_0200**\n   - Task: EXC_RP_0150_0200\n   - Fuel: 1.74 L\n   - CO₂: 4.52 kg\n\n5. **RP_0200_0250**\n   - Task: EXC_RP_0200_0250\n   - Fuel: 0.01 L\n   - CO₂: 0.03 kg\n\n6. **RP_0250_0300**\n   - Task: EXC_RP_0250_0300\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n7. **RP_0300_0350**\n   - Task: EXC_RP_0300_0350\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n8. **RP_0350_0395p24**\n   - Task: EXC_RP_0350_0395p24\n   - Fuel: 1.89 L\n   - CO₂: 4.91 kg\n\nTotal fuel consumption is 244.17 L and total CO₂ emissions are 634.85 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show excavation fuel and CO₂ per task.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show excavation fuel and CO₂ per task.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'by_task'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0166,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.005528599984245375,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"by_task\"}"
+          }
+        ],
+        "input_tokens": 1825,
+        "output_tokens": 452,
+        "total_tokens": 2277,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0859f8fa5cda6d96006afd68d2a90487d0b3c5e2e995f729e1",
+          "resp_0859f8fa5cda6d96006afd68d49ed087d0823ed332b965e4eb",
+          "resp_0859f8fa5cda6d96006afd68d638d487d09cb42cc35d3b0b03"
+        ],
+        "request_ids": [
+          "req_444d7d51ed5f4f539a8911cf5a789112",
+          "req_db0f78465dcb40c99f4f7667b0ef68ec",
+          "req_18b6c1c636b149109d4b494e4e2e70f5"
+        ],
+        "request_seconds": [
+          1.9288,
+          1.6087,
+          5.1246
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0055,
+  "max_turns_reached": false,
+  "latency_s": 8.6865,
+  "non_db_s": 8.681,
+  "ended": "2026-11-18T08:59:07+00:00"
+}

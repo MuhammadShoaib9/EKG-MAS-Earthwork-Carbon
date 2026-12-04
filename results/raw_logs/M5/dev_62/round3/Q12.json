@@ -1,0 +1,82 @@
+{
+  "run_id": "e2520871",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q12",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show transport fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:11:20+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To calculate the transport fuel and CO₂ per task, we will use the transport equations provided. Let's go through each task step by step.\n\n### Task: TT_INTERNAL_RP_0350_0395p24\n- **Transport Volume (Loose):** 99.264 m³\n- **Carrying Capacity:** 18.0 m³ (TractorScraper)\n- **Round Trip Distance:** 45.24 m\n- **Speed Loaded:** 4.0 m/s\n- **Speed Empty:** 8.0 m/s\n- **Fuel Consumption Rate:** 40.0 L/h\n- **Load Factor Loaded:** 0.4\n- **Load Factor Empty:** 0.75\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{99.264}{18.0} \\rceil = 6\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{45.24}{2} = 22.62 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{22.62}{4.0} / 3600 = 0.00157 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{22.62}{8.0} / 3600 = 0.00079 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.226 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 0.226 \\times 2.6 = 0.588 \\text{ kg}\n   \\]\n\n### Task: TT_BORROW_RP_0350_0395p24\n- **Transport Volume (Loose):** 2466.595 m³\n- **Carrying Capacity:** 25.0 m³ (ArticulatedDumpTruck)\n- **Round Trip Distance:** 10000.0 m\n- **Speed Loaded:** 8.0 m/s\n- **Speed Empty:** 12.0 m/s\n- **Fuel Consumption Rate:** 20.0 L/h\n- **Load Factor Loaded:** 0.25\n- **Load Factor Empty:** 0.5\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{2466.595}{25.0} \\rceil = 99\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{10000.0}{2} = 5000.0 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{5000.0}{8.0} / 3600 = 0.17361 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{5000.0}{12.0} / 3600 = 0.11574 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 99 \\times 20.0 \\times (0.25 \\times 0.17361 + 0.5 \\times 0.11574) = 1140.0 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 1140.0 \\times 2.6 = 2964.0 \\text{ kg}\n   \\]\n\n### Task: TT_INTERNAL_RP_0200_0250\n- **Transport Volume (Loose):** 7127.544 m³\n- **Carrying Capacity:** 18.0 m³ (TractorScraper)\n- **Round Trip Distance:** 397.766 m\n- **Speed Loaded:** 4.0 m/s\n- **Speed Empty:** 8.0 m/s\n- **Fuel Consumption Rate:** 40.0 L/h\n- **Load Factor Loaded:** 0.4\n- **Load Factor Empty:** 0.75\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{7127.544}{18.0} \\rceil = 396\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{397.766}{2} = 198.883 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{198.883}{4.0} / 3600 = 0.01382 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{198.883}{8.0} / 3600 = 0.00691 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 396 \\times 40.0 \\times (0.4 \\times 0.01382 + 0.75 \\times 0.00691) = 15.0 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 15.0 \\times 2.6 = 39.0 \\text{ kg}\n   \\]\n\n### Task: TT_BORROW_RP_0200_0250\n- **Transport Volume (Loose):** 1606.12 m³\n- **Carrying Capacity:** 25.0 m³ (ArticulatedDumpTruck)\n- **Round Trip Distance:** 10000.0 m\n- **Speed Loaded:** 8.0 m/s\n- **Speed Empty:** 12.0 m/s\n- **Fuel Consumption Rate:** 20.0 L/h\n- **Load Factor Loaded:** 0.25\n- **Load Factor Empty:** 0.5\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{1606.12}{25.0} \\rceil = 65\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{10000.0}{2} = 5000.0 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{5000.0}{8.0} / 3600 = 0.17361 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{5000.0}{12.0} / 3600 = 0.11574 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 65 \\times 20.0 \\times (0.25 \\times 0.17361 + 0.5 \\times 0.11574) = 748.0 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 748.0 \\times 2.6 = 1944.8 \\text{ kg}\n   \\]\n\n### Task: TT_INTERNAL_RP_0100_0150\n- **Transport Volume (Loose):** 1268.229 m³\n- **Carrying Capacity:** 18.0 m³ (TractorScraper)\n- **Round Trip Distance:** 57.146 m\n- **Speed Loaded:** 4.0 m/s\n- **Speed Empty:** 8.0 m/s\n- **Fuel Consumption Rate:** 40.0 L/h\n- **Load Factor Loaded:** 0.4\n- **Load Factor Empty:** 0.75\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{1268.229}{18.0} \\rceil = 71\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{57.146}{2} = 28.573 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{28.573}{4.0} / 3600 = 0.00199 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{28.573}{8.0} / 3600 = 0.00099 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 71 \\times 40.0 \\times (0.4 \\times 0.00199 + 0.75 \\times 0.00099) = 2.7 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 2.7 \\times 2.6 = 7.02 \\text{ kg}\n   \\]\n\n### Task: TT_INTERNAL_RP_0150_0200\n- **Transport Volume (Loose):** 3996.24 m³\n- **Carrying Capacity:** 18.0 m³ (TractorScraper)\n- **Round Trip Distance:** 196.57 m\n- **Speed Loaded:** 4.0 m/s\n- **Speed Empty:** 8.0 m/s\n- **Fuel Consumption Rate:** 40.0 L/h\n- **Load Factor Loaded:** 0.4\n- **Load Factor Empty:** 0.75\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{3996.24}{18.0} \\rceil = 223\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{196.57}{2} = 98.285 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{98.285}{4.0} / 3600 = 0.00683 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{98.285}{8.0} / 3600 = 0.00342 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 223 \\times 40.0 \\times (0.4 \\times 0.00683 + 0.75 \\times 0.00342) = 8.4 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 8.4 \\times 2.6 = 21.84 \\text{ kg}\n   \\]\n\n### Task: TT_INTERNAL_RP_0050_0100\n- **Transport Volume (Loose):** 132.851 m³\n- **Carrying Capacity:** 18.0 m³ (TractorScraper)\n- **Round Trip Distance:** 50.0 m\n- **Speed Loaded:** 4.0 m/s\n- **Speed Empty:** 8.0 m/s\n- **Fuel Consumption Rate:** 40.0 L/h\n- **Load Factor Loaded:** 0.4\n- **Load Factor Empty:** 0.75\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{132.851}{18.0} \\rceil = 8\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{50.0}{2} = 25.0 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{25.0}{4.0} / 3600 = 0.00174 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{25.0}{8.0} / 3600 = 0.00087 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 8 \\times 40.0 \\times (0.4 \\times 0.00174 + 0.75 \\times 0.00087) = 0.3 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 0.3 \\times 2.6 = 0.78 \\text{ kg}\n   \\]\n\n### Task: TT_BORROW_RP_0300_0350\n- **Transport Volume (Loose):** 8144.607 m³\n- **Carrying Capacity:** 25.0 m³ (ArticulatedDumpTruck)\n- **Round Trip Distance:** 10000.0 m\n- **Speed Loaded:** 8.0 m/s\n- **Speed Empty:** 12.0 m/s\n- **Fuel Consumption Rate:** 20.0 L/h\n- **Load Factor Loaded:** 0.25\n- **Load Factor Empty:** 0.5\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{8144.607}{25.0} \\rceil = 326\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{10000.0}{2} = 5000.0 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{5000.0}{8.0} / 3600 = 0.17361 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{5000.0}{12.0} / 3600 = 0.11574 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 326 \\times 20.0 \\times (0.25 \\times 0.17361 + 0.5 \\times 0.11574) = 3748.0 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 3748.0 \\times 2.6 = 9744.8 \\text{ kg}\n   \\]\n\n### Task: TT_BORROW_RP_0250_0300\n- **Transport Volume (Loose):** 9295.954 m³\n- **Carrying Capacity:** 25.0 m³ (ArticulatedDumpTruck)\n- **Round Trip Distance:** 10000.0 m\n- **Speed Loaded:** 8.0 m/s\n- **Speed Empty:** 12.0 m/s\n- **Fuel Consumption Rate:** 20.0 L/h\n- **Load Factor Loaded:** 0.25\n- **Load Factor Empty:** 0.5\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{9295.954}{25.0} \\rceil = 372\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{10000.0}{2} = 5000.0 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{5000.0}{8.0} / 3600 = 0.17361 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{5000.0}{12.0} / 3600 = 0.11574 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 372 \\times 20.0 \\times (0.25 \\times 0.17361 + 0.5 \\times 0.11574) = 4272.0 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 4272.0 \\times 2.6 = 11107.2 \\text{ kg}\n   \\]\n\n### Task: TT_INTERNAL_RP_0000_0050\n- **Transport Volume (Loose):** 220.624 m³\n- **Carrying Capacity:** 18.0 m³ (TractorScraper)\n- **Round Trip Distance:** 50.0 m\n- **Speed Loaded:** 4.0 m/s\n- **Speed Empty:** 8.0 m/s\n- **Fuel Consumption Rate:** 40.0 L/h\n- **Load Factor Loaded:** 0.4\n- **Load Factor Empty:** 0.75\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{220.624}{18.0} \\rceil = 13\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{50.0}{2} = 25.0 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{25.0}{4.0} / 3600 = 0.00174 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{25.0}{8.0} / 3600 = 0.00087 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 13 \\times 40.0 \\times (0.4 \\times 0.00174 + 0.75 \\times 0.00087) = 0.5 L\n   \\]\n\n6. **CO₂:**\n   \\[\n   \\text{CO}_2 = 0.5 \\times 2.6 = 1.3 \\text{ kg}\n   \\]\n\nThese calculations provide the fuel and CO₂ emissions for each transport task.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Show transport fuel and CO₂ per task.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18754,
+        "output_tokens": 4083,
+        "total_tokens": 22837,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_06c561c1de868280006afd6bb8415c87d09a18c8b5bf7b3600"
+        ],
+        "request_ids": [
+          "req_33159f8fdd154905a4846cdc74ef3f05"
+        ],
+        "request_seconds": [
+          29.842
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 29.8448,
+  "non_db_s": 29.8448,
+  "ended": "2026-11-18T09:11:49+00:00"
+}

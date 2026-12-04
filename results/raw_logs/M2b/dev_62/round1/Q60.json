@@ -1,0 +1,540 @@
+{
+  "run_id": "cac7f272",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q60",
+  "category": "Robustness Queries",
+  "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:51:10+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: Excavation is currently the only emitter in the project, contributing 100% of the total CO2 emissions.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "search_ifc_properties",
+    "list_ifc_entities",
+    "list_ifc_entities",
+    "list_ifc_entities",
+    "list_ifc_entities",
+    "list_ifc_entities",
+    "list_ifc_entities",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "calculate_excavation_formula",
+    "combine_stage_totals"
+  ],
+  "trace": {
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "search_ifc_properties",
+      "list_ifc_entities",
+      "list_ifc_entities",
+      "list_ifc_entities",
+      "list_ifc_entities",
+      "list_ifc_entities",
+      "list_ifc_entities",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "calculate_excavation_formula",
+      "combine_stage_totals"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": true
+    },
+    "parts": [
+      {
+        "text": "Since excavation is the largest emitter, what is its share of total project CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'DieselEF_kgCO2_per_L'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0054,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcTask'",
+          "'EXC_'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0021,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcTask'",
+          "'COMPACT_'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0022,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "'EXCAVATOR'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0024,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "'ROLLER'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0025,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcTask'",
+          "'TT_'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0018,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "'HAULER'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0021,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21901",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21232",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21274",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21578",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21881",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21253",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21823",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21649",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21678",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21736",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21765",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21852",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21707",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21794",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":3.2,\"cycl",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "combine_stage_totals",
+        "args": [
+          "'[{\"stage\":\"excavation\",\"total_CO2_kg\":634.85}]'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 7,
+        "final_agent": "AnalystAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "AnalystAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"DieselEF_kgCO2_per_L\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"name_contains\":\"EXC_\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"name_contains\":\"TT_\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"name_contains\":\"COMPACT_\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\",\"name_contains\":\"EXCAVATOR\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\",\"name_contains\":\"HAULER\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\",\"name_contains\":\"ROLLER\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21578}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21232}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21253}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21274}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21881}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21901}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21823}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21649}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21678}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21707}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21736}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21765}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21794}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21852}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "combine_stage_totals",
+            "arguments": "{\"stage_totals_json\":\"[{\\\"stage\\\":\\\"excavation\\\",\\\"total_CO2_kg\\\":634.85}]\"}"
+          }
+        ],
+        "input_tokens": 81064,
+        "output_tokens": 1172,
+        "total_tokens": 82236,
+        "requests": 7,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0dd1d73ea05d305c006afd20aec39c87d0a40a83f5c85c0797",
+          "resp_0dd1d73ea05d305c006afd20b16f2c87d08df24884fe853518",
+          "resp_0dd1d73ea05d305c006afd20b3ec5887d0acb1f03e6573d97e",
+          "resp_0dd1d73ea05d305c006afd20b63d6c87d0bfb593f8a8cfac58",
+          "resp_0dd1d73ea05d305c006afd20b8cd1887d09f0662c12e84cb3b",
+          "resp_0dd1d73ea05d305c006afd20bcc90487d0a243b2f18f6d0fda",
+          "resp_0dd1d73ea05d305c006afd20beb9e887d0a889c5b4c6dfabc1"
+        ],
+        "request_ids": [
+          "req_22c0b85e4db142a59d2817d46cc8ee4b",
+          "req_8bf9242038f944c1a01bbd7e227ba7c2",
+          "req_8c6d64293caf4d49be20c1cf6cf5496b",
+          "req_49d6f4b2c786406d95237204e6b0096a",
+          "req_8464c51e50c3430a8552b88a486f516d",
+          "req_5449b6eca8a2442892f8bdda5a0c3a66",
+          "req_ffe5b6cc84b84ea3bb8cbc3ec8ae51cb"
+        ],
+        "request_seconds": [
+          2.6594,
+          2.4633,
+          2.3076,
+          2.5407,
+          3.9793,
+          1.9278,
+          1.6273
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 17.5501,
+  "non_db_s": 17.5501,
+  "ended": "2026-11-18T03:51:28+00:00"
+}

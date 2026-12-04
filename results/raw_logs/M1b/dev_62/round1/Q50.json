@@ -1,0 +1,213 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q50",
+  "category": "Compound Queries",
+  "query": "What is the total transport CO2, and also the total compaction CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:03:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total transport CO2 is 5.118 tonnes.\n\nThe total CO2 emissions from compaction are 903.16 kg (or 0.9032 tonnes).",
+  "structured_output": [
+    {
+      "raw_text": "The total transport CO2 is 5.118 tonnes."
+    },
+    {
+      "raw_text": "The total CO2 emissions from compaction are 903.16 kg (or 0.9032 tonnes)."
+    }
+  ],
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total transport CO2, and also the total compaction CO2?",
+    "subtraces": [
+      {
+        "query": "What is the total transport CO2?",
+        "detected_intents": [],
+        "routed_agents": [],
+        "functions_called": [],
+        "parameters": {},
+        "notes": [
+          "No trace rule matched output type: ",
+          "Fallback LLM supervisor path used."
+        ]
+      },
+      {
+        "query": "The total compaction CO2?",
+        "detected_intents": [],
+        "routed_agents": [],
+        "functions_called": [],
+        "parameters": {},
+        "notes": [
+          "No trace rule matched output type: ",
+          "Fallback LLM supervisor path used."
+        ]
+      }
+    ],
+    "routed_agents": [],
+    "functions_called": [],
+    "detected_intents": [],
+    "parameters": {},
+    "notes": [
+      "Multi-query prompt processed."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total transport CO2?",
+        "path": "llm_supervisor"
+      },
+      {
+        "text": "The total compaction CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0048,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.012,
+        "depth": 0
+      },
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0126,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.019378900033188984,
+    "splits": [
+      {
+        "input": "What is the total transport CO2, and also the total compaction CO2?",
+        "method": "rule",
+        "parts": [
+          "What is the total transport CO2?",
+          "The total compaction CO2?"
+        ]
+      }
+    ],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1834,
+        "output_tokens": 58,
+        "total_tokens": 1892,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_058b4c456b1801c6006afd159608b887d08d9cae14dd5f065e",
+          "resp_058b4c456b1801c6006afd1597a18c87d09212686ffe95c334",
+          "resp_058b4c456b1801c6006afd15993a5487d0919271ea2beb36af",
+          "resp_058b4c456b1801c6006afd159a89d087d08a22866e6416955a"
+        ],
+        "request_ids": [
+          "req_877ba4e98b8f4411bc4926755e532d79",
+          "req_213db7921aab4640be5c14b65783f2ab",
+          "req_3849c85ea6f14d50bf45e97da43e729d",
+          "req_666a9694a2a24b06a3025281b41394f3"
+        ],
+        "request_seconds": [
+          1.5773,
+          1.5958,
+          1.2849,
+          1.8469
+        ]
+      },
+      {
+        "turns": 3,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1023,
+        "output_tokens": 58,
+        "total_tokens": 1081,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_07c9817f4dbf75fb006afd159c602c87d0b9adec32629b5230",
+          "resp_07c9817f4dbf75fb006afd159df2e087d0add872e19956a0d9",
+          "resp_07c9817f4dbf75fb006afd159f49cc87d088726deeb02005d8"
+        ],
+        "request_ids": [
+          "req_cc5bc839d6104302afbd7c92886020c5",
+          "req_b166b386238f4961aa2745b2aa58190b",
+          "req_b518fcad50a7461fa29d2e10e9e6f13b"
+        ],
+        "request_seconds": [
+          1.5653,
+          1.3366,
+          1.4734
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0194,
+  "max_turns_reached": false,
+  "latency_s": 10.7286,
+  "non_db_s": 10.7092,
+  "ended": "2026-11-18T03:04:00+00:00"
+}

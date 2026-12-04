@@ -1,0 +1,119 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q44",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"combined_sensitivity\",\n  \"stage\": \"transport\",\n  \"changes\": [\n    {\n      \"parameter\": \"RoundTrip_m\",\n      \"delta_pct\": -10.0\n    },\n    {\n      \"parameter\": \"SpeedLoaded_mps\",\n      \"delta_pct\": 10.0\n    }\n  ],\n  \"base_CO2_kg\": 5118.02,\n  \"new_CO2_kg\": 4422.61,\n  \"delta_CO2_kg\": -695.41,\n  \"impact_pct\": -13.59,\n  \"base_fuel_L\": 1968.47,\n  \"new_fuel_L\": 1701.0,\n  \"delta_fuel_L\": -267.47,\n  \"direction\": \"decrease\"\n}",
+  "structured_output": {
+    "type": "combined_sensitivity",
+    "stage": "transport",
+    "changes": [
+      {
+        "parameter": "RoundTrip_m",
+        "delta_pct": -10.0
+      },
+      {
+        "parameter": "SpeedLoaded_mps",
+        "delta_pct": 10.0
+      }
+    ],
+    "base_CO2_kg": 5118.02,
+    "new_CO2_kg": 4422.61,
+    "delta_CO2_kg": -695.41,
+    "impact_pct": -13.59,
+    "base_fuel_L": 1968.47,
+    "new_fuel_L": 1701.0,
+    "delta_fuel_L": -267.47,
+    "direction": "decrease"
+  },
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "run_sensitivity_sweep"
+  ],
+  "trace": {
+    "query": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+    "detected_intents": [
+      "sensitivity_sweep"
+    ],
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "run_sensitivity_sweep"
+    ],
+    "parameters": {
+      "stage": "transport",
+      "delta_pct": null
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously in",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "combined_sensitivity_payload",
+        "args": [
+          "'transport'",
+          "[('RoundTrip_m', -10.0), ('SpeedLoaded_mps', 10.0)]"
+        ],
+        "kwargs": {},
+        "seconds": 0.0285,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.01770789996953681,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0177,
+  "max_turns_reached": false,
+  "latency_s": 0.0287,
+  "non_db_s": 0.011,
+  "ended": "2026-11-18T02:57:55+00:00"
+}

@@ -1,0 +1,110 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q39",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:02:48+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The current total CO₂ emissions from excavation are 634.85 kg, with a fuel consumption of 244.17 liters. If the fuel rate increases by 10% due to equipment aging, the new fuel consumption would be 268.59 liters (244.17 liters * 1.10).\n\nUsing the emission factor of 2.6 kg CO₂ per liter, the new CO₂ emissions would be:\n\n\\[ 268.59 \\, \\text{liters} \\times 2.6 \\, \\text{kg CO₂/liter} = 698.33 \\, \\text{kg CO₂} \\]\n\nSo, the projected change in CO₂ emissions would be an increase of 63.48 kg CO₂.",
+  "structured_output": {
+    "raw_text": "The current total CO₂ emissions from excavation are 634.85 kg, with a fuel consumption of 244.17 liters. If the fuel rate increases by 10% due to equipment aging, the new fuel consumption would be 268.59 liters (244.17 liters * 1.10).\n\nUsing the emission factor of 2.6 kg CO₂ per liter, the new CO₂ emissions would be:\n\n\\[ 268.59 \\, \\text{liters} \\times 2.6 \\, \\text{kg CO₂/liter} = 698.33 \\, \\text{kg CO₂} \\]\n\nSo, the projected change in CO₂ emissions would be an increase of 63.48 kg CO₂."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0183,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.012049100012518466,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1088,
+        "output_tokens": 190,
+        "total_tokens": 1278,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_050ad7773101adc1006afd15591b2887d0b4acb77dac36bac7",
+          "resp_050ad7773101adc1006afd155a683887d0a2faf97fe90ba11d",
+          "resp_050ad7773101adc1006afd155ba8c487d09330f67594777acb"
+        ],
+        "request_ids": [
+          "req_1ac22bdf785d4525a332ee7779411053",
+          "req_9c8c7d22dea0479ab2169d034a984207",
+          "req_f131c2a7344c43cc8e352048b85a67e8"
+        ],
+        "request_seconds": [
+          1.2953,
+          1.2288,
+          3.444
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.012,
+  "max_turns_reached": false,
+  "latency_s": 5.994,
+  "non_db_s": 5.982,
+  "ended": "2026-11-18T03:02:54+00:00"
+}

@@ -1,0 +1,125 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q11",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Break transport CO₂ down by roadpart.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:27:23+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here's the breakdown of transport CO₂ emissions by road part:\n\n- **RP_0000_0050**: 1.82 kg CO₂\n- **RP_0050_0100**: 1.12 kg CO₂\n- **RP_0100_0150**: 11.35 kg CO₂\n- **RP_0150_0200**: 122.68 kg CO₂\n- **RP_0200_0250**: 783.13 kg CO₂\n- **RP_0250_0300**: 1959.03 kg CO₂\n- **RP_0300_0350**: 1716.78 kg CO₂\n- **RP_0350_0395p24**: 522.11 kg CO₂\n\nTotal CO₂ emissions from transport: 5118.02 kg.",
+  "structured_output": {
+    "raw_text": "Here's the breakdown of transport CO₂ emissions by road part:\n\n- **RP_0000_0050**: 1.82 kg CO₂\n- **RP_0050_0100**: 1.12 kg CO₂\n- **RP_0100_0150**: 11.35 kg CO₂\n- **RP_0150_0200**: 122.68 kg CO₂\n- **RP_0200_0250**: 783.13 kg CO₂\n- **RP_0250_0300**: 1959.03 kg CO₂\n- **RP_0300_0350**: 1716.78 kg CO₂\n- **RP_0350_0395p24**: 522.11 kg CO₂\n\nTotal CO₂ emissions from transport: 5118.02 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Break transport CO₂ down by roadpart.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Break transport CO₂ down by roadpart.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0025,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0122,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.007635399961145595,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\"}"
+          }
+        ],
+        "input_tokens": 2052,
+        "output_tokens": 228,
+        "total_tokens": 2280,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_049f1d281ee5f1bb006afd454bb8b087d08116abfcf05ffd02",
+          "resp_049f1d281ee5f1bb006afd454d625087d0b8ff8989aa39c3e8",
+          "resp_049f1d281ee5f1bb006afd454ef83887d0b00de58917575413",
+          "resp_049f1d281ee5f1bb006afd4550725087d085053d542f713d04"
+        ],
+        "request_ids": [
+          "req_643ca9db53a24e5f88b54cbc308e121a",
+          "req_bbef005ff53a40e287fe2c473c33c455",
+          "req_8fd19d4e5c014ed9b9d704341020a90f",
+          "req_265eaccad2374098b742b058d9fc3e2f"
+        ],
+        "request_seconds": [
+          1.6717,
+          1.5938,
+          1.4486,
+          2.3915
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0076,
+  "max_turns_reached": false,
+  "latency_s": 7.129,
+  "non_db_s": 7.1214,
+  "ended": "2026-11-18T06:27:30+00:00"
+}

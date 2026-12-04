@@ -1,0 +1,120 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q44",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:07:18+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The combined effect of decreasing the round-trip distance by 10% and simultaneously increasing the loaded speed by 10% results in a 13.59% reduction in transport CO₂ emissions. This change reduces CO₂ emissions by 695.41 kg.",
+  "structured_output": {
+    "raw_text": "The combined effect of decreasing the round-trip distance by 10% and simultaneously increasing the loaded speed by 10% results in a 13.59% reduction in transport CO₂ emissions. This change reduces CO₂ emissions by 695.41 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously in",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "combined_sensitivity_payload",
+        "args": [
+          "'transport'",
+          "[('RoundTrip_m', -10.0), ('SpeedLoaded_mps', 10.0)]"
+        ],
+        "kwargs": {},
+        "seconds": 0.0187,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.00948980002431199,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_combined_sensitivity",
+            "arguments": "{\"stage\":\"transport\",\"param_1\":\"RoundTrip_m\",\"delta_pct_1\":-10,\"param_2\":\"SpeedLoaded_mps\",\"delta_pct_2\":10}"
+          }
+        ],
+        "input_tokens": 2566,
+        "output_tokens": 103,
+        "total_tokens": 2669,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_00c3cf075c3556be006afd2477292487d0b1cc7914f86ed3f0",
+          "resp_00c3cf075c3556be006afd2479555487d0adc6525fffcae2ee"
+        ],
+        "request_ids": [
+          "req_ebad8a4b7adf4289a827485cc595bc1b",
+          "req_e6a5d50649e34a49a6c859694bad6eab"
+        ],
+        "request_seconds": [
+          1.7811,
+          2.0822
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0095,
+  "max_turns_reached": false,
+  "latency_s": 3.8876,
+  "non_db_s": 3.8781,
+  "ended": "2026-11-18T04:07:22+00:00"
+}

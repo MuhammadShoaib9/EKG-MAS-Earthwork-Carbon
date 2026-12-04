@@ -1,0 +1,110 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q18",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:24:52+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here is the breakdown of transport fuel and CO₂ emissions per task, separated by borrow and internal tasks:\n\n### Borrow Tasks\n- **RP_0200_0250**\n  - Fuel: 131.66 L\n  - CO₂: 342.3 kg\n\n- **RP_0250_0300**\n  - Fuel: 753.47 L\n  - CO₂: 1959.03 kg\n\n- **RP_0300_0350**\n  - Fuel: 660.3 L\n  - CO₂: 1716.78 kg\n\n- **RP_0350_0395p24**\n  - Fuel: 200.52 L\n  - CO₂: 521.35 kg\n\n### Internal Tasks\n- **RP_0000_0050**\n  - Fuel: 0.7 L\n  - CO₂: 1.82 kg\n\n- **RP_0050_0100**\n  - Fuel: 0.43 L\n  - CO₂: 1.12 kg\n\n- **RP_0100_0150**\n  - Fuel: 4.37 L\n  - CO₂: 11.35 kg\n\n- **RP_0150_0200**\n  - Fuel: 47.18 L\n  - CO₂: 122.68 kg\n\n- **RP_0200_0250**\n  - Fuel: 169.55 L\n  - CO₂: 440.82 kg\n\n- **RP_0350_0395p24**\n  - Fuel: 0.29 L\n  - CO₂: 0.76 kg\n\nBorrow tasks generally involve higher fuel consumption and CO₂ emissions compared to internal tasks.",
+  "structured_output": {
+    "raw_text": "Here is the breakdown of transport fuel and CO₂ emissions per task, separated by borrow and internal tasks:\n\n### Borrow Tasks\n- **RP_0200_0250**\n  - Fuel: 131.66 L\n  - CO₂: 342.3 kg\n\n- **RP_0250_0300**\n  - Fuel: 753.47 L\n  - CO₂: 1959.03 kg\n\n- **RP_0300_0350**\n  - Fuel: 660.3 L\n  - CO₂: 1716.78 kg\n\n- **RP_0350_0395p24**\n  - Fuel: 200.52 L\n  - CO₂: 521.35 kg\n\n### Internal Tasks\n- **RP_0000_0050**\n  - Fuel: 0.7 L\n  - CO₂: 1.82 kg\n\n- **RP_0050_0100**\n  - Fuel: 0.43 L\n  - CO₂: 1.12 kg\n\n- **RP_0100_0150**\n  - Fuel: 4.37 L\n  - CO₂: 11.35 kg\n\n- **RP_0150_0200**\n  - Fuel: 47.18 L\n  - CO₂: 122.68 kg\n\n- **RP_0200_0250**\n  - Fuel: 169.55 L\n  - CO₂: 440.82 kg\n\n- **RP_0350_0395p24**\n  - Fuel: 0.29 L\n  - CO₂: 0.76 kg\n\nBorrow tasks generally involve higher fuel consumption and CO₂ emissions compared to internal tasks."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_task'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0169,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.008643799985293299,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_task\"}"
+          }
+        ],
+        "input_tokens": 2918,
+        "output_tokens": 394,
+        "total_tokens": 3312,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_08775e13ebc70acb006afd52c4c53c87d0a88a5844c9eb3d0d",
+          "resp_08775e13ebc70acb006afd52c646e887d0abe5afc0f42d9220",
+          "resp_08775e13ebc70acb006afd52c83b8887d09ffbe779cabaa1e5"
+        ],
+        "request_ids": [
+          "req_0236052f94cb499da6bcf4a79d6e8d0b",
+          "req_07361eeddcf048d3ae880cbe6193ec2e",
+          "req_ef9a6e63a04145528ae364e194f26821"
+        ],
+        "request_seconds": [
+          1.5202,
+          1.9414,
+          5.1309
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0086,
+  "max_turns_reached": false,
+  "latency_s": 8.6165,
+  "non_db_s": 8.6079,
+  "ended": "2026-11-18T07:25:01+00:00"
+}

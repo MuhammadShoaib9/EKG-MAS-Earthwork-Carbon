@@ -1,0 +1,99 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q1",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What is the grand total CO₂ for the whole project?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:58:32+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The grand total CO₂ for the whole project is 6.656 tonnes.",
+  "structured_output": {
+    "raw_text": "The grand total CO₂ for the whole project is 6.656 tonnes."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the grand total CO₂ for the whole project?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the grand total CO₂ for the whole project?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.035,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.015552300028502941,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "get_project_total_co2",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1101,
+        "output_tokens": 32,
+        "total_tokens": 1133,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_049545378708792a006afd2268ce1487d0a7b7149096ad1686",
+          "resp_049545378708792a006afd226a510487d088baddb2c9ab65d9"
+        ],
+        "request_ids": [
+          "req_8c74fa9b71e14a5fb38c3daafc886d49",
+          "req_74464aa52e1d4a6e8309f62dceecf9b7"
+        ],
+        "request_seconds": [
+          1.6702,
+          1.4261
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0156,
+  "max_turns_reached": false,
+  "latency_s": 3.1393,
+  "non_db_s": 3.1237,
+  "ended": "2026-11-18T03:58:35+00:00"
+}

@@ -1,0 +1,99 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q2",
+  "category": "Project-Level Aggregate Queries",
+  "query": "Give me the total CO₂ for the project and a subtotal for each stage.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:58:35+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total CO₂ emissions for the project are 6.656 tonnes. Here are the subtotals for each stage:\n\n- **Transport:** 5.118 tonnes (76.9% of total)\n- **Compaction:** 0.903 tonnes (13.6% of total)\n- **Excavation:** 0.635 tonnes (9.5% of total)",
+  "structured_output": {
+    "raw_text": "The total CO₂ emissions for the project are 6.656 tonnes. Here are the subtotals for each stage:\n\n- **Transport:** 5.118 tonnes (76.9% of total)\n- **Compaction:** 0.903 tonnes (13.6% of total)\n- **Excavation:** 0.635 tonnes (9.5% of total)"
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Give me the total CO₂ for the project and a subtotal for each stage.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Give me the total CO₂ for the project and a subtotal for each stage.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0335,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.017354299954604357,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "get_project_total_co2",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1109,
+        "output_tokens": 95,
+        "total_tokens": 1204,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_05562b90dbbb6bac006afd226bbf4c87d084c17e589c44e8e0",
+          "resp_05562b90dbbb6bac006afd226d56b887d0a09af823875bb964"
+        ],
+        "request_ids": [
+          "req_a24ddc57cc934e95a2e88eb531451a07",
+          "req_615f5e1a713043a5ae3fa75b2664248a"
+        ],
+        "request_seconds": [
+          1.2401,
+          1.9364
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0174,
+  "max_turns_reached": false,
+  "latency_s": 3.2172,
+  "non_db_s": 3.1998,
+  "ended": "2026-11-18T03:58:38+00:00"
+}

@@ -1,0 +1,110 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q36",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "A contractor proposes increasing compaction passes from the current value by 10%. How does that affect compaction CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:02:33+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The current total CO₂ emissions from compaction are approximately 903.16 kg. Increasing compaction passes by 10% would proportionally increase the CO₂ emissions by the same percentage, assuming all other factors remain constant. Therefore, the CO₂ emissions would increase by about 90.32 kg, resulting in a new total of approximately 993.48 kg.",
+  "structured_output": {
+    "raw_text": "The current total CO₂ emissions from compaction are approximately 903.16 kg. Increasing compaction passes by 10% would proportionally increase the CO₂ emissions by the same percentage, assuming all other factors remain constant. Therefore, the CO₂ emissions would increase by about 90.32 kg, resulting in a new total of approximately 993.48 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "A contractor proposes increasing compaction passes from the current value by 10%. How does that affect compaction CO₂?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "A contractor proposes increasing compaction passes from the current value by 10%. How does that affect compaction CO₂?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0179,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.012132000032579526,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1074,
+        "output_tokens": 109,
+        "total_tokens": 1183,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0ebf51a297f712aa006afd1549ecd487d08caccaef71d0cdf6",
+          "resp_0ebf51a297f712aa006afd154b4db087d0976b14aa0104f16f",
+          "resp_0ebf51a297f712aa006afd154d966087d0a0bd6ed3b5d0d53c"
+        ],
+        "request_ids": [
+          "req_e9a67061db274c2990101b41dc7ea390",
+          "req_bb85982cac824f4583787caf0207ccdc",
+          "req_0098b096152440b585c591e82a8e6a01"
+        ],
+        "request_seconds": [
+          1.3373,
+          2.2874,
+          1.5815
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0121,
+  "max_turns_reached": false,
+  "latency_s": 5.232,
+  "non_db_s": 5.2199,
+  "ended": "2026-11-18T03:02:38+00:00"
+}

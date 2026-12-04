@@ -1,0 +1,110 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q19",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show compaction fuel and CO₂ per task, separated by CUT and FILL tasks.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:59:53+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here are the compaction fuel and CO₂ emissions per task, separated by CUT and FILL:\n\n- **CUT Tasks:**\n  - CO₂ Emissions: 6.33 kg\n  - Fuel Consumption: 2.44 L\n\n- **FILL Tasks:**\n  - CO₂ Emissions: 896.83 kg\n  - Fuel Consumption: 344.94 L\n\nThe FILL tasks account for the majority of the emissions and fuel consumption.",
+  "structured_output": {
+    "raw_text": "Here are the compaction fuel and CO₂ emissions per task, separated by CUT and FILL:\n\n- **CUT Tasks:**\n  - CO₂ Emissions: 6.33 kg\n  - Fuel Consumption: 2.44 L\n\n- **FILL Tasks:**\n  - CO₂ Emissions: 896.83 kg\n  - Fuel Consumption: 344.94 L\n\nThe FILL tasks account for the majority of the emissions and fuel consumption."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show compaction fuel and CO₂ per task, separated by CUT and FILL tasks.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show compaction fuel and CO₂ per task, separated by CUT and FILL tasks.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'cut_vs_fill'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0107,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.0056576000060886145,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"cut_vs_fill\"}"
+          }
+        ],
+        "input_tokens": 1227,
+        "output_tokens": 132,
+        "total_tokens": 1359,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_064f5df22887b4c5006afd22b9cd6487d09a85f9ee473bf3e0",
+          "resp_064f5df22887b4c5006afd22bb190487d0879ea5782f4fe6b5",
+          "resp_064f5df22887b4c5006afd22bcd7cc87d080d6f6fdec6e5daa"
+        ],
+        "request_ids": [
+          "req_c1776038a6b24be9b8775f603d03a2e0",
+          "req_9375d8e746a3464a883740f0c2b852a1",
+          "req_50b8b7392ecc4179a1b0677d4a915faa"
+        ],
+        "request_seconds": [
+          1.2506,
+          1.7403,
+          1.9202
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0057,
+  "max_turns_reached": false,
+  "latency_s": 4.9286,
+  "non_db_s": 4.9229,
+  "ended": "2026-11-18T03:59:58+00:00"
+}

@@ -1,0 +1,94 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q38",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:54+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"sensitivity\",\n  \"stage\": \"compaction\",\n  \"parameter\": \"LF\",\n  \"change_pct\": 12.0,\n  \"delta_pct\": 12.0,\n  \"base_CO2_kg\": 903.16,\n  \"new_CO2_kg\": 1011.54,\n  \"delta_CO2_kg\": 108.38,\n  \"impact_pct\": 12.0,\n  \"base_fuel_L\": 347.37,\n  \"new_fuel_L\": 389.06,\n  \"delta_fuel_L\": 41.68,\n  \"direction\": \"increase\"\n}",
+  "structured_output": {
+    "type": "sensitivity",
+    "stage": "compaction",
+    "parameter": "LF",
+    "change_pct": 12.0,
+    "delta_pct": 12.0,
+    "base_CO2_kg": 903.16,
+    "new_CO2_kg": 1011.54,
+    "delta_CO2_kg": 108.38,
+    "impact_pct": 12.0,
+    "base_fuel_L": 347.37,
+    "new_fuel_L": 389.06,
+    "delta_fuel_L": 41.68,
+    "direction": "increase"
+  },
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "run_sensitivity"
+  ],
+  "trace": {
+    "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+    "detected_intents": [
+      "sensitivity"
+    ],
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "run_sensitivity"
+    ],
+    "parameters": {
+      "stage": "compaction",
+      "parameter": "LF",
+      "delta_pct": 12.0
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "12.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.01798519998556003,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.018,
+  "max_turns_reached": false,
+  "latency_s": 0.0261,
+  "non_db_s": 0.0081,
+  "ended": "2026-11-18T02:57:54+00:00"
+}

@@ -1,0 +1,193 @@
+{
+  "run_id": "2216df8c",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q53",
+  "category": "Compound Queries",
+  "query": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:28:33+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "### Excavation Fuel Split\n\nThe excavation fuel consumption is split into idle, move, and work modes as follows:\n\n- **Total Fuel Consumption**: 244.17 L\n- **Idle Mode**: 14.44 L\n- **Move Mode**: 21.66 L\n- **Work Mode**: 208.07 L\n\n### Transport Fuel\n\nTransport-related data was not found in the IFC model, so the total transport fuel for the project cannot be calculated.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "ExcavationAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "get_entity_table",
+    "get_entity_table",
+    "calculate_excavation_formula",
+    "search_ifc_relations"
+  ],
+  "trace": {
+    "routed_agents": [
+      "ExcavationAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "get_entity_table",
+      "get_entity_table",
+      "calculate_excavation_formula",
+      "search_ifc_relations"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.002,
+        "depth": 0
+      },
+      {
+        "name": "get_entity_table",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0019,
+        "depth": 0
+      },
+      {
+        "name": "get_entity_table",
+        "args": [
+          "'IfcEarthworksCut'",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0022,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":3.2,\"cycl",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_relations",
+        "args": [
+          "'transport'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0008,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 6,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_entity_table",
+            "arguments": "{\"ifc_type\":\"IfcEarthworksCut\"}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_entity_table",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\"}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0}]\"}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "search_ifc_relations",
+            "arguments": "{\"query\":\"transport\"}"
+          }
+        ],
+        "input_tokens": 21740,
+        "output_tokens": 814,
+        "total_tokens": 22554,
+        "requests": 6,
+        "model_returned": null,
+        "response_ids": [
+          "resp_03d23681902e7b4c006afd61b1a5a487d08348ff7f18836233",
+          "resp_03d23681902e7b4c006afd61b3b15887d08138fdc71f5ee9c1",
+          "resp_03d23681902e7b4c006afd61b5e1d087d090e628f7d134aa8e",
+          "resp_03d23681902e7b4c006afd61b9290c87d0933db604bfc02f97",
+          "resp_03d23681902e7b4c006afd61be0c0487d089c7ff1eeb9c9a05",
+          "resp_03d23681902e7b4c006afd61bf897487d0a4480a2c9ab2a45f"
+        ],
+        "request_ids": [
+          "req_32da7fdf337f444c921ca71015f4ca5f",
+          "req_9c698e4ae51b4043ae975b73bfdf486f",
+          "req_0bd1c696a2f7411d8ddad9d171812541",
+          "req_4d8cb3274f3e4a3b95e4e593558b9f57",
+          "req_c2eb6e663ffc4105ac0fb112c1203452",
+          "req_04741daaa1d345cca698b5bd03ee5383"
+        ],
+        "request_seconds": [
+          2.0288,
+          2.1823,
+          3.2829,
+          4.8691,
+          1.4748,
+          2.0441
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 15.9057,
+  "non_db_s": 15.9057,
+  "ended": "2026-11-18T08:28:49+00:00"
+}

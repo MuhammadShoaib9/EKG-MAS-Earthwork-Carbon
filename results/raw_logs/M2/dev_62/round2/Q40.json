@@ -1,0 +1,313 @@
+{
+  "run_id": "8e71a043",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q40",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "If the excavation load factor is improved by 18% through better scheduling, how much CO₂ is avoided?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:48:09+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The baseline CO₂ emissions for excavation were 1873.54 kg. With an 18% improvement in the load factor, the emissions increased to 2210.77 kg. This indicates that the change did not avoid CO₂ but rather increased it by 337.23 kg.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "ExcavationAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "search_ifc_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula"
+  ],
+  "trace": {
+    "routed_agents": [
+      "ExcavationAgent"
+    ],
+    "functions_called": [
+      "search_ifc_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "If the excavation load factor is improved by 18% through better scheduling, how much CO₂ is avoided?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'excavation load factor'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0062,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21649",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21678",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21707",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21736",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21765",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21794",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21823",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21852",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1,\"cycle_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.6018,\"bucket_capacity_m3\":1,\"cycl",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 7,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"excavation load factor\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21649,\"limit\":200,\"offset\":0}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21678,\"limit\":200,\"offset\":0}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21707,\"limit\":200,\"offset\":0}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21736,\"limit\":200,\"offset\":0}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21765,\"limit\":200,\"offset\":0}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21794,\"limit\":200,\"offset\":0}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21823,\"limit\":200,\"offset\":0}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21852,\"limit\":200,\"offset\":0}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80}]\"}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.6018,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.6018,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.6018,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.6018,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.6018,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.6018,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":10,\\\"time_idle_pct\\\":10,\\\"time_move_pct\\\":10,\\\"time_work_pct\\\":80,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":10,\\\"power_work_pct\\\":80}]\"}"
+          }
+        ],
+        "input_tokens": 52081,
+        "output_tokens": 1286,
+        "total_tokens": 53367,
+        "requests": 7,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0df014bfc7c5343a006afd4a2a058887d0afec6b75bf6ecb14",
+          "resp_0df014bfc7c5343a006afd4a2bd81c87d0aabf446d32d604fa",
+          "resp_0df014bfc7c5343a006afd4a2d7bdc87d0b337af12c1adec8c",
+          "resp_0df014bfc7c5343a006afd4a30983087d0b86ade62c6ed3640",
+          "resp_0df014bfc7c5343a006afd4a335e9c87d08a8b1e81aa380431",
+          "resp_0df014bfc7c5343a006afd4a37c7d087d0ace3a4fec1e618be",
+          "resp_0df014bfc7c5343a006afd4a3b08f487d0af13266f7e341128"
+        ],
+        "request_ids": [
+          "req_be4f9b42c7e64b9db7d647c1eff30c2c",
+          "req_3003935fead84225a1a424ad21739126",
+          "req_6bcf48eea50e4a9ba361ca024b1de63c",
+          "req_7acabd13e8154ce496b3c0df3fbb6bcd",
+          "req_0c24e7a606b741feb774a5c7d9c8748e",
+          "req_ad848065ab774038a853fd72f244844b",
+          "req_2656af0bfc0146608bf4ddcb0ce4dc13"
+        ],
+        "request_seconds": [
+          1.86,
+          1.6504,
+          3.0439,
+          2.8084,
+          4.4193,
+          3.2514,
+          2.9362
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 19.993,
+  "non_db_s": 19.993,
+  "ended": "2026-11-18T06:48:29+00:00"
+}

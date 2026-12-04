@@ -1,0 +1,436 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q43",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:54+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"sensitivity_sweep\",\n  \"stage\": \"excavation\",\n  \"delta_pct\": 10.0,\n  \"mode\": \"both\",\n  \"ranking\": [\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"Bucket_m3\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 705.39,\n      \"delta_CO2_kg\": 70.54,\n      \"impact_pct\": 11.11,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 271.31,\n      \"delta_fuel_L\": 27.13,\n      \"direction\": \"increase\",\n      \"impact_rank\": 1,\n      \"abs_delta_CO2_kg\": 70.54\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"LF\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 571.37,\n      \"delta_CO2_kg\": -63.49,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 219.76,\n      \"delta_fuel_L\": -24.42,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 2,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"LF\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 698.34,\n      \"delta_CO2_kg\": 63.49,\n      \"impact_pct\": 10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 268.59,\n      \"delta_fuel_L\": 24.42,\n      \"direction\": \"increase\",\n      \"impact_rank\": 3,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"FuelRate_Lph\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 571.37,\n      \"delta_CO2_kg\": -63.49,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 219.76,\n      \"delta_fuel_L\": -24.42,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 4,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"FuelRate_Lph\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 698.34,\n      \"delta_CO2_kg\": 63.49,\n      \"impact_pct\": 10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 268.59,\n      \"delta_fuel_L\": 24.42,\n      \"direction\": \"increase\",\n      \"impact_rank\": 5,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"Cycle_min\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 571.37,\n      \"delta_CO2_kg\": -63.49,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 219.76,\n      \"delta_fuel_L\": -24.42,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 6,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"Cycle_min\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 698.34,\n      \"delta_CO2_kg\": 63.49,\n      \"impact_pct\": 10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 268.59,\n      \"delta_fuel_L\": 24.42,\n      \"direction\": \"increase\",\n      \"impact_rank\": 7,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"Bucket_m3\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 577.14,\n      \"delta_CO2_kg\": -57.71,\n      \"impact_pct\": -9.09,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 221.98,\n      \"delta_fuel_L\": -22.2,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 8,\n      \"abs_delta_CO2_kg\": 57.71\n    }\n  ],\n  \"parameters_ranked_by_impact\": [\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"Bucket_m3\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 705.39,\n      \"delta_CO2_kg\": 70.54,\n      \"impact_pct\": 11.11,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 271.31,\n      \"delta_fuel_L\": 27.13,\n      \"direction\": \"increase\",\n      \"impact_rank\": 1,\n      \"abs_delta_CO2_kg\": 70.54\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"LF\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 571.37,\n      \"delta_CO2_kg\": -63.49,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 219.76,\n      \"delta_fuel_L\": -24.42,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 2,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"LF\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 698.34,\n      \"delta_CO2_kg\": 63.49,\n      \"impact_pct\": 10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 268.59,\n      \"delta_fuel_L\": 24.42,\n      \"direction\": \"increase\",\n      \"impact_rank\": 3,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"FuelRate_Lph\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 571.37,\n      \"delta_CO2_kg\": -63.49,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 219.76,\n      \"delta_fuel_L\": -24.42,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 4,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"FuelRate_Lph\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 698.34,\n      \"delta_CO2_kg\": 63.49,\n      \"impact_pct\": 10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 268.59,\n      \"delta_fuel_L\": 24.42,\n      \"direction\": \"increase\",\n      \"impact_rank\": 5,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"Cycle_min\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 571.37,\n      \"delta_CO2_kg\": -63.49,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 219.76,\n      \"delta_fuel_L\": -24.42,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 6,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"Cycle_min\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 698.34,\n      \"delta_CO2_kg\": 63.49,\n      \"impact_pct\": 10.0,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 268.59,\n      \"delta_fuel_L\": 24.42,\n      \"direction\": \"increase\",\n      \"impact_rank\": 7,\n      \"abs_delta_CO2_kg\": 63.49\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"excavation\",\n      \"parameter\": \"Bucket_m3\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 634.85,\n      \"new_CO2_kg\": 577.14,\n      \"delta_CO2_kg\": -57.71,\n      \"impact_pct\": -9.09,\n      \"base_fuel_L\": 244.17,\n      \"new_fuel_L\": 221.98,\n      \"delta_fuel_L\": -22.2,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 8,\n      \"abs_delta_CO2_kg\": 57.71\n    }\n  ],\n  \"most_sensitive_param\": \"Bucket_m3\",\n  \"least_sensitive_param\": \"Bucket_m3\"\n}",
+  "structured_output": {
+    "type": "sensitivity_sweep",
+    "stage": "excavation",
+    "delta_pct": 10.0,
+    "mode": "both",
+    "ranking": [
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "Bucket_m3",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 705.39,
+        "delta_CO2_kg": 70.54,
+        "impact_pct": 11.11,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 271.31,
+        "delta_fuel_L": 27.13,
+        "direction": "increase",
+        "impact_rank": 1,
+        "abs_delta_CO2_kg": 70.54
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "LF",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 571.37,
+        "delta_CO2_kg": -63.49,
+        "impact_pct": -10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 219.76,
+        "delta_fuel_L": -24.42,
+        "direction": "decrease",
+        "impact_rank": 2,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "LF",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 698.34,
+        "delta_CO2_kg": 63.49,
+        "impact_pct": 10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 268.59,
+        "delta_fuel_L": 24.42,
+        "direction": "increase",
+        "impact_rank": 3,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "FuelRate_Lph",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 571.37,
+        "delta_CO2_kg": -63.49,
+        "impact_pct": -10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 219.76,
+        "delta_fuel_L": -24.42,
+        "direction": "decrease",
+        "impact_rank": 4,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "FuelRate_Lph",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 698.34,
+        "delta_CO2_kg": 63.49,
+        "impact_pct": 10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 268.59,
+        "delta_fuel_L": 24.42,
+        "direction": "increase",
+        "impact_rank": 5,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "Cycle_min",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 571.37,
+        "delta_CO2_kg": -63.49,
+        "impact_pct": -10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 219.76,
+        "delta_fuel_L": -24.42,
+        "direction": "decrease",
+        "impact_rank": 6,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "Cycle_min",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 698.34,
+        "delta_CO2_kg": 63.49,
+        "impact_pct": 10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 268.59,
+        "delta_fuel_L": 24.42,
+        "direction": "increase",
+        "impact_rank": 7,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "Bucket_m3",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 577.14,
+        "delta_CO2_kg": -57.71,
+        "impact_pct": -9.09,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 221.98,
+        "delta_fuel_L": -22.2,
+        "direction": "decrease",
+        "impact_rank": 8,
+        "abs_delta_CO2_kg": 57.71
+      }
+    ],
+    "parameters_ranked_by_impact": [
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "Bucket_m3",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 705.39,
+        "delta_CO2_kg": 70.54,
+        "impact_pct": 11.11,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 271.31,
+        "delta_fuel_L": 27.13,
+        "direction": "increase",
+        "impact_rank": 1,
+        "abs_delta_CO2_kg": 70.54
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "LF",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 571.37,
+        "delta_CO2_kg": -63.49,
+        "impact_pct": -10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 219.76,
+        "delta_fuel_L": -24.42,
+        "direction": "decrease",
+        "impact_rank": 2,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "LF",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 698.34,
+        "delta_CO2_kg": 63.49,
+        "impact_pct": 10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 268.59,
+        "delta_fuel_L": 24.42,
+        "direction": "increase",
+        "impact_rank": 3,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "FuelRate_Lph",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 571.37,
+        "delta_CO2_kg": -63.49,
+        "impact_pct": -10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 219.76,
+        "delta_fuel_L": -24.42,
+        "direction": "decrease",
+        "impact_rank": 4,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "FuelRate_Lph",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 698.34,
+        "delta_CO2_kg": 63.49,
+        "impact_pct": 10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 268.59,
+        "delta_fuel_L": 24.42,
+        "direction": "increase",
+        "impact_rank": 5,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "Cycle_min",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 571.37,
+        "delta_CO2_kg": -63.49,
+        "impact_pct": -10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 219.76,
+        "delta_fuel_L": -24.42,
+        "direction": "decrease",
+        "impact_rank": 6,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "Cycle_min",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 698.34,
+        "delta_CO2_kg": 63.49,
+        "impact_pct": 10.0,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 268.59,
+        "delta_fuel_L": 24.42,
+        "direction": "increase",
+        "impact_rank": 7,
+        "abs_delta_CO2_kg": 63.49
+      },
+      {
+        "type": "sensitivity",
+        "stage": "excavation",
+        "parameter": "Bucket_m3",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 634.85,
+        "new_CO2_kg": 577.14,
+        "delta_CO2_kg": -57.71,
+        "impact_pct": -9.09,
+        "base_fuel_L": 244.17,
+        "new_fuel_L": 221.98,
+        "delta_fuel_L": -22.2,
+        "direction": "decrease",
+        "impact_rank": 8,
+        "abs_delta_CO2_kg": 57.71
+      }
+    ],
+    "most_sensitive_param": "Bucket_m3",
+    "least_sensitive_param": "Bucket_m3"
+  },
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "run_sensitivity_sweep"
+  ],
+  "trace": {
+    "query": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+    "detected_intents": [
+      "sensitivity_sweep"
+    ],
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "run_sensitivity_sweep"
+    ],
+    "parameters": {
+      "stage": "excavation",
+      "delta_pct": 10.0
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "sensitivity_sweep_payload",
+        "args": [
+          "'excavation'",
+          "10.0",
+          "'both'"
+        ],
+        "kwargs": {},
+        "seconds": 0.2118,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 32,
+    "cypher_seconds": 0.1078886000905186,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 32,
+  "cypher_s": 0.1079,
+  "max_turns_reached": false,
+  "latency_s": 0.2121,
+  "non_db_s": 0.1042,
+  "ended": "2026-11-18T02:57:55+00:00"
+}

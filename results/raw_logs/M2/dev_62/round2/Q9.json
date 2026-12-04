@@ -1,0 +1,150 @@
+{
+  "run_id": "8e71a043",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q9",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What percentage of total project CO₂ does transport account for?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:37:57+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The IFC model does not contain direct CO₂ calculations for transport or the total project. The transport parameters are stored for later calculation, but no CO₂ values are computed within the model. Therefore, the percentage of total project CO₂ attributed to transport cannot be determined from the available data.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "search_ifc_properties",
+    "search_ifc_relations"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "search_ifc_properties",
+      "search_ifc_relations"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "What percentage of total project CO₂ does transport account for?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0035,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_relations",
+        "args": [
+          "'transport'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0006,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'CO2'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0095,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"CO2\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_relations",
+            "arguments": "{\"query\":\"transport\",\"limit\":50,\"offset\":0}"
+          }
+        ],
+        "input_tokens": 6922,
+        "output_tokens": 152,
+        "total_tokens": 7074,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0e15b4519496da79006afd47c54c8087d0aff9439e631be52d",
+          "resp_0e15b4519496da79006afd47c6cfdc87d0acf872cf0f293ebe",
+          "resp_0e15b4519496da79006afd47cce6a487d0a8b3b6ff103a39b4",
+          "resp_0e15b4519496da79006afd47d00c4487d0a483a1dd2b66a852"
+        ],
+        "request_ids": [
+          "req_cb4025be1b8c4ecdaaf2913fbea22bb5",
+          "req_7a67bda3a3fc4c2895a7b5c62b02971d",
+          "req_ea9489d724ad4b3ca5ece6f28603f73b",
+          "req_ca5f53fbbdbe4cf2abcee9bece5e7383"
+        ],
+        "request_seconds": [
+          1.4832,
+          6.1067,
+          3.1186,
+          4.8246
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 15.5597,
+  "non_db_s": 15.5597,
+  "ended": "2026-11-18T06:38:12+00:00"
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "588298b4",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q59",
+  "category": "Robustness Queries",
+  "query": "What is the embodied carbon of the asphalt layer?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:24:25+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The embodied carbon of the asphalt layer is out of scope for this model, and I cannot provide a number.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkSupervisor"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkSupervisor"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "What is the embodied carbon of the asphalt layer?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkSupervisor",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 328,
+        "output_tokens": 24,
+        "total_tokens": 352,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0fa2362e258137f5006afd1a69b45887d0a5fa3bf0d0681703"
+        ],
+        "request_ids": [
+          "req_4db08571de3448b8915c536d87a264a3"
+        ],
+        "request_seconds": [
+          1.5054
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 1.5085,
+  "non_db_s": 1.5085,
+  "ended": "2026-11-18T03:24:26+00:00"
+}

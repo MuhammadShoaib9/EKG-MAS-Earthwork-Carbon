@@ -1,0 +1,82 @@
+{
+  "run_id": "e2520871",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q41",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:19:07+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To rank the transport parameters by their CO₂ impact at a uniform ±10% perturbation, we need to calculate the CO₂ emissions for each transport task and then determine the impact of a ±10% change in each parameter. The parameters involved in transport CO₂ emissions are:\n\n1. Transport volume (loose)\n2. Carrying capacity\n3. Round trip distance\n4. Speed (loaded and empty)\n5. Load factor (loaded and empty)\n6. Fuel consumption rate\n\nLet's calculate the base CO₂ emissions for each transport task and then the impact of a ±10% change in each parameter.\n\n### Base CO₂ Emissions Calculation\n\n#### TT_INTERNAL_RP_0350_0395p24\n- **Transport Volume (Loose):** 99.264 m³\n- **Carrying Capacity:** 18.0 m³ (TractorScraper)\n- **Round Trip Distance:** 45.24 m\n- **Speed Loaded:** 4.0 m/s\n- **Speed Empty:** 8.0 m/s\n- **Load Factor Loaded:** 0.4\n- **Load Factor Empty:** 0.75\n- **Fuel Consumption Rate:** 40.0 L/h\n\n1. **Trips (N):** \n   \\[\n   N = \\lceil \\frac{99.264}{18.0} \\rceil = 6\n   \\]\n\n2. **One-way Distance (D):** \n   \\[\n   D = \\frac{45.24}{2} = 22.62 \\text{ m}\n   \\]\n\n3. **Time Loaded (t_loaded):** \n   \\[\n   t_{\\text{loaded}} = \\frac{22.62}{4.0} / 3600 = 0.00157 \\text{ hours}\n   \\]\n\n4. **Time Empty (t_empty):** \n   \\[\n   t_{\\text{empty}} = \\frac{22.62}{8.0} / 3600 = 0.00079 \\text{ hours}\n   \\]\n\n5. **Fuel (F):** \n   \\[\n   F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.2268 \\text{ L}\n   \\]\n\n6. **CO₂ Emissions:** \n   \\[\n   \\text{CO}_2 = 0.2268 \\times 2.6 = 0.5897 \\text{ kg}\n   \\]\n\n### Impact of ±10% Perturbation\n\nFor each parameter, calculate the new CO₂ emissions with a ±10% change and determine the percent change in CO₂ emissions.\n\n#### Transport Volume (Loose)\n- **+10%:** 109.1904 m³\n  - New Trips (N): \n    \\[\n    N = \\lceil \\frac{109.1904}{18.0} \\rceil = 7\n    \\]\n  - New Fuel (F): \n    \\[\n    F = 7 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.2646 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2646 \\times 2.6 = 0.6880 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.6880 - 0.5897}{0.5897} \\times 100 = 16.67\\%\n    \\]\n\n- **-10%:** 89.3376 m³\n  - New Trips (N): \n    \\[\n    N = \\lceil \\frac{89.3376}{18.0} \\rceil = 5\n    \\]\n  - New Fuel (F): \n    \\[\n    F = 5 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.1890 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.1890 \\times 2.6 = 0.4914 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.4914 - 0.5897}{0.5897} \\times 100 = -16.67\\%\n    \\]\n\n#### Carrying Capacity\n- **+10%:** 19.8 m³\n  - New Trips (N): \n    \\[\n    N = \\lceil \\frac{99.264}{19.8} \\rceil = 6\n    \\]\n  - No change in trips, so no change in CO₂ emissions.\n\n- **-10%:** 16.2 m³\n  - New Trips (N): \n    \\[\n    N = \\lceil \\frac{99.264}{16.2} \\rceil = 7\n    \\]\n  - New Fuel (F): \n    \\[\n    F = 7 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.2646 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2646 \\times 2.6 = 0.6880 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.6880 - 0.5897}{0.5897} \\times 100 = 16.67\\%\n    \\]\n\n#### Round Trip Distance\n- **+10%:** 49.764 m\n  - New One-way Distance (D): \n    \\[\n    D = \\frac{49.764}{2} = 24.882 \\text{ m}\n    \\]\n  - New Time Loaded (t_loaded): \n    \\[\n    t_{\\text{loaded}} = \\frac{24.882}{4.0} / 3600 = 0.00173 \\text{ hours}\n    \\]\n  - New Time Empty (t_empty): \n    \\[\n    t_{\\text{empty}} = \\frac{24.882}{8.0} / 3600 = 0.00086 \\text{ hours}\n    \\]\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.4 \\times 0.00173 + 0.75 \\times 0.00086) = 0.2495 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2495 \\times 2.6 = 0.6487 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.6487 - 0.5897}{0.5897} \\times 100 = 10.00\\%\n    \\]\n\n- **-10%:** 40.716 m\n  - New One-way Distance (D): \n    \\[\n    D = \\frac{40.716}{2} = 20.358 \\text{ m}\n    \\]\n  - New Time Loaded (t_loaded): \n    \\[\n    t_{\\text{loaded}} = \\frac{20.358}{4.0} / 3600 = 0.00141 \\text{ hours}\n    \\]\n  - New Time Empty (t_empty): \n    \\[\n    t_{\\text{empty}} = \\frac{20.358}{8.0} / 3600 = 0.00071 \\text{ hours}\n    \\]\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.4 \\times 0.00141 + 0.75 \\times 0.00071) = 0.2041 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2041 \\times 2.6 = 0.5307 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.5307 - 0.5897}{0.5897} \\times 100 = -10.00\\%\n    \\]\n\n#### Speed Loaded\n- **+10%:** 4.4 m/s\n  - New Time Loaded (t_loaded): \n    \\[\n    t_{\\text{loaded}} = \\frac{22.62}{4.4} / 3600 = 0.00143 \\text{ hours}\n    \\]\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.4 \\times 0.00143 + 0.75 \\times 0.00079) = 0.2186 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2186 \\times 2.6 = 0.5684 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.5684 - 0.5897}{0.5897} \\times 100 = -3.61\\%\n    \\]\n\n- **-10%:** 3.6 m/s\n  - New Time Loaded (t_loaded): \n    \\[\n    t_{\\text{loaded}} = \\frac{22.62}{3.6} / 3600 = 0.00175 \\text{ hours}\n    \\]\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.4 \\times 0.00175 + 0.75 \\times 0.00079) = 0.2350 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2350 \\times 2.6 = 0.6110 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.6110 - 0.5897}{0.5897} \\times 100 = 3.61\\%\n    \\]\n\n#### Speed Empty\n- **+10%:** 8.8 m/s\n  - New Time Empty (t_empty): \n    \\[\n    t_{\\text{empty}} = \\frac{22.62}{8.8} / 3600 = 0.00072 \\text{ hours}\n    \\]\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00072) = 0.2214 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2214 \\times 2.6 = 0.5756 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.5756 - 0.5897}{0.5897} \\times 100 = -2.39\\%\n    \\]\n\n- **-10%:** 7.2 m/s\n  - New Time Empty (t_empty): \n    \\[\n    t_{\\text{empty}} = \\frac{22.62}{7.2} / 3600 = 0.00087 \\text{ hours}\n    \\]\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00087) = 0.2322 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2322 \\times 2.6 = 0.6037 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.6037 - 0.5897}{0.5897} \\times 100 = 2.39\\%\n    \\]\n\n#### Load Factor Loaded\n- **+10%:** 0.44\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.44 \\times 0.00157 + 0.75 \\times 0.00079) = 0.2304 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2304 \\times 2.6 = 0.5990 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.5990 - 0.5897}{0.5897} \\times 100 = 1.57\\%\n    \\]\n\n- **-10%:** 0.36\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.36 \\times 0.00157 + 0.75 \\times 0.00079) = 0.2232 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2232 \\times 2.6 = 0.5803 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.5803 - 0.5897}{0.5897} \\times 100 = -1.57\\%\n    \\]\n\n#### Load Factor Empty\n- **+10%:** 0.825\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.825 \\times 0.00079) = 0.2316 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2316 \\times 2.6 = 0.6022 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.6022 - 0.5897}{0.5897} \\times 100 = 2.12\\%\n    \\]\n\n- **-10%:** 0.675\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.675 \\times 0.00079) = 0.2220 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2220 \\times 2.6 = 0.5772 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.5772 - 0.5897}{0.5897} \\times 100 = -2.12\\%\n    \\]\n\n#### Fuel Consumption Rate\n- **+10%:** 44.0 L/h\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 44.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.2495 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2495 \\times 2.6 = 0.6487 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.6487 - 0.5897}{0.5897} \\times 100 = 10.00\\%\n    \\]\n\n- **-10%:** 36.0 L/h\n  - New Fuel (F): \n    \\[\n    F = 6 \\times 36.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.2041 \\text{ L}\n    \\]\n  - New CO₂: \n    \\[\n    \\text{CO}_2 = 0.2041 \\times 2.6 = 0.5307 \\text{ kg}\n    \\]\n  - Percent Change: \n    \\[\n    \\frac{0.5307 - 0.5897}{0.5897} \\times 100 = -10.00\\%\n    \\]\n\n### Ranking by CO₂ Impact\n\n1. **Transport Volume (Loose):** ±16.67%\n2. **Carrying Capacity:** ±16.67%\n3. **Round Trip Distance:** ±10.00%\n4. **Fuel Consumption Rate:** ±10.00%\n5. **Speed Loaded:** ±3.61%\n6. **Speed Empty:** ±2.39%\n7. **Load Factor Empty:** ±2.12%\n8. **Load Factor Loaded:** ±1.57%\n\nThis ranking shows the relative sensitivity of CO₂ emissions to a ±10% change in each parameter.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18763,
+        "output_tokens": 3802,
+        "total_tokens": 22565,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0b190a285cf05953006afd6d8bffa087d0a38760f2e18e7779"
+        ],
+        "request_ids": [
+          "req_15f760ddbe3f495eab6e44fa44b03de6"
+        ],
+        "request_seconds": [
+          32.4658
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 32.4686,
+  "non_db_s": 32.4686,
+  "ended": "2026-11-18T09:19:40+00:00"
+}

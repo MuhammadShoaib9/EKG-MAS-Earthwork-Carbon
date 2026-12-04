@@ -1,0 +1,234 @@
+{
+  "run_id": "588298b4",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q58",
+  "category": "Robustness Queries",
+  "query": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:24:04+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: Reducing the round-trip haul distance by 120% results in a negative distance, which is not feasible. Therefore, the calculation yields negative values for fuel and CO2, indicating an error in the scenario setup. Please provide a valid reduction percentage or scenario.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "list_ifc_entities",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "search_ifc_properties",
+    "calculate_transport_formula"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "list_ifc_entities",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "search_ifc_properties",
+      "calculate_transport_formula"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0071,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0024,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21274",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21253",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21232",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'round_trip_m'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0058,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_formula",
+        "args": [
+          "'[{\"volume_loose_m3\":15.0,\"round_trip_m\":-2000.0,\"capacity_m3\":15.0,\"fuel_rate_L",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 7,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21232}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21253}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21274}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"round_trip_m\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"volume_loose_m3\\\":15.0,\\\"round_trip_m\\\":-2000.0,\\\"capacity_m3\\\":15.0,\\\"fuel_rate_L_per_h\\\":8.7,\\\"load_factor_loaded\\\":0.45,\\\"load_factor_empty\\\":0.8,\\\"speed_loaded_mps\\\":3.0,\\\"speed_empty_mps\\\":6.0},{\\\"volume_loose_m3\\\":18.0,\\\"round_trip_m\\\":-2000.0,\\\"capacity_m3\\\":18.0,\\\"fuel_rate_L_per_h\\\":40.0,\\\"load_factor_loaded\\\":0.4,\\\"load_factor_empty\\\":0.75,\\\"speed_loaded_mps\\\":4.0,\\\"speed_empty_mps\\\":8.0},{\\\"volume_loose_m3\\\":25.0,\\\"round_trip_m\\\":-2000.0,\\\"capacity_m3\\\":25.0,\\\"fuel_rate_L_per_h\\\":20.0,\\\"load_factor_loaded\\\":0.25,\\\"load_factor_empty\\\":0.5,\\\"speed_loaded_mps\\\":8.0,\\\"speed_empty_mps\\\":12.0}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          }
+        ],
+        "input_tokens": 23166,
+        "output_tokens": 463,
+        "total_tokens": 23629,
+        "requests": 7,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0fad98e48fc8d8fb006afd1a54b58c87d09e8c6adf078cac2c",
+          "resp_0fad98e48fc8d8fb006afd1a56437887d097bbf36d32501f0b",
+          "resp_0fad98e48fc8d8fb006afd1a57c30087d0b87a4cdc6af2377b",
+          "resp_0fad98e48fc8d8fb006afd1a62363087d0983ed0f881c90aaf",
+          "resp_0fad98e48fc8d8fb006afd1a6402a887d0a5a4a120e46334c6",
+          "resp_0fad98e48fc8d8fb006afd1a6587ec87d081737ff75df78525",
+          "resp_0fad98e48fc8d8fb006afd1a67dc0887d0b1d0faae8e1a11cf"
+        ],
+        "request_ids": [
+          "req_9f3020bb3d6545e4a746a3f9a989cb4e",
+          "req_11f84574814d45769ce0499572cdc71c",
+          "req_838d422acbd942799b092b28cb518ec7",
+          "req_0aff625b8e464332bd489a9eb746c33b",
+          "req_78cb4e3abb894191b2592a24eb247cd2",
+          "req_86f0a22b663d42a7a59679316b7bd330",
+          "req_a6dd4740a9204c5c99ae3387d26123eb"
+        ],
+        "request_seconds": [
+          1.5524,
+          1.4284,
+          10.4978,
+          1.7939,
+          1.5058,
+          2.3314,
+          1.8539
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 21.0036,
+  "non_db_s": 21.0036,
+  "ended": "2026-11-18T03:24:25+00:00"
+}

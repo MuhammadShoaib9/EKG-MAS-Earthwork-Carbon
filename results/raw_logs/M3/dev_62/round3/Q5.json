@@ -1,0 +1,99 @@
+{
+  "run_id": "b7b30e3d",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q5",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What is the total compaction CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:58:04+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total CO₂ emissions from compaction are 903.16 kg.",
+  "structured_output": {
+    "raw_text": "The total CO₂ emissions from compaction are 903.16 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total compaction CO₂?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction CO₂?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0276,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.011726900062058121,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "get_project_total_co2",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1095,
+        "output_tokens": 31,
+        "total_tokens": 1126,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0465df6cdf54bed9006afd689d28d487d0bbf787aeb5ec08eb",
+          "resp_0465df6cdf54bed9006afd689eda0487d0a2e9dd1a00329341"
+        ],
+        "request_ids": [
+          "req_71417f1eb09541b3bbf37eef5ff2f5bd",
+          "req_8a21146ee7344b7a934288b93413e32e"
+        ],
+        "request_seconds": [
+          1.6863,
+          1.3998
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0117,
+  "max_turns_reached": false,
+  "latency_s": 3.1188,
+  "non_db_s": 3.1071,
+  "ended": "2026-11-18T08:58:07+00:00"
+}

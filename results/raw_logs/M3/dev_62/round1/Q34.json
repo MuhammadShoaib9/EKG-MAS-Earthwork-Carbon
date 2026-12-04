@@ -1,0 +1,90 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q34",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:00:58+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The impact of raising the transport loaded load factor by 20% is out of scope for the current model. The tools available do not provide functionality to simulate changes in load factors or their direct impact on CO₂ emissions.",
+  "structured_output": {
+    "raw_text": "The impact of raising the transport loaded load factor by 20% is out of scope for the current model. The tools available do not provide functionality to simulate changes in load factors or their direct impact on CO₂ emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [],
+        "input_tokens": 774,
+        "output_tokens": 59,
+        "total_tokens": 833,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_051ae6087450abf8006afd22fa936087d0b3d2399e00eab9a7",
+          "resp_051ae6087450abf8006afd22fbe27087d08b7bcc4e34389c14"
+        ],
+        "request_ids": [
+          "req_5eeb1e0d4817462bb8e58bdd205319a3",
+          "req_98d25882e051451697860807881a58c7"
+        ],
+        "request_seconds": [
+          1.3206,
+          1.5606
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 2.8868,
+  "non_db_s": 2.8868,
+  "ended": "2026-11-18T04:01:01+00:00"
+}

@@ -1,0 +1,8 @@
+# M3 = no supervisor, no router, no splitter: analyst entry agent with handoffs
+name: M3
+backend: m1_v2
+data: graph
+router: "off"
+splitter: "off"
+architecture: no_supervisor
+agents: analyst entry agent + 4 specialists

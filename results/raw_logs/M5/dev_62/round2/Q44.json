@@ -1,0 +1,82 @@
+{
+  "run_id": "43caa9e6",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q44",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:43:41+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To evaluate the combined effect on transport CO₂, we need to calculate the CO₂ emissions for transport tasks before and after the changes. We'll use the transport equation provided and the data from the model extract.\n\n### Initial Calculation\n\nFor each transport task, calculate the initial CO₂ emissions:\n\n1. **Determine the number of trips (N):**\n   \\[\n   N = \\text{ceil}(V_{\\text{loose}} / C)\n   \\]\n\n2. **Calculate one-way distance (D):**\n   \\[\n   D = D_{\\text{roundtrip}} / 2\n   \\]\n\n3. **Calculate time loaded (t_loaded) and time empty (t_empty):**\n   \\[\n   t_{\\text{loaded}} = (D / v_{\\text{loaded}}) / 3600\n   \\]\n   \\[\n   t_{\\text{empty}} = (D / v_{\\text{empty}}) / 3600\n   \\]\n\n4. **Calculate fuel consumption (F):**\n   \\[\n   F = N \\times r \\times (LF_{\\text{loaded}} \\times t_{\\text{loaded}} + LF_{\\text{empty}} \\times t_{\\text{empty}})\n   \\]\n\n5. **Calculate CO₂ emissions:**\n   \\[\n   \\text{CO2} = F \\times \\text{DieselEF}\n   \\]\n\n### Adjusted Calculation\n\nApply the changes: decrease round-trip distance by 10% and increase loaded speed by 10%.\n\n1. **Adjusted round-trip distance:**\n   \\[\n   D_{\\text{roundtrip, new}} = D_{\\text{roundtrip}} \\times 0.9\n   \\]\n\n2. **Adjusted loaded speed:**\n   \\[\n   v_{\\text{loaded, new}} = v_{\\text{loaded}} \\times 1.1\n   \\]\n\n3. **Recalculate one-way distance (D), time loaded (t_loaded), and time empty (t_empty) with new values.**\n\n4. **Recalculate fuel consumption (F) and CO₂ emissions with new values.**\n\n### Example Calculation for One Task\n\nLet's calculate for `TT_INTERNAL_RP_0350_0395p24`:\n\n- **Initial Values:**\n  - \\( V_{\\text{loose}} = 99.264 \\, \\text{m}^3 \\)\n  - \\( C = 18.0 \\, \\text{m}^3 \\) (TractorScraper)\n  - \\( D_{\\text{roundtrip}} = 45.24 \\, \\text{m} \\)\n  - \\( v_{\\text{loaded}} = 4.0 \\, \\text{m/s} \\)\n  - \\( v_{\\text{empty}} = 8.0 \\, \\text{m/s} \\)\n  - \\( r = 40.0 \\, \\text{L/h} \\)\n  - \\( LF_{\\text{loaded}} = 0.4 \\)\n  - \\( LF_{\\text{empty}} = 0.75 \\)\n  - DieselEF = 2.6 kgCO2/L\n\n- **Initial Calculation:**\n  - \\( N = \\text{ceil}(99.264 / 18.0) = 6 \\)\n  - \\( D = 45.24 / 2 = 22.62 \\, \\text{m} \\)\n  - \\( t_{\\text{loaded}} = (22.62 / 4.0) / 3600 = 0.00157 \\, \\text{h} \\)\n  - \\( t_{\\text{empty}} = (22.62 / 8.0) / 3600 = 0.00079 \\, \\text{h} \\)\n  - \\( F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.3024 \\, \\text{L} \\)\n  - CO2 = \\( 0.3024 \\times 2.6 = 0.78624 \\, \\text{kgCO2} \\)\n\n- **Adjusted Calculation:**\n  - \\( D_{\\text{roundtrip, new}} = 45.24 \\times 0.9 = 40.716 \\, \\text{m} \\)\n  - \\( D_{\\text{new}} = 40.716 / 2 = 20.358 \\, \\text{m} \\)\n  - \\( v_{\\text{loaded, new}} = 4.0 \\times 1.1 = 4.4 \\, \\text{m/s} \\)\n  - \\( t_{\\text{loaded, new}} = (20.358 / 4.4) / 3600 = 0.00129 \\, \\text{h} \\)\n  - \\( t_{\\text{empty, new}} = (20.358 / 8.0) / 3600 = 0.00071 \\, \\text{h} \\)\n  - \\( F_{\\text{new}} = 6 \\times 40.0 \\times (0.4 \\times 0.00129 + 0.75 \\times 0.00071) = 0.24864 \\, \\text{L} \\)\n  - CO2_new = \\( 0.24864 \\times 2.6 = 0.646464 \\, \\text{kgCO2} \\)\n\n### Percent Change\n\nCalculate the percent change in CO₂ emissions:\n\n\\[\n\\text{Percent Change} = 100 \\times \\frac{0.646464 - 0.78624}{0.78624} = -17.76\\%\n\\]\n\n### Conclusion\n\nThe combined effect of a 10% decrease in round-trip distance and a 10% increase in loaded speed results in a 17.76% reduction in CO₂ emissions for this transport task. Repeat similar calculations for other tasks to find the overall effect.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously in",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18771,
+        "output_tokens": 1277,
+        "total_tokens": 20048,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0a522c3edd01400f006afd572dd0a887d0a987db4ca4a70c59"
+        ],
+        "request_ids": [
+          "req_0d4909ef3b0a4fc298962a2e8a3e0866"
+        ],
+        "request_seconds": [
+          10.2388
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 10.2436,
+  "non_db_s": 10.2436,
+  "ended": "2026-11-18T07:43:51+00:00"
+}

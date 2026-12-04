@@ -1,0 +1,290 @@
+{
+  "run_id": "2216df8c",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q60",
+  "category": "Robustness Queries",
+  "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:29:44+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: Excavation is currently the only stage with CO2 data available, contributing 100% of the total project CO2 emissions.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "get_entity_table",
+    "get_entity_table",
+    "search_ifc_relations",
+    "search_ifc_properties",
+    "search_ifc_properties",
+    "search_ifc_properties",
+    "search_ifc_properties",
+    "calculate_excavation_formula",
+    "combine_stage_totals"
+  ],
+  "trace": {
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "get_entity_table",
+      "get_entity_table",
+      "search_ifc_relations",
+      "search_ifc_properties",
+      "search_ifc_properties",
+      "search_ifc_properties",
+      "search_ifc_properties",
+      "calculate_excavation_formula",
+      "combine_stage_totals"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Since excavation is the largest emitter, what is its share of total project CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0046,
+        "depth": 0
+      },
+      {
+        "name": "get_entity_table",
+        "args": [
+          "'IfcEarthworksCut'",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0031,
+        "depth": 0
+      },
+      {
+        "name": "get_entity_table",
+        "args": [
+          "'IfcEarthworksFill'",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0023,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_relations",
+        "args": [
+          "'excavation'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0007,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'excavation'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0057,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'fuel_rate_L_per_h'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0071,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'bucket_capacity_m3'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0055,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'cycle_time_min'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0055,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":3.2,\"cycl",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "combine_stage_totals",
+        "args": [
+          "'[{\"stage\":\"excavation\",\"total_CO2_kg\":634.85}]'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 9,
+        "final_agent": "AnalystAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "AnalystAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_entity_table",
+            "arguments": "{\"ifc_type\":\"IfcEarthworksCut\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_entity_table",
+            "arguments": "{\"ifc_type\":\"IfcEarthworksFill\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "search_ifc_relations",
+            "arguments": "{\"query\":\"excavation\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"excavation\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"fuel_rate_L_per_h\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"bucket_capacity_m3\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"cycle_time_min\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":3.2,\\\"cycle_time_min\\\":0.32,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25.0,\\\"time_move_pct\\\":15.0,\\\"time_work_pct\\\":60.0,\\\"power_idle_pct\\\":10.0,\\\"power_move_pct\\\":25.0,\\\"power_work_pct\\\":60.0}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "combine_stage_totals",
+            "arguments": "{\"stage_totals_json\":\"[{\\\"stage\\\":\\\"excavation\\\",\\\"total_CO2_kg\\\":634.85}]\"}"
+          }
+        ],
+        "input_tokens": 49813,
+        "output_tokens": 881,
+        "total_tokens": 50694,
+        "requests": 9,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0b1dcab8dd130130006afd61f91d9087d091a84c466dd71397",
+          "resp_0b1dcab8dd130130006afd61fa63ac87d084ee8f9ef518345b",
+          "resp_0b1dcab8dd130130006afd61fbc4c087d09c053ada8c59af9f",
+          "resp_0b1dcab8dd130130006afd61fd8ba087d08be1225a2b4700f9",
+          "resp_0b1dcab8dd130130006afd61ff947887d0af879eae52fe35f9",
+          "resp_0b1dcab8dd130130006afd620274b887d09ca445d40ce17d51",
+          "resp_0b1dcab8dd130130006afd6204dea487d0b949479b68f09dde",
+          "resp_0b1dcab8dd130130006afd6209b1e487d08a85937d7142ffe4",
+          "resp_0b1dcab8dd130130006afd620bf0dc87d0b9c16df5cd97e1f6"
+        ],
+        "request_ids": [
+          "req_af5175afecbb42c4a3ae8f1b4309ef9b",
+          "req_b5597b1b07e041c784d77a6b963e523d",
+          "req_099d9e37b9cd4b6e8dc465573ddb8597",
+          "req_b30a887844bb41f7ac523c0732f5d37e",
+          "req_0ca395ba4a4849a9b16a251ddc07e02a",
+          "req_d34086f106c247fdb2eda464304fe4ee",
+          "req_a95d4b3ae0294378bf043515dd3c5b39",
+          "req_480623b227fe4bf79d5b5a2c22fbcb48",
+          "req_496afabb6a2d4726a80d99c28dcfc011"
+        ],
+        "request_seconds": [
+          1.2567,
+          1.3818,
+          1.7603,
+          2.0258,
+          2.8415,
+          2.386,
+          4.8459,
+          2.1986,
+          1.7399
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 20.4982,
+  "non_db_s": 20.4982,
+  "ended": "2026-11-18T08:30:05+00:00"
+}

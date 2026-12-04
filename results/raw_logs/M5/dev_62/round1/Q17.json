@@ -1,0 +1,82 @@
+{
+  "run_id": "bf9a9100",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q17",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "For excavation, show fuel split into idle, move, and work modes.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:14:36+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To calculate the fuel consumption for excavation split into idle, move, and work modes, we use the following equations:\n\n1. **Bucket Passes**: \n   \\[\n   \\text{bucket passes} = \\frac{\\text{cut volume bank}}{\\text{bucket capacity}}\n   \\]\n\n2. **Work Hours**: \n   \\[\n   \\text{work hours} = \\frac{\\text{bucket passes} \\times \\text{cycle time (min)}}{60}\n   \\]\n\n3. **Total Hours**: \n   \\[\n   \\text{total hours} = \\frac{\\text{work hours}}{\\left(\\frac{\\text{ModeTime\\_Work\\_pct}}{100}\\right)}\n   \\]\n\n4. **Fuel Consumption**: \n   \\[\n   F = \\sum_{\\text{modes}} \\left( r \\times \\left(\\frac{\\text{ModePower\\_mode\\_pct}}{100}\\right) \\times LF \\times \\text{total hours} \\times \\left(\\frac{\\text{ModeTime\\_mode\\_pct}}{100}\\right) \\right)\n   \\]\n\nWhere:\n- \\( r = 39.7 \\, \\text{L/h} \\) (fuel consumption rate)\n- \\( \\text{LF} = 0.51 \\) (load factor)\n- Mode percentages are given in the model.\n\n### Example Calculation for Zone RP_0000_0050\n\n**Inputs:**\n- Cut Volume Bank: 5752.485 m³\n- Bucket Capacity: 3.2 m³\n- Cycle Time: 0.32 min\n\n**Calculations:**\n\n1. **Bucket Passes**:\n   \\[\n   \\text{bucket passes} = \\frac{5752.485}{3.2} = 1797.652\n   \\]\n\n2. **Work Hours**:\n   \\[\n   \\text{work hours} = \\frac{1797.652 \\times 0.32}{60} = 9.589 \\, \\text{hours}\n   \\]\n\n3. **Total Hours**:\n   \\[\n   \\text{total hours} = \\frac{9.589}{0.6} = 15.982 \\, \\text{hours}\n   \\]\n\n4. **Fuel Consumption**:\n\n   - **Idle Mode**:\n     \\[\n     F_{\\text{idle}} = 39.7 \\times 0.1 \\times 0.51 \\times 15.982 \\times 0.25 = 8.086 \\, \\text{L}\n     \\]\n\n   - **Move Mode**:\n     \\[\n     F_{\\text{move}} = 39.7 \\times 0.25 \\times 0.51 \\times 15.982 \\times 0.15 = 19.366 \\, \\text{L}\n     \\]\n\n   - **Work Mode**:\n     \\[\n     F_{\\text{work}} = 39.7 \\times 0.6 \\times 0.51 \\times 15.982 \\times 0.6 = 116.366 \\, \\text{L}\n     \\]\n\n**Total Fuel**:\n\\[\nF_{\\text{total}} = F_{\\text{idle}} + F_{\\text{move}} + F_{\\text{work}} = 8.086 + 19.366 + 116.366 = 143.818 \\, \\text{L}\n\\]\n\nThis process can be repeated for each zone to find the fuel split into idle, move, and work modes.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "For excavation, show fuel split into idle, move, and work modes.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18760,
+        "output_tokens": 762,
+        "total_tokens": 19522,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_039ce8af0114fb05006afd262ccd2087d0b49da0a16466ac95"
+        ],
+        "request_ids": [
+          "req_aeaa44aefac341258e22b655171763bf"
+        ],
+        "request_seconds": [
+          6.4779
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 6.4793,
+  "non_db_s": 6.4793,
+  "ended": "2026-11-18T04:14:42+00:00"
+}

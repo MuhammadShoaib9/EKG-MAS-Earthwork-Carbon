@@ -1,0 +1,8 @@
+# M5 = LLM only. Raw IFC property extract in the prompt, no tools, no graph (LLM does all arithmetic).
+name: M5
+backend: m5_v2
+data: ifc_extract_in_prompt
+router: "off"
+splitter: "off"
+architecture: no_tools
+agents: one agent, no tools

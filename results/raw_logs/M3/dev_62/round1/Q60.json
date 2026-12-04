@@ -1,0 +1,106 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q60",
+  "category": "Robustness Queries",
+  "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:02:46+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: Transport is the largest emitter, not excavation.\n\nExcavation's share of the total project CO2 is 9.5%.",
+  "structured_output": {
+    "raw_text": "Correction: Transport is the largest emitter, not excavation.\n\nExcavation's share of the total project CO2 is 9.5%."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Since excavation is the largest emitter, what is its share of total project CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0307,
+        "depth": 1
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0307,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.01547690000734292,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1125,
+        "output_tokens": 42,
+        "total_tokens": 1167,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_01c38dda45d54cc4006afd2366e2f087d0843ebdaa17912e42",
+          "resp_01c38dda45d54cc4006afd2368458887d092a295807ee211df"
+        ],
+        "request_ids": [
+          "req_87193150165d4c13b5de3814704f3c97",
+          "req_541a38649fc14637af41a3aa3ea1ecfa"
+        ],
+        "request_seconds": [
+          1.3607,
+          1.4202
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0155,
+  "max_turns_reached": false,
+  "latency_s": 2.821,
+  "non_db_s": 2.8055,
+  "ended": "2026-11-18T04:02:49+00:00"
+}

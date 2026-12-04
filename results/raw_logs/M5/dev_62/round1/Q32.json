@@ -1,0 +1,82 @@
+{
+  "run_id": "bf9a9100",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q32",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:18:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To determine the sensitivity of transport CO₂ to a 12% rise in loaded speed, we need to calculate the change in fuel consumption and CO₂ emissions for transport tasks. We'll use the transport equation provided and focus on the tasks where the loaded speed is relevant.\n\n### Step-by-Step Calculation\n\n1. **Identify Relevant Transport Tasks:**\n   - We have two types of transport tasks: INTERNAL_CUT_TO_FILL and BORROW_TO_FILL.\n   - Each task has a specific hauler with defined speeds.\n\n2. **Calculate Original Fuel Consumption for a Task:**\n   - For example, consider the task `TT_INTERNAL_RP_0350_0395p24` using the `TractorScraper`.\n   - **Parameters:**\n     - TransportVolume_Loose_m3 = 99.264\n     - CarryingCapacity_m3 = 18.0\n     - RoundTripDistance_m = 45.24\n     - SpeedLoaded_mps = 4.0\n     - SpeedEmpty_mps = 8.0\n     - FuelConsumptionRate_L_per_h = 40.0\n     - LoadFactorLoaded = 0.4\n     - LoadFactorEmpty = 0.75\n\n   - **Calculate Trips (N):**\n     \\[\n     N = \\lceil \\frac{99.264}{18.0} \\rceil = 6\n     \\]\n\n   - **Calculate Time (t_loaded and t_empty):**\n     \\[\n     D = \\frac{45.24}{2} = 22.62 \\text{ m}\n     \\]\n     \\[\n     t_{\\text{loaded}} = \\frac{22.62}{4.0} / 3600 = 0.00157 \\text{ hours}\n     \\]\n     \\[\n     t_{\\text{empty}} = \\frac{22.62}{8.0} / 3600 = 0.000785 \\text{ hours}\n     \\]\n\n   - **Calculate Fuel (F):**\n     \\[\n     F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.000785)\n     \\]\n     \\[\n     F = 6 \\times 40.0 \\times (0.000628 + 0.000589)\n     \\]\n     \\[\n     F = 6 \\times 40.0 \\times 0.001217 = 0.29208 \\text{ L}\n     \\]\n\n3. **Calculate CO₂ Emissions:**\n   - DieselEF_kgCO2_per_L = 2.6\n   \\[\n   \\text{CO}_2 = 0.29208 \\times 2.6 = 0.759408 \\text{ kgCO}_2\n   \\]\n\n4. **Calculate New Fuel Consumption with Increased Speed:**\n   - New SpeedLoaded_mps = 4.0 \\times 1.12 = 4.48\n   \\[\n   t_{\\text{loaded,new}} = \\frac{22.62}{4.48} / 3600 = 0.00141 \\text{ hours}\n   \\]\n\n   - **New Fuel (F_new):**\n     \\[\n     F_{\\text{new}} = 6 \\times 40.0 \\times (0.4 \\times 0.00141 + 0.75 \\times 0.000785)\n     \\]\n     \\[\n     F_{\\text{new}} = 6 \\times 40.0 \\times (0.000564 + 0.000589)\n     \\]\n     \\[\n     F_{\\text{new}} = 6 \\times 40.0 \\times 0.001153 = 0.27672 \\text{ L}\n     \\]\n\n5. **Calculate New CO₂ Emissions:**\n   \\[\n   \\text{CO}_2_{\\text{new}} = 0.27672 \\times 2.6 = 0.719472 \\text{ kgCO}_2\n   \\]\n\n6. **Calculate Percent Change in CO₂:**\n   \\[\n   \\text{Percent Change} = 100 \\times \\frac{0.719472 - 0.759408}{0.759408} = -5.26\\%\n   \\]\n\n### Conclusion\nThe CO₂ emissions for transport decrease by approximately 5.26% with a 12% increase in loaded speed.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18761,
+        "output_tokens": 942,
+        "total_tokens": 19703,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0c787e021822cfee006afd27299f1887d0bb024d4181cda393"
+        ],
+        "request_ids": [
+          "req_139d7db74a074c6f8805b795921da064"
+        ],
+        "request_seconds": [
+          10.3458
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 10.3482,
+  "non_db_s": 10.3482,
+  "ended": "2026-11-18T04:18:59+00:00"
+}

@@ -1,0 +1,187 @@
+﻿config,queryset,round,qid,category,type,kind,fields_total,fields_matched,agreement,exact,status_strict,status_lenient,premise_value_ok,mape_pct,mae,success,override,routing_path,n_parts,split_ok,fallback_llm,error,max_turns,output_limit,latency_s,cypher_s,non_db_s
+M5,dev_62,1,Q1,Project-Level Aggregate Queries,normal,numeric,2,0,0.0,0,,,,2.5902,18.6768,0,,llm,1,,1,,0,0,40.1585,0.0,40.1585
+M5,dev_62,1,Q10,Project-Level Aggregate Queries,normal,numeric,3,0,0.0,0,,,,11.0381,298.0745,0,,llm,1,,1,,0,0,9.5949,0.0,9.5949
+M5,dev_62,1,Q11,Disaggregated Breakdown Queries,normal,numeric,24,8,0.3333,0,,,,5.1515,17.5191,0,,llm,1,,1,,0,0,32.2401,0.0,32.2401
+M5,dev_62,1,Q12,Disaggregated Breakdown Queries,normal,numeric,30,12,0.4,0,,,,6.3488,18.2209,0,,llm,1,,1,,0,0,20.479,0.0,20.479
+M5,dev_62,1,Q13,Disaggregated Breakdown Queries,normal,numeric,24,12,0.5,0,,,,1.8867,0.4359,0,,llm,1,,1,,0,0,16.4728,0.0,16.4728
+M5,dev_62,1,Q14,Disaggregated Breakdown Queries,normal,numeric,42,32,0.7619,0,,,,0.98,1.3799,0,,llm,1,,1,,0,0,13.7391,0.0,13.7391
+M5,dev_62,1,Q15,Disaggregated Breakdown Queries,normal,numeric,18,8,0.4444,0,,,,12.537,11.979,0,,llm,1,,1,,0,0,11.3997,0.0,11.3997
+M5,dev_62,1,Q16,Disaggregated Breakdown Queries,normal,numeric,18,6,0.3333,0,,,,25.1116,15.7335,0,,llm,1,,1,,0,0,14.2694,0.0,14.2694
+M5,dev_62,1,Q17,Disaggregated Breakdown Queries,normal,numeric,6,0,0.0,0,,,,22.9516,78.4976,0,,llm,1,,1,,0,0,6.4793,0.0,6.4793
+M5,dev_62,1,Q18,Disaggregated Breakdown Queries,normal,numeric,30,12,0.4,0,,,,6.0523,16.7045,0,,llm,1,,1,,0,0,15.1215,0.0,15.1215
+M5,dev_62,1,Q19,Disaggregated Breakdown Queries,normal,numeric,42,36,0.8571,0,,,,0.1546,0.0229,0,,llm,1,,1,,0,0,27.5336,0.0,27.5336
+M5,dev_62,1,Q2,Project-Level Aggregate Queries,normal,numeric,10,4,0.4,0,,,,2.3005,27.4004,0,,llm,1,,1,,0,0,25.481,0.0,25.481
+M5,dev_62,1,Q20,Disaggregated Breakdown Queries,normal,numeric,38,14,0.3684,0,,,,4.1536,26.5745,0,,llm,1,,1,,0,0,60.6256,0.0,60.6256
+M5,dev_62,1,Q21,Comparative and Hotspot Identification Queries,normal,numeric,3,1,0.3333,0,,,,10.4889,187.6178,0,,llm,1,,1,,0,0,22.4461,0.0,22.4461
+M5,dev_62,1,Q22,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,1.2059,22.3626,0,,llm,1,,1,,0,0,19.1201,0.0,19.1201
+M5,dev_62,1,Q23,Comparative and Hotspot Identification Queries,normal,numeric,3,0,0.0,0,,,,5.4779,9.5529,0,,llm,1,,1,,0,0,5.8824,0.0,5.8824
+M5,dev_62,1,Q24,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,4.1842,6.7139,0,,llm,1,,1,,0,0,7.2897,0.0,7.2897
+M5,dev_62,1,Q25,Comparative and Hotspot Identification Queries,normal,numeric,3,1,0.3333,0,,,,6.0198,14.8109,0,,llm,1,,1,,0,0,15.174,0.0,15.174
+M5,dev_62,1,Q26,Comparative and Hotspot Identification Queries,normal,numeric,2,1,0.5,0,,,,59.0457,144.1747,0,,llm,1,,1,,0,0,5.674,0.0,5.674
+M5,dev_62,1,Q27,Comparative and Hotspot Identification Queries,normal,numeric,3,0,0.0,0,,,,47.1594,480.8588,0,,llm,1,,1,,0,0,6.1857,0.0,6.1857
+M5,dev_62,1,Q28,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,6.1139,136.3589,0,,llm,1,,1,,0,0,11.4191,0.0,11.4191
+M5,dev_62,1,Q29,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,,,0,,llm,1,,1,,0,0,3.2838,0.0,3.2838
+M5,dev_62,1,Q3,Project-Level Aggregate Queries,reworded,numeric,1,0,0.0,0,,,,3.6492,93.4208,0,,llm,1,,1,,0,0,26.64,0.0,26.64
+M5,dev_62,1,Q30,Comparative and Hotspot Identification Queries,normal,numeric,18,9,0.5,0,,,,4.2715,59.6779,0,,llm,1,,1,,0,0,38.9407,0.0,38.9407
+M5,dev_62,1,Q31,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,47.1638,792.2816,0,,llm,1,,1,,0,0,7.6451,0.0,7.6451
+M5,dev_62,1,Q32,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,37.6277,787.3233,0,,llm,1,,1,,0,0,10.3482,0.0,10.3482
+M5,dev_62,1,Q33,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,37.6483,825.8536,0,,llm,1,,1,,0,0,8.4036,0.0,8.4036
+M5,dev_62,1,Q34,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,43.072,874.689,0,,llm,1,,1,,0,0,6.1667,0.0,6.1667
+M5,dev_62,1,Q35,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,39.1712,790.0701,0,,llm,1,,1,,0,0,5.0561,0.0,5.0561
+M5,dev_62,1,Q36,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,22.3666,119.4754,0,,llm,1,,1,,0,0,6.7118,0.0,6.7118
+M5,dev_62,1,Q37,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,21.1943,79.8453,0,,llm,1,,1,,0,0,7.0886,0.0,7.0886
+M5,dev_62,1,Q38,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,19.7542,144.2821,0,,llm,1,,1,,0,0,7.5966,0.0,7.5966
+M5,dev_62,1,Q39,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,37.4524,181.2536,0,,llm,1,,1,,0,0,5.1687,0.0,5.1687
+M5,dev_62,1,Q4,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,2.306,118.0224,0,,llm,1,,1,,0,0,24.7486,0.0,24.7486
+M5,dev_62,1,Q40,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,24.9447,88.2527,0,,llm,1,,1,,0,0,9.5259,0.0,9.5259
+M5,dev_62,1,Q41,Structured Sensitivity Analysis Queries,normal,numeric,140,33,0.2357,0,,,,13.4813,335.7454,0,,llm,1,,1,,0,0,9.307,0.0,9.307
+M5,dev_62,1,Q42,Structured Sensitivity Analysis Queries,normal,numeric,40,11,0.275,0,,,,71.3212,279.9514,0,,llm,1,,1,,0,0,6.4345,0.0,6.4345
+M5,dev_62,1,Q43,Structured Sensitivity Analysis Queries,normal,numeric,80,22,0.275,0,,,,68.7398,204.7001,0,,llm,1,,1,,0,0,4.2632,0.0,4.2632
+M5,dev_62,1,Q44,Structured Sensitivity Analysis Queries,normal,numeric,10,2,0.2,0,,,,56.5444,705.6147,0,,llm,1,,1,,0,0,6.395,0.0,6.395
+M5,dev_62,1,Q45,Structured Sensitivity Analysis Queries,normal,numeric,150,39,0.26,0,,,,34.8506,418.4036,0,,llm,1,,1,,0,0,8.0414,0.0,8.0414
+M5,dev_62,1,Q46,Project-Level Aggregate Queries,reworded,numeric,1,0,0.0,0,,,,21.9183,1121.7824,0,,llm,1,,1,,0,0,11.9685,0.0,11.9685
+M5,dev_62,1,Q47,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.034,0.118,1,,llm,1,,1,,0,0,12.0026,0.0,12.0026
+M5,dev_62,1,Q48,Comparative and Hotspot Identification Queries,reworded,numeric,0,0,0.0,0,,,,,,0,,llm,1,,1,,0,0,15.1119,0.0,15.1119
+M5,dev_62,1,Q49,Comparative and Hotspot Identification Queries,reworded,numeric,1,0,0.0,0,,,,2.4933,2.3269,0,,llm,1,,1,,0,0,5.6675,0.0,5.6675
+M5,dev_62,1,Q5,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,1.1028,9.9605,0,,llm,1,,1,,0,0,12.2315,0.0,12.2315
+M5,dev_62,1,Q50,Compound Queries,compound,numeric,2,0,0.0,0,,,,1.5236,62.3582,0,,llm,1,0,1,,0,0,18.3024,0.0,18.3024
+M5,dev_62,1,Q51,Compound Queries,compound,numeric,3,1,0.3333,0,,,,19.3986,89.2092,0,,llm,1,0,1,,0,0,10.0914,0.0,10.0914
+M5,dev_62,1,Q52,Compound Queries,compound,numeric,2,0,0.0,0,,,,15.897,9.4016,0,,llm,1,0,1,,0,0,6.1286,0.0,6.1286
+M5,dev_62,1,Q53,Compound Queries,compound,numeric,4,0,0.0,0,,,,21.3582,151.9196,0,,llm,1,0,1,,0,0,8.256,0.0,8.256
+M5,dev_62,1,Q54,Compound Queries,compound,numeric,3,1,0.3333,0,,,,1.5173,14.8328,0,,llm,1,0,1,,0,0,18.992,0.0,18.992
+M5,dev_62,1,Q55,Compound Queries,compound,numeric,3,0,0.0,0,,,,84.5458,583.2736,0,,llm,1,0,1,,0,0,7.1092,0.0,7.1092
+M5,dev_62,1,Q56,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.8569,0.0,1.8569
+M5,dev_62,1,Q57,Robustness Queries,not_found,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.911,0.0,1.911
+M5,dev_62,1,Q58,Robustness Queries,invalid_input,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.5844,0.0,1.5844
+M5,dev_62,1,Q59,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.5102,0.0,1.5102
+M5,dev_62,1,Q6,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,18.4664,117.2348,0,,llm,1,,1,,0,0,10.7438,0.0,10.7438
+M5,dev_62,1,Q60,Robustness Queries,premise_corrected,status,,,,,1,1,0,,,1,,llm,1,,1,,0,0,1.7781,0.0,1.7781
+M5,dev_62,1,Q61,Robustness Queries,zero_value,numeric,1,0,0.0,0,,,,,,1,manual,llm,1,,1,,0,0,1.5119,0.0,1.5119
+M5,dev_62,1,Q62,Robustness Queries,not_found,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,2.1368,0.0,2.1368
+M5,dev_62,1,Q7,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,18.4077,362.3501,0,,llm,1,,1,,0,0,14.2374,0.0,14.2374
+M5,dev_62,1,Q8,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,11.2916,27.5713,0,,llm,1,,1,,0,0,9.7997,0.0,9.7997
+M5,dev_62,1,Q9,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,28.7505,22.1071,0,,llm,1,,1,,0,0,7.1931,0.0,7.1931
+M5,dev_62,2,Q1,Project-Level Aggregate Queries,normal,numeric,2,0,0.0,0,,,,2.164,16.7469,0,,llm,1,,1,,0,0,47.9372,0.0,47.9372
+M5,dev_62,2,Q10,Project-Level Aggregate Queries,normal,numeric,3,0,0.0,0,,,,44.3351,985.4563,0,,llm,1,,1,,0,0,7.1971,0.0,7.1971
+M5,dev_62,2,Q11,Disaggregated Breakdown Queries,normal,numeric,24,8,0.3333,0,,,,6.1363,21.1653,0,,llm,1,,1,,0,0,26.8561,0.0,26.8561
+M5,dev_62,2,Q12,Disaggregated Breakdown Queries,normal,numeric,30,12,0.4,0,,,,6.7899,21.6331,0,,llm,1,,1,,0,0,23.3566,0.0,23.3566
+M5,dev_62,2,Q13,Disaggregated Breakdown Queries,normal,numeric,24,15,0.625,0,,,,0.7684,0.1354,0,,llm,1,,1,,0,0,20.7223,0.0,20.7223
+M5,dev_62,2,Q14,Disaggregated Breakdown Queries,normal,numeric,42,42,1.0,1,,,,0.1118,0.0151,1,,llm,1,,1,,0,0,19.3253,0.0,19.3253
+M5,dev_62,2,Q15,Disaggregated Breakdown Queries,normal,numeric,18,8,0.4444,0,,,,13.5446,11.6929,0,,llm,1,,1,,0,0,9.2263,0.0,9.2263
+M5,dev_62,2,Q16,Disaggregated Breakdown Queries,normal,numeric,18,10,0.5556,0,,,,2.0406,1.7842,0,,llm,1,,1,,0,0,16.3384,0.0,16.3384
+M5,dev_62,2,Q17,Disaggregated Breakdown Queries,normal,numeric,6,0,0.0,0,,,,27.323,93.0795,0,,llm,1,,1,,0,0,6.8694,0.0,6.8694
+M5,dev_62,2,Q18,Disaggregated Breakdown Queries,normal,numeric,30,11,0.3667,0,,,,6.3828,26.2928,0,,llm,1,,1,,0,0,16.8172,0.0,16.8172
+M5,dev_62,2,Q19,Disaggregated Breakdown Queries,normal,numeric,42,6,0.1429,0,,,,11.4258,10.3021,0,,llm,1,,1,,0,0,7.1648,0.0,7.1648
+M5,dev_62,2,Q2,Project-Level Aggregate Queries,normal,numeric,10,4,0.4,0,,,,3.1996,33.0622,0,,llm,1,,1,,0,0,35.4504,0.0,35.4504
+M5,dev_62,2,Q20,Disaggregated Breakdown Queries,normal,numeric,40,0,0.0,0,,,,,,0,,n/a,,,0,ModelBehaviorError,0,1,52.1338,,
+M5,dev_62,2,Q21,Comparative and Hotspot Identification Queries,normal,numeric,3,1,0.3333,0,,,,9.3372,178.94,0,,llm,1,,1,,0,0,18.4787,0.0,18.4787
+M5,dev_62,2,Q22,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,3.8497,43.0126,0,,llm,1,,1,,0,0,12.1929,0.0,12.1929
+M5,dev_62,2,Q23,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0387,0.0651,1,,llm,1,,1,,0,0,20.5538,0.0,20.5538
+M5,dev_62,2,Q24,Comparative and Hotspot Identification Queries,normal,numeric,4,2,0.5,0,,,,0.2128,1.2307,0,,llm,1,,1,,0,0,10.1376,0.0,10.1376
+M5,dev_62,2,Q25,Comparative and Hotspot Identification Queries,normal,numeric,3,1,0.3333,0,,,,12.0724,29.7041,0,,llm,1,,1,,0,0,14.8336,0.0,14.8336
+M5,dev_62,2,Q26,Comparative and Hotspot Identification Queries,normal,numeric,2,1,0.5,0,,,,5.5064,13.4453,0,,llm,1,,1,,0,0,8.5846,0.0,8.5846
+M5,dev_62,2,Q27,Comparative and Hotspot Identification Queries,normal,numeric,3,0,0.0,0,,,,15.8966,216.1258,0,,llm,1,,1,,0,0,14.1216,0.0,14.1216
+M5,dev_62,2,Q28,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,6.0963,137.2014,0,,llm,1,,1,,0,0,12.4834,0.0,12.4834
+M5,dev_62,2,Q29,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,,,0,,llm,1,,1,,0,0,3.8445,0.0,3.8445
+M5,dev_62,2,Q3,Project-Level Aggregate Queries,reworded,numeric,1,0,0.0,0,,,,3.6492,93.4208,0,,llm,1,,1,,0,0,45.1986,0.0,45.1986
+M5,dev_62,2,Q30,Comparative and Hotspot Identification Queries,normal,numeric,18,9,0.5,0,,,,3.6958,55.4007,0,,llm,1,,1,,0,0,41.196,0.0,41.196
+M5,dev_62,2,Q31,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,30.4269,365.4587,0,,llm,1,,1,,0,0,8.0917,0.0,8.0917
+M5,dev_62,2,Q32,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,37.6277,787.3233,0,,llm,1,,1,,0,0,15.0613,0.0,15.0613
+M5,dev_62,2,Q33,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,35.688,825.7579,0,,llm,1,,1,,0,0,6.8868,0.0,6.8868
+M5,dev_62,2,Q34,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,43.072,874.689,0,,llm,1,,1,,0,0,7.2195,0.0,7.2195
+M5,dev_62,2,Q35,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,39.1712,790.0701,0,,llm,1,,1,,0,0,7.1541,0.0,7.1541
+M5,dev_62,2,Q36,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,20.5766,118.8536,0,,llm,1,,1,,0,0,8.1922,0.0,8.1922
+M5,dev_62,2,Q37,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,12.8532,76.2546,0,,llm,1,,1,,0,0,9.8651,0.0,9.8651
+M5,dev_62,2,Q38,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,23.0331,123.3072,0,,llm,1,,1,,0,0,5.305,0.0,5.305
+M5,dev_62,2,Q39,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,37.3582,181.2306,0,,llm,1,,1,,0,0,8.1063,0.0,8.1063
+M5,dev_62,2,Q4,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,2.306,118.0224,0,,llm,1,,1,,0,0,24.5186,0.0,24.5186
+M5,dev_62,2,Q40,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,39.6753,191.851,0,,llm,1,,1,,0,0,8.0908,0.0,8.0908
+M5,dev_62,2,Q41,Structured Sensitivity Analysis Queries,normal,numeric,140,33,0.2357,0,,,,43.7699,762.1954,0,,llm,1,,1,,0,0,7.4059,0.0,7.4059
+M5,dev_62,2,Q42,Structured Sensitivity Analysis Queries,normal,numeric,40,11,0.275,0,,,,70.5737,279.088,0,,llm,1,,1,,0,0,3.9896,0.0,3.9896
+M5,dev_62,2,Q43,Structured Sensitivity Analysis Queries,normal,numeric,80,22,0.275,0,,,,51.4153,160.8575,0,,llm,1,,1,,0,0,4.4601,0.0,4.4601
+M5,dev_62,2,Q44,Structured Sensitivity Analysis Queries,normal,numeric,10,2,0.2,0,,,,53.0555,705.2658,0,,llm,1,,1,,0,0,10.2436,0.0,10.2436
+M5,dev_62,2,Q45,Structured Sensitivity Analysis Queries,normal,numeric,150,39,0.26,0,,,,44.9826,787.4742,0,,llm,1,,1,,0,0,5.766,0.0,5.766
+M5,dev_62,2,Q46,Project-Level Aggregate Queries,reworded,numeric,1,0,0.0,0,,,,21.9183,1121.7824,0,,llm,1,,1,,0,0,14.2362,0.0,14.2362
+M5,dev_62,2,Q47,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,0.2597,0.902,0,,llm,1,,1,,0,0,12.8598,0.0,12.8598
+M5,dev_62,2,Q48,Comparative and Hotspot Identification Queries,reworded,numeric,0,0,0.0,0,,,,,,0,,llm,1,,1,,0,0,22.1565,0.0,22.1565
+M5,dev_62,2,Q49,Comparative and Hotspot Identification Queries,reworded,numeric,1,0,0.0,0,,,,2.4933,2.3269,0,,llm,1,,1,,0,0,6.5894,0.0,6.5894
+M5,dev_62,2,Q5,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,1.1028,9.9605,0,,llm,1,,1,,0,0,9.0078,0.0,9.0078
+M5,dev_62,2,Q50,Compound Queries,compound,numeric,2,1,0.5,0,,,,1.1696,59.1612,0,,llm,1,0,1,,0,0,46.0557,0.0,46.0557
+M5,dev_62,2,Q51,Compound Queries,compound,numeric,3,1,0.3333,0,,,,8.0662,31.2097,0,,llm,1,0,1,,0,0,18.084,0.0,18.084
+M5,dev_62,2,Q52,Compound Queries,compound,numeric,2,0,0.0,0,,,,9.3273,4.0075,0,,llm,1,0,1,,0,0,7.8735,0.0,7.8735
+M5,dev_62,2,Q53,Compound Queries,compound,numeric,4,0,0.0,0,,,,8.0299,93.8335,0,,llm,1,0,1,,0,0,9.2142,0.0,9.2142
+M5,dev_62,2,Q54,Compound Queries,compound,numeric,3,1,0.3333,0,,,,1.1394,14.0618,0,,llm,1,0,1,,0,0,37.7118,0.0,37.7118
+M5,dev_62,2,Q55,Compound Queries,compound,numeric,3,0,0.0,0,,,,84.5458,583.2736,0,,llm,1,0,1,,0,0,9.4368,0.0,9.4368
+M5,dev_62,2,Q56,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.5996,0.0,1.5996
+M5,dev_62,2,Q57,Robustness Queries,not_found,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.4897,0.0,1.4897
+M5,dev_62,2,Q58,Robustness Queries,invalid_input,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.51,0.0,1.51
+M5,dev_62,2,Q59,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.4125,0.0,1.4125
+M5,dev_62,2,Q6,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,18.5483,117.7548,0,,llm,1,,1,,0,0,12.6381,0.0,12.6381
+M5,dev_62,2,Q60,Robustness Queries,premise_corrected,status,,,,,1,1,0,,,1,,llm,1,,1,,0,0,1.5902,0.0,1.5902
+M5,dev_62,2,Q61,Robustness Queries,zero_value,numeric,1,0,0.0,0,,,,,,1,manual,llm,1,,1,,0,0,2.3622,0.0,2.3622
+M5,dev_62,2,Q62,Robustness Queries,not_found,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,2.7716,0.0,2.7716
+M5,dev_62,2,Q7,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,18.4077,362.3501,0,,llm,1,,1,,0,0,15.9593,0.0,15.9593
+M5,dev_62,2,Q8,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,11.2916,27.5713,0,,llm,1,,1,,0,0,9.2926,0.0,9.2926
+M5,dev_62,2,Q9,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,28.7505,22.1071,0,,llm,1,,1,,0,0,8.4639,0.0,8.4639
+M5,dev_62,3,Q1,Project-Level Aggregate Queries,normal,numeric,2,0,0.0,0,,,,7.6911,184.2296,0,,llm,1,,1,,0,0,45.45,0.0,45.45
+M5,dev_62,3,Q10,Project-Level Aggregate Queries,normal,numeric,3,0,0.0,0,,,,11.0381,298.0745,0,,llm,1,,1,,0,0,9.9004,0.0,9.9004
+M5,dev_62,3,Q11,Disaggregated Breakdown Queries,normal,numeric,24,8,0.3333,0,,,,5.0708,16.7543,0,,llm,1,,1,,0,0,38.001,0.0,38.001
+M5,dev_62,3,Q12,Disaggregated Breakdown Queries,normal,numeric,30,12,0.4,0,,,,7.1217,22.2198,0,,llm,1,,1,,0,0,29.8448,0.0,29.8448
+M5,dev_62,3,Q13,Disaggregated Breakdown Queries,normal,numeric,24,16,0.6667,0,,,,0.7279,0.1258,0,,llm,1,,1,,0,0,21.0428,0.0,21.0428
+M5,dev_62,3,Q14,Disaggregated Breakdown Queries,normal,numeric,42,6,0.1429,0,,,,11.4251,10.3021,0,,llm,1,,1,,0,0,6.3776,0.0,6.3776
+M5,dev_62,3,Q15,Disaggregated Breakdown Queries,normal,numeric,18,11,0.6111,0,,,,0.5558,0.4968,0,,llm,1,,1,,0,0,20.2076,0.0,20.2076
+M5,dev_62,3,Q16,Disaggregated Breakdown Queries,normal,numeric,18,11,0.6111,0,,,,6.9054,5.845,0,,llm,1,,1,,0,0,18.9042,0.0,18.9042
+M5,dev_62,3,Q17,Disaggregated Breakdown Queries,normal,numeric,6,0,0.0,0,,,,23.8632,74.3641,0,,llm,1,,1,,0,0,8.5622,0.0,8.5622
+M5,dev_62,3,Q18,Disaggregated Breakdown Queries,normal,numeric,30,12,0.4,0,,,,5.4364,13.1873,0,,llm,1,,1,,0,0,19.9183,0.0,19.9183
+M5,dev_62,3,Q19,Disaggregated Breakdown Queries,normal,numeric,42,33,0.7857,0,,,,1.0777,0.8534,0,,llm,1,,1,,0,0,20.0817,0.0,20.0817
+M5,dev_62,3,Q2,Project-Level Aggregate Queries,normal,numeric,10,5,0.5,0,,,,3.2911,33.6609,0,,llm,1,,1,,0,0,44.2842,0.0,44.2842
+M5,dev_62,3,Q20,Disaggregated Breakdown Queries,normal,numeric,40,0,0.0,0,,,,,,0,,n/a,,,0,ModelBehaviorError,0,1,65.787,,
+M5,dev_62,3,Q21,Comparative and Hotspot Identification Queries,normal,numeric,3,1,0.3333,0,,,,9.3471,179.015,0,,llm,1,,1,,0,0,39.29,0.0,39.29
+M5,dev_62,3,Q22,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,1.2293,18.7486,0,,llm,1,,1,,0,0,20.3346,0.0,20.3346
+M5,dev_62,3,Q23,Comparative and Hotspot Identification Queries,normal,numeric,3,3,1.0,1,,,,0.0396,0.0671,1,,llm,1,,1,,0,0,20.3826,0.0,20.3826
+M5,dev_62,3,Q24,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,14.6806,100.8484,0,,llm,1,,1,,0,0,7.5885,0.0,7.5885
+M5,dev_62,3,Q25,Comparative and Hotspot Identification Queries,normal,numeric,3,1,0.3333,0,,,,0.8644,2.2809,0,,llm,1,,1,,0,0,9.2343,0.0,9.2343
+M5,dev_62,3,Q26,Comparative and Hotspot Identification Queries,normal,numeric,2,1,0.5,0,,,,45.3877,110.8253,0,,llm,1,,1,,0,0,15.0409,0.0,15.0409
+M5,dev_62,3,Q27,Comparative and Hotspot Identification Queries,normal,numeric,3,0,0.0,0,,,,23.4172,279.8104,0,,llm,1,,1,,0,0,12.8544,0.0,12.8544
+M5,dev_62,3,Q28,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,6.1139,136.3589,0,,llm,1,,1,,0,0,28.5814,0.0,28.5814
+M5,dev_62,3,Q29,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,,,0,,llm,1,,1,,0,0,3.1461,0.0,3.1461
+M5,dev_62,3,Q3,Project-Level Aggregate Queries,reworded,numeric,1,0,0.0,0,,,,3.6492,93.4208,0,,llm,1,,1,,0,0,38.3071,0.0,38.3071
+M5,dev_62,3,Q30,Comparative and Hotspot Identification Queries,normal,numeric,18,2,0.1111,0,,,,11.2756,120.9365,0,,llm,1,,1,,0,0,11.6789,0.0,11.6789
+M5,dev_62,3,Q31,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,47.1638,792.2816,0,,llm,1,,1,,0,0,7.4372,0.0,7.4372
+M5,dev_62,3,Q32,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,37.6277,787.3233,0,,llm,1,,1,,0,0,13.0314,0.0,13.0314
+M5,dev_62,3,Q33,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,36.8547,825.8149,0,,llm,1,,1,,0,0,11.5045,0.0,11.5045
+M5,dev_62,3,Q34,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,43.1458,874.873,0,,llm,1,,1,,0,0,8.21,0.0,8.21
+M5,dev_62,3,Q35,Structured Sensitivity Analysis Queries,normal,numeric,9,2,0.2222,0,,,,39.6845,790.0989,0,,llm,1,,1,,0,0,7.595,0.0,7.595
+M5,dev_62,3,Q36,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,45.2541,257.3182,0,,llm,1,,1,,0,0,8.0811,0.0,8.0811
+M5,dev_62,3,Q37,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,14.1263,76.8655,0,,llm,1,,1,,0,0,12.0926,0.0,12.0926
+M5,dev_62,3,Q38,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,19.7542,144.2821,0,,llm,1,,1,,0,0,6.7211,0.0,6.7211
+M5,dev_62,3,Q39,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,37.3582,181.2306,0,,llm,1,,1,,0,0,7.0158,0.0,7.0158
+M5,dev_62,3,Q4,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,2.306,118.0224,0,,llm,1,,1,,0,0,26.1622,0.0,26.1622
+M5,dev_62,3,Q40,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,39.6753,191.851,0,,llm,1,,1,,0,0,7.0847,0.0,7.0847
+M5,dev_62,3,Q41,Structured Sensitivity Analysis Queries,normal,numeric,140,35,0.25,0,,,,42.2212,759.0292,0,,llm,1,,1,,0,0,32.4686,0.0,32.4686
+M5,dev_62,3,Q42,Structured Sensitivity Analysis Queries,normal,numeric,40,11,0.275,0,,,,71.3212,279.9514,0,,llm,1,,1,,0,0,5.4142,0.0,5.4142
+M5,dev_62,3,Q43,Structured Sensitivity Analysis Queries,normal,numeric,80,23,0.2875,0,,,,68.6023,204.6876,0,,llm,1,,1,,0,0,4.9301,0.0,4.9301
+M5,dev_62,3,Q44,Structured Sensitivity Analysis Queries,normal,numeric,10,2,0.2,0,,,,53.1333,705.2736,0,,llm,1,,1,,0,0,9.4442,0.0,9.4442
+M5,dev_62,3,Q45,Structured Sensitivity Analysis Queries,normal,numeric,150,39,0.26,0,,,,44.9826,787.4742,0,,llm,1,,1,,0,0,8.9543,0.0,8.9543
+M5,dev_62,3,Q46,Project-Level Aggregate Queries,reworded,numeric,1,0,0.0,0,,,,21.9183,1121.7824,0,,llm,1,,1,,0,0,10.9087,0.0,10.9087
+M5,dev_62,3,Q47,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0138,0.048,1,,llm,1,,1,,0,0,19.829,0.0,19.829
+M5,dev_62,3,Q48,Comparative and Hotspot Identification Queries,reworded,numeric,0,0,0.0,0,,,,,,0,,llm,1,,1,,0,0,23.1707,0.0,23.1707
+M5,dev_62,3,Q49,Comparative and Hotspot Identification Queries,reworded,numeric,1,1,1.0,1,,,,0.0148,0.0139,1,,llm,1,,1,,0,0,20.1864,0.0,20.1864
+M5,dev_62,3,Q5,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,1.1028,9.9605,0,,llm,1,,1,,0,0,7.2571,0.0,7.2571
+M5,dev_62,3,Q50,Compound Queries,compound,numeric,2,0,0.0,0,,,,1.7044,63.9914,0,,llm,1,0,1,,0,0,24.4378,0.0,24.4378
+M5,dev_62,3,Q51,Compound Queries,compound,numeric,3,1,0.3333,0,,,,42.9843,167.3205,0,,llm,1,0,1,,0,0,8.8467,0.0,8.8467
+M5,dev_62,3,Q52,Compound Queries,compound,numeric,2,0,0.0,0,,,,11.387,8.9916,0,,llm,1,0,1,,0,0,6.534,0.0,6.534
+M5,dev_62,3,Q53,Compound Queries,compound,numeric,4,0,0.0,0,,,,28.9879,302.1087,0,,llm,1,0,1,,0,0,9.3507,0.0,9.3507
+M5,dev_62,3,Q54,Compound Queries,compound,numeric,3,1,0.3333,0,,,,3.6931,159.6518,0,,llm,1,0,1,,0,0,10.8236,0.0,10.8236
+M5,dev_62,3,Q55,Compound Queries,compound,numeric,3,0,0.0,0,,,,84.5458,583.2736,0,,llm,1,0,1,,0,0,9.547,0.0,9.547
+M5,dev_62,3,Q56,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,2.2311,0.0,2.2311
+M5,dev_62,3,Q57,Robustness Queries,not_found,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,2.0294,0.0,2.0294
+M5,dev_62,3,Q58,Robustness Queries,invalid_input,status,,,,,0,0,,,,0,,llm,1,,1,,0,0,14.0066,0.0,14.0066
+M5,dev_62,3,Q59,Robustness Queries,out_of_scope,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.4638,0.0,1.4638
+M5,dev_62,3,Q6,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,18.536,117.6768,0,,llm,1,,1,,0,0,13.4806,0.0,13.4806
+M5,dev_62,3,Q60,Robustness Queries,premise_corrected,status,,,,,1,1,0,,,1,,llm,1,,1,,0,0,1.6688,0.0,1.6688
+M5,dev_62,3,Q61,Robustness Queries,zero_value,numeric,1,0,0.0,0,,,,,,1,manual,llm,1,,1,,0,0,1.6115,0.0,1.6115
+M5,dev_62,3,Q62,Robustness Queries,not_found,status,,,,,1,1,,,,1,,llm,1,,1,,0,0,1.5735,0.0,1.5735
+M5,dev_62,3,Q7,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,18.4077,362.3501,0,,llm,1,,1,,0,0,18.6601,0.0,18.6601
+M5,dev_62,3,Q8,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,5.0024,12.2147,0,,llm,1,,1,,0,0,16.6281,0.0,16.6281
+M5,dev_62,3,Q9,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,28.7505,22.1071,0,,llm,1,,1,,0,0,8.5777,0.0,8.5777

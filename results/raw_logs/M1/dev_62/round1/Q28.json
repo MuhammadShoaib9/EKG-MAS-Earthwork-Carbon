@@ -1,0 +1,86 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q28",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:53+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"internal_vs_borrow\",\n  \"total_CO2_kg\": 5118.02,\n  \"total_fuel_L\": 1968.47,\n  \"internal_CO2_kg\": 578.55,\n  \"borrow_CO2_kg\": 4539.47,\n  \"internal_fuel_L\": 222.52,\n  \"borrow_fuel_L\": 1745.95,\n  \"internal_pct\": 11.3,\n  \"borrow_pct\": 88.7\n}",
+  "structured_output": {
+    "type": "internal_vs_borrow",
+    "total_CO2_kg": 5118.02,
+    "total_fuel_L": 1968.47,
+    "internal_CO2_kg": 578.55,
+    "borrow_CO2_kg": 4539.47,
+    "internal_fuel_L": 222.52,
+    "borrow_fuel_L": 1745.95,
+    "internal_pct": 11.3,
+    "borrow_pct": 88.7
+  },
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "compare_stages"
+  ],
+  "trace": {
+    "query": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+    "detected_intents": [
+      "comparison"
+    ],
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "compare_stages"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'internal_vs_borrow'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0172,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.010654500016244128,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0107,
+  "max_turns_reached": false,
+  "latency_s": 0.0173,
+  "non_db_s": 0.0066,
+  "ended": "2026-11-18T02:57:53+00:00"
+}

@@ -1,0 +1,140 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q44",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:31:39+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The current total transport CO₂ emissions are 5.118 tonnes. \n\nTo evaluate the combined effect of a 10% decrease in round-trip distance and a 10% increase in loaded speed, we would need to adjust the model parameters accordingly and recalculate. However, this specific scenario is not directly modeled in the current tool setup. \n\nThe current emissions reflect the existing conditions without these changes.",
+  "structured_output": {
+    "raw_text": "The current total transport CO₂ emissions are 5.118 tonnes. \n\nTo evaluate the combined effect of a 10% decrease in round-trip distance and a 10% increase in loaded speed, we would need to adjust the model parameters accordingly and recalculate. However, this specific scenario is not directly modeled in the current tool setup. \n\nThe current emissions reflect the existing conditions without these changes."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously in",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0024,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0198,
+        "depth": 1
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0205,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.020574800029862672,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1994,
+        "output_tokens": 159,
+        "total_tokens": 2153,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_04ed1e8082985eda006afd464b4e9887d08eedb96af6c8df47",
+          "resp_04ed1e8082985eda006afd464d006887d08f885f86775ed8cf",
+          "resp_04ed1e8082985eda006afd464f477487d08901aec5384ded01",
+          "resp_04ed1e8082985eda006afd4651002c87d0ab5f561ffaa58417"
+        ],
+        "request_ids": [
+          "req_758ba4209a87454a8979955da2d21959",
+          "req_783829e45abc43be8e53757b6e447716",
+          "req_af5533f08a5b4ac5ada9b15494481244",
+          "req_5e8f1b11c3884d06b3c72cffcb065d05"
+        ],
+        "request_seconds": [
+          1.6888,
+          2.2809,
+          1.6949,
+          1.9652
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0206,
+  "max_turns_reached": false,
+  "latency_s": 7.6616,
+  "non_db_s": 7.641,
+  "ended": "2026-11-18T06:31:46+00:00"
+}

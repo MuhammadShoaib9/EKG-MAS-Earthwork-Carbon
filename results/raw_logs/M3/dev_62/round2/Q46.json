@@ -1,0 +1,110 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q46",
+  "category": "Project-Level Aggregate Queries",
+  "query": "How much carbon dioxide does hauling produce over the whole job?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:27:10+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Hauling produces a total of 5.118 tonnes of carbon dioxide over the whole job.",
+  "structured_output": {
+    "raw_text": "Hauling produces a total of 5.118 tonnes of carbon dioxide over the whole job."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How much carbon dioxide does hauling produce over the whole job?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "How much carbon dioxide does hauling produce over the whole job?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0115,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.006313599966233596,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1169,
+        "output_tokens": 52,
+        "total_tokens": 1221,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0564f76b8a86ddb8006afd534e68b487d0ad94f5ce50dab1a9",
+          "resp_0564f76b8a86ddb8006afd534fc2ec87d0af89f952dc31544a",
+          "resp_0564f76b8a86ddb8006afd5351690487d0adc93be1b1b968ba"
+        ],
+        "request_ids": [
+          "req_36d123426f6a45c08271d3e75db78edc",
+          "req_eac1e259a65f438bb27fe63d472ca2fd",
+          "req_c3cdea6347144262851f20b9ec119811"
+        ],
+        "request_seconds": [
+          1.3511,
+          1.6347,
+          1.8338
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0063,
+  "max_turns_reached": false,
+  "latency_s": 4.8357,
+  "non_db_s": 4.8294,
+  "ended": "2026-11-18T07:27:15+00:00"
+}

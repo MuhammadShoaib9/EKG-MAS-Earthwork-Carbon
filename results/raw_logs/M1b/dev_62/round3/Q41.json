@@ -1,0 +1,237 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q41",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:08:23+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here is the ranking of transport parameters by their CO₂ impact with a ±10% change:\n\n1. **Capacity (m³)**: Largest impact when decreased by 10% (11.13% increase in CO₂).\n2. **RoundTrip (m)**: Significant impact both when decreased and increased by 10% (10% change in CO₂).\n3. **FuelRate (Lph)**: Similar impact as RoundTrip when decreased and increased by 10% (10% change in CO₂).\n4. **SpeedEmpty (mps)**: Moderate impact when decreased by 10% (6.24% increase in CO₂).\n5. **LF_Empty**: Moderate impact when decreased and increased by 10% (5.62% change in CO₂).\n6. **SpeedLoaded (mps)**: Least impact when decreased and increased by 10% (4.87% and 3.99% change in CO₂, respectively).\n\nThe most sensitive parameter is **Capacity (m³)**, while the least sensitive is **SpeedLoaded (mps)**.",
+  "structured_output": {
+    "raw_text": "Here is the ranking of transport parameters by their CO₂ impact with a ±10% change:\n\n1. **Capacity (m³)**: Largest impact when decreased by 10% (11.13% increase in CO₂).\n2. **RoundTrip (m)**: Significant impact both when decreased and increased by 10% (10% change in CO₂).\n3. **FuelRate (Lph)**: Similar impact as RoundTrip when decreased and increased by 10% (10% change in CO₂).\n4. **SpeedEmpty (mps)**: Moderate impact when decreased by 10% (6.24% increase in CO₂).\n5. **LF_Empty**: Moderate impact when decreased and increased by 10% (5.62% change in CO₂).\n6. **SpeedLoaded (mps)**: Least impact when decreased and increased by 10% (4.87% and 3.99% change in CO₂, respectively).\n\nThe most sensitive parameter is **Capacity (m³)**, while the least sensitive is **SpeedLoaded (mps)**."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "sensitivity_sweep_payload",
+        "args": [
+          "'transport'",
+          "10.0",
+          "'both'"
+        ],
+        "kwargs": {},
+        "seconds": 0.2412,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 56,
+    "cypher_seconds": 0.10851079999702051,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "SensitivityAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "SensitivityAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "SensitivityAgent",
+            "name": "run_sensitivity_sweep",
+            "arguments": "{\"stage\":\"transport\",\"delta_pct\":10,\"mode\":\"both\"}"
+          }
+        ],
+        "input_tokens": 6000,
+        "output_tokens": 267,
+        "total_tokens": 6267,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0500324a3cada865006afd5cf7ec8887d0b969e5a271bf916b",
+          "resp_0500324a3cada865006afd5cf9777487d0b8b4fab5b1fa170c",
+          "resp_0500324a3cada865006afd5cfb397c87d0ade59ec3900875b0"
+        ],
+        "request_ids": [
+          "req_5673c9489a5445898623751132258395",
+          "req_77a4b3f6b1e54b449763502c37768570",
+          "req_2545ca547e774ef5a92d96a5d984637b"
+        ],
+        "request_seconds": [
+          1.5364,
+          1.5095,
+          4.1577
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 56,
+  "cypher_s": 0.1085,
+  "max_turns_reached": false,
+  "latency_s": 7.4517,
+  "non_db_s": 7.3432,
+  "ended": "2026-11-18T08:08:31+00:00"
+}

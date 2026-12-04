@@ -1,0 +1,86 @@
+{
+  "run_id": "215e2ca4",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q24",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare CUT compaction vs FILL compaction emissions.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:25:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"cut_vs_fill\",\n  \"total_CO2_kg\": 903.16,\n  \"total_fuel_L\": 347.37,\n  \"cut_CO2_kg\": 6.33,\n  \"fill_CO2_kg\": 896.83,\n  \"cut_fuel_L\": 2.44,\n  \"fill_fuel_L\": 344.94,\n  \"cut_pct\": 0.7,\n  \"fill_pct\": 99.3\n}",
+  "structured_output": {
+    "type": "cut_vs_fill",
+    "total_CO2_kg": 903.16,
+    "total_fuel_L": 347.37,
+    "cut_CO2_kg": 6.33,
+    "fill_CO2_kg": 896.83,
+    "cut_fuel_L": 2.44,
+    "fill_fuel_L": 344.94,
+    "cut_pct": 0.7,
+    "fill_pct": 99.3
+  },
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "compare_stages"
+  ],
+  "trace": {
+    "query": "Compare CUT compaction vs FILL compaction emissions.",
+    "detected_intents": [
+      "comparison"
+    ],
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "compare_stages"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Compare CUT compaction vs FILL compaction emissions.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'cut_vs_fill'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0097,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.004862500005401671,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0049,
+  "max_turns_reached": false,
+  "latency_s": 0.0099,
+  "non_db_s": 0.005,
+  "ended": "2026-11-18T06:25:49+00:00"
+}

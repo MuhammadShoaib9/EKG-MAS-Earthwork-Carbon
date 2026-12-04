@@ -1,0 +1,89 @@
+{
+  "run_id": "35f40256",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q2",
+  "category": "Project-Level Aggregate Queries",
+  "query": "Give me the total CO₂ for the project and a subtotal for each stage.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:03:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"project_total\",\n  \"transport_CO2_kg\": 5118.02,\n  \"compaction_CO2_kg\": 903.16,\n  \"excavation_CO2_kg\": 634.85,\n  \"total_CO2_kg\": 6656.04,\n  \"total_CO2_tonne\": 6.656,\n  \"transport_fuel_L\": 1968.47,\n  \"compaction_fuel_L\": 347.37,\n  \"excavation_fuel_L\": 244.17,\n  \"total_fuel_L\": 2560.02,\n  \"transport_share_pct\": 76.9,\n  \"compaction_share_pct\": 13.6,\n  \"excavation_share_pct\": 9.5,\n  \"emission_factor_kgCO2_per_L\": 2.6\n}",
+  "structured_output": {
+    "type": "project_total",
+    "transport_CO2_kg": 5118.02,
+    "compaction_CO2_kg": 903.16,
+    "excavation_CO2_kg": 634.85,
+    "total_CO2_kg": 6656.04,
+    "total_CO2_tonne": 6.656,
+    "transport_fuel_L": 1968.47,
+    "compaction_fuel_L": 347.37,
+    "excavation_fuel_L": 244.17,
+    "total_fuel_L": 2560.02,
+    "transport_share_pct": 76.9,
+    "compaction_share_pct": 13.6,
+    "excavation_share_pct": 9.5,
+    "emission_factor_kgCO2_per_L": 2.6
+  },
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "get_project_total_co2"
+  ],
+  "trace": {
+    "query": "Give me the total CO₂ for the project and a subtotal for each stage.",
+    "detected_intents": [
+      "project_total"
+    ],
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "get_project_total_co2"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Give me the total CO₂ for the project and a subtotal for each stage.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0291,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.01427079999120906,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0143,
+  "max_turns_reached": false,
+  "latency_s": 0.0294,
+  "non_db_s": 0.0151,
+  "ended": "2026-11-18T08:03:55+00:00"
+}

@@ -1,0 +1,101 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q48",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which road section drives most of the hauling emissions?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:02:00+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The road section driving most of the hauling emissions is RP_0250_0300, contributing 38.3% of the transport-related CO2 emissions.",
+  "structured_output": {
+    "raw_text": "The road section driving most of the hauling emissions is RP_0250_0300, contributing 38.3% of the transport-related CO2 emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Which road section drives most of the hauling emissions?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which road section drives most of the hauling emissions?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "identify_hotspot_payload",
+        "args": [
+          "'transport'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0352,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.01570200000423938,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "identify_hotspot",
+            "arguments": "{\"stage\":\"transport\"}"
+          }
+        ],
+        "input_tokens": 1303,
+        "output_tokens": 51,
+        "total_tokens": 1354,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_08eed7126c19b63a006afd2338c3fc87d0bed0c0a8273f066e",
+          "resp_08eed7126c19b63a006afd233a311087d0b5d7f4edee58333a"
+        ],
+        "request_ids": [
+          "req_4e1d5e981ba44bb4ad8709bb5d597ecb",
+          "req_68d488662aa24fa7ad16c3b5114c1011"
+        ],
+        "request_seconds": [
+          1.3906,
+          1.3093
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0157,
+  "max_turns_reached": false,
+  "latency_s": 2.7415,
+  "non_db_s": 2.7258,
+  "ended": "2026-11-18T04:02:03+00:00"
+}

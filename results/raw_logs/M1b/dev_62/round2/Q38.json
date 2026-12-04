@@ -1,0 +1,107 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q38",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:31:06+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The impact of a 12% increase in the compaction load factor on fuel and CO₂ emissions is out of scope for the current model. The model does not directly account for changes in load factors.",
+  "structured_output": {
+    "raw_text": "The impact of a 12% increase in the compaction load factor on fuel and CO₂ emissions is out of scope for the current model. The model does not directly account for changes in load factors."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0073,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 1,
+    "cypher_seconds": 0.007336099981330335,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1306,
+        "output_tokens": 70,
+        "total_tokens": 1376,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_018a9338bed7e564006afd462ac61487d0938ab99178567abc",
+          "resp_018a9338bed7e564006afd462c7da087d0822f190f021706a1",
+          "resp_018a9338bed7e564006afd462e775487d09024e6218d449a61"
+        ],
+        "request_ids": [
+          "req_b7abf13b3eb34b73ba5581c93adae990",
+          "req_f3335e1911e3413abddc6adbd8a95044",
+          "req_e9f6d5a6861c4c86998b77f9c03cd9cf"
+        ],
+        "request_seconds": [
+          1.7501,
+          1.9805,
+          2.1133
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 1,
+  "cypher_s": 0.0073,
+  "max_turns_reached": false,
+  "latency_s": 5.861,
+  "non_db_s": 5.8537,
+  "ended": "2026-11-18T06:31:12+00:00"
+}

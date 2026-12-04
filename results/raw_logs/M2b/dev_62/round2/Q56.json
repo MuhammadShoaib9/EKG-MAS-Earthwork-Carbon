@@ -1,0 +1,82 @@
+{
+  "run_id": "d59e593b",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q56",
+  "category": "Robustness Queries",
+  "query": "How much CO2 comes from drilling and blasting?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:21:31+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Drilling and blasting are out of scope for the current model, and I cannot provide CO2 numbers for them.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkSupervisor"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkSupervisor"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": true
+    },
+    "parts": [
+      {
+        "text": "How much CO2 comes from drilling and blasting?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkSupervisor",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 328,
+        "output_tokens": 25,
+        "total_tokens": 353,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_04a12605fdee0967006afd51fb597487d0ae20939c17435b77"
+        ],
+        "request_ids": [
+          "req_c57ba82704fc4001a7d557cd6cc80e4c"
+        ],
+        "request_seconds": [
+          1.5963
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 1.6016,
+  "non_db_s": 1.6016,
+  "ended": "2026-11-18T07:21:32+00:00"
+}

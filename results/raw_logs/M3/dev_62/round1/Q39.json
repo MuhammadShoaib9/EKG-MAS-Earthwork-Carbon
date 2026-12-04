@@ -1,0 +1,110 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q39",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:01:19+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The current total CO₂ emissions from excavation are 634.85 kg, with a fuel consumption of 244.17 liters. If the fuel rate increases by 10% due to equipment aging, the new fuel consumption would be 268.59 liters (244.17 liters * 1.10).\n\nUsing the emission factor of 2.6 kg CO₂ per liter, the new CO₂ emissions would be:\n\n\\[ 268.59 \\, \\text{liters} \\times 2.6 \\, \\text{kg CO₂/liter} = 698.33 \\, \\text{kg CO₂} \\]\n\nThis represents an increase of 63.48 kg CO₂ from the original emissions.",
+  "structured_output": {
+    "raw_text": "The current total CO₂ emissions from excavation are 634.85 kg, with a fuel consumption of 244.17 liters. If the fuel rate increases by 10% due to equipment aging, the new fuel consumption would be 268.59 liters (244.17 liters * 1.10).\n\nUsing the emission factor of 2.6 kg CO₂ per liter, the new CO₂ emissions would be:\n\n\\[ 268.59 \\, \\text{liters} \\times 2.6 \\, \\text{kg CO₂/liter} = 698.33 \\, \\text{kg CO₂} \\]\n\nThis represents an increase of 63.48 kg CO₂ from the original emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0129,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.005645099998218939,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1229,
+        "output_tokens": 185,
+        "total_tokens": 1414,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0232865cf3ee02cf006afd230fe39087d095c3b6fe9af6156b",
+          "resp_0232865cf3ee02cf006afd23116b8087d0938a04c33ac289b2",
+          "resp_0232865cf3ee02cf006afd2313516487d0b750d25d7f124cd1"
+        ],
+        "request_ids": [
+          "req_4c8c889f6da345b48825b56a2b0797ae",
+          "req_63f6e341a9dc46869ff842715272fed7",
+          "req_f31a4525e8ed4653b17183280411bb55"
+        ],
+        "request_seconds": [
+          1.5262,
+          1.8817,
+          2.2772
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0056,
+  "max_turns_reached": false,
+  "latency_s": 5.7062,
+  "non_db_s": 5.7006,
+  "ended": "2026-11-18T04:01:25+00:00"
+}

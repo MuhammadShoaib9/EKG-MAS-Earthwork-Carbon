@@ -1,0 +1,102 @@
+{
+  "run_id": "2ade2f16",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q19",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show compaction fuel and CO₂ per task, separated by CUT and FILL tasks.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:29:46+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here is the compaction fuel and CO₂ per task, separated by CUT and FILL:\n\n- **CUT Tasks:**\n  - CO₂: 6.33 kg\n  - Fuel: 2.44 L\n\n- **FILL Tasks:**\n  - CO₂: 896.83 kg\n  - Fuel: 344.94 L\n\nFILL tasks account for the majority of the emissions and fuel consumption.",
+  "structured_output": {
+    "raw_text": "Here is the compaction fuel and CO₂ per task, separated by CUT and FILL:\n\n- **CUT Tasks:**\n  - CO₂: 6.33 kg\n  - Fuel: 2.44 L\n\n- **FILL Tasks:**\n  - CO₂: 896.83 kg\n  - Fuel: 344.94 L\n\nFILL tasks account for the majority of the emissions and fuel consumption."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show compaction fuel and CO₂ per task, separated by CUT and FILL tasks.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Show compaction fuel and CO₂ per task, separated by CUT and FILL tasks.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'cut_vs_fill'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0147,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.0065119999926537275,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"cut_vs_fill\"}"
+          }
+        ],
+        "input_tokens": 2474,
+        "output_tokens": 110,
+        "total_tokens": 2584,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_07eb3b2c38bcf070006afd53ead58c87d080b1a0bfdfa60d35",
+          "resp_07eb3b2c38bcf070006afd53ec9b7c87d0aa51d2eddb8f11e6"
+        ],
+        "request_ids": [
+          "req_ac842ec874fd44918d5287844db1f027",
+          "req_a2b6640484b74bed9a3fe95f2a5c3778"
+        ],
+        "request_seconds": [
+          1.7424,
+          1.9831
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0065,
+  "max_turns_reached": false,
+  "latency_s": 3.7459,
+  "non_db_s": 3.7394,
+  "ended": "2026-11-18T07:29:50+00:00"
+}

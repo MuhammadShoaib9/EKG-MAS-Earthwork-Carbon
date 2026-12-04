@@ -1,0 +1,125 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q1",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What is the grand total CO₂ for the whole project?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:04:15+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The grand total CO₂ for the transport stage of the whole project is 5.118 tonnes.",
+  "structured_output": {
+    "raw_text": "The grand total CO₂ for the transport stage of the whole project is 5.118 tonnes."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the grand total CO₂ for the whole project?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the grand total CO₂ for the whole project?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0033,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0212,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.010461699974257499,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 2100,
+        "output_tokens": 142,
+        "total_tokens": 2242,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_07837a22323bb24e006afd5c005ebc87d08aa445b5c31f9b03",
+          "resp_07837a22323bb24e006afd5c0218f087d0aadec2f55965a75a",
+          "resp_07837a22323bb24e006afd5c042dcc87d083b87761628f0ba8",
+          "resp_07837a22323bb24e006afd5c060db887d0af92c8705b1d80b3"
+        ],
+        "request_ids": [
+          "req_be1dbf59149345c0b2f3f964bf01f012",
+          "req_eeedee3188de40ad9db624de11401252",
+          "req_11284fd4571940a5afd909646dba1902",
+          "req_88bb6a1e006a416182f7bad3121d15ff"
+        ],
+        "request_seconds": [
+          1.926,
+          2.0709,
+          1.863,
+          1.308
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0105,
+  "max_turns_reached": false,
+  "latency_s": 7.2043,
+  "non_db_s": 7.1938,
+  "ended": "2026-11-18T08:04:23+00:00"
+}

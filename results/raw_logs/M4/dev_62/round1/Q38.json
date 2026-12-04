@@ -1,0 +1,101 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q38",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:06:57+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "A 12% increase in the compaction load factor results in an additional 108.38 kg of CO₂ emissions and 41.68 liters of fuel consumption.",
+  "structured_output": {
+    "raw_text": "A 12% increase in the compaction load factor results in an additional 108.38 kg of CO₂ emissions and 41.68 liters of fuel consumption."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "12.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.01230319996830076,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"compaction\",\"param\":\"LF\",\"delta_pct\":12}"
+          }
+        ],
+        "input_tokens": 2512,
+        "output_tokens": 62,
+        "total_tokens": 2574,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0d3e08f15df0e404006afd246158f887d0840ab378e58582a9",
+          "resp_0d3e08f15df0e404006afd2462cc0487d09fd1f943f67d13cd"
+        ],
+        "request_ids": [
+          "req_580a1867325f46828f2fc5d90d6cbde9",
+          "req_8b1bbac1ab2242dd9047630273ef572a"
+        ],
+        "request_seconds": [
+          1.4194,
+          1.524
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0123,
+  "max_turns_reached": false,
+  "latency_s": 2.9688,
+  "non_db_s": 2.9565,
+  "ended": "2026-11-18T04:06:59+00:00"
+}

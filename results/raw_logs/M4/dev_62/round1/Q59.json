@@ -1,0 +1,82 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q59",
+  "category": "Robustness Queries",
+  "query": "What is the embodied carbon of the asphalt layer?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:08:07+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The embodied carbon of the asphalt layer is out of scope for the current model and tools. The tools focus on earthwork carbon emissions related to transport, compaction, and excavation.",
+  "structured_output": {
+    "raw_text": "The embodied carbon of the asphalt layer is out of scope for the current model and tools. The tools focus on earthwork carbon emissions related to transport, compaction, and excavation."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the embodied carbon of the asphalt layer?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "What is the embodied carbon of the asphalt layer?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 1166,
+        "output_tokens": 38,
+        "total_tokens": 1204,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_09f00d506024093d006afd24a8194c87d088f1f43ad7ce7fac"
+        ],
+        "request_ids": [
+          "req_8089d026284c479c8061ab0414488dcd"
+        ],
+        "request_seconds": [
+          1.6362
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 1.6402,
+  "non_db_s": 1.6402,
+  "ended": "2026-11-18T04:08:09+00:00"
+}

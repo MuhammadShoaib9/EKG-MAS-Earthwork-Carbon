@@ -1,0 +1,106 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q22",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare borrow hauling vs internal hauling emissions.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:00:05+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The emissions from borrow hauling (external transport) are part of the overall transport stage, which is the dominant source of emissions. Here's a comparison:\n\n- **Transport Stage (including borrow hauling):**\n  - CO2 Emissions: 5118.02 kg\n  - Fuel Consumption: 1968.47 L\n  - Share of Total Emissions: 76.9%\n\n- **Internal Hauling (part of excavation and compaction):**\n  - CO2 Emissions: Combined with excavation and compaction, totaling 1538.01 kg\n  - Share of Total Emissions: 23.1% (combined with compaction and excavation)\n\nThe transport stage, which includes borrow hauling, is the largest contributor to emissions, significantly outweighing internal hauling.",
+  "structured_output": {
+    "raw_text": "The emissions from borrow hauling (external transport) are part of the overall transport stage, which is the dominant source of emissions. Here's a comparison:\n\n- **Transport Stage (including borrow hauling):**\n  - CO2 Emissions: 5118.02 kg\n  - Fuel Consumption: 1968.47 L\n  - Share of Total Emissions: 76.9%\n\n- **Internal Hauling (part of excavation and compaction):**\n  - CO2 Emissions: Combined with excavation and compaction, totaling 1538.01 kg\n  - Share of Total Emissions: 23.1% (combined with compaction and excavation)\n\nThe transport stage, which includes borrow hauling, is the largest contributor to emissions, significantly outweighing internal hauling."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Compare borrow hauling vs internal hauling emissions.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Compare borrow hauling vs internal hauling emissions.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.036,
+        "depth": 1
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0361,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.020287299994379282,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1107,
+        "output_tokens": 171,
+        "total_tokens": 1278,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0f2e105ee3d18f90006afd22c5f55087d08f93e639bdae167c",
+          "resp_0f2e105ee3d18f90006afd22c76df887d09e772b6ee1475f4b"
+        ],
+        "request_ids": [
+          "req_14e94b6be2a0403ea8ffccb6c568b239",
+          "req_e2d19d4f845d4c6288388e591863d22c"
+        ],
+        "request_seconds": [
+          1.4241,
+          2.661
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0203,
+  "max_turns_reached": false,
+  "latency_s": 4.1287,
+  "non_db_s": 4.1084,
+  "ended": "2026-11-18T04:00:09+00:00"
+}

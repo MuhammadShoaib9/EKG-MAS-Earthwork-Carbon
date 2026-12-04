@@ -1,0 +1,7 @@
+# One settings file shared by every configuration (fairness rule).
+# Set explicitly so nothing depends on library defaults.
+model: gpt-4o-2024-08-06   # pinned snapshot (returned by check_openai.py)
+temperature: 0.0
+max_tokens: 8192
+max_turns: 10
+repeats: 3

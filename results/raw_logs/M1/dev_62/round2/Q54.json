@@ -1,0 +1,169 @@
+{
+  "run_id": "215e2ca4",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q54",
+  "category": "Compound Queries",
+  "query": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:25:51+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"project_total\",\n  \"transport_CO2_kg\": 5118.02,\n  \"compaction_CO2_kg\": 903.16,\n  \"excavation_CO2_kg\": 634.85,\n  \"total_CO2_kg\": 6656.04,\n  \"total_CO2_tonne\": 6.656,\n  \"transport_fuel_L\": 1968.47,\n  \"compaction_fuel_L\": 347.37,\n  \"excavation_fuel_L\": 244.17,\n  \"total_fuel_L\": 2560.02,\n  \"transport_share_pct\": 76.9,\n  \"compaction_share_pct\": 13.6,\n  \"excavation_share_pct\": 9.5,\n  \"emission_factor_kgCO2_per_L\": 2.6\n}\n\n{\n  \"type\": \"sensitivity\",\n  \"stage\": \"transport\",\n  \"parameter\": \"SpeedLoaded_mps\",\n  \"change_pct\": 10.0,\n  \"delta_pct\": 10.0,\n  \"base_CO2_kg\": 5118.02,\n  \"new_CO2_kg\": 4914.01,\n  \"delta_CO2_kg\": -204.01,\n  \"impact_pct\": -3.99,\n  \"base_fuel_L\": 1968.47,\n  \"new_fuel_L\": 1890.01,\n  \"delta_fuel_L\": -78.46,\n  \"direction\": \"decrease\"\n}",
+  "structured_output": [
+    {
+      "type": "project_total",
+      "transport_CO2_kg": 5118.02,
+      "compaction_CO2_kg": 903.16,
+      "excavation_CO2_kg": 634.85,
+      "total_CO2_kg": 6656.04,
+      "total_CO2_tonne": 6.656,
+      "transport_fuel_L": 1968.47,
+      "compaction_fuel_L": 347.37,
+      "excavation_fuel_L": 244.17,
+      "total_fuel_L": 2560.02,
+      "transport_share_pct": 76.9,
+      "compaction_share_pct": 13.6,
+      "excavation_share_pct": 9.5,
+      "emission_factor_kgCO2_per_L": 2.6
+    },
+    {
+      "type": "sensitivity",
+      "stage": "transport",
+      "parameter": "SpeedLoaded_mps",
+      "change_pct": 10.0,
+      "delta_pct": 10.0,
+      "base_CO2_kg": 5118.02,
+      "new_CO2_kg": 4914.01,
+      "delta_CO2_kg": -204.01,
+      "impact_pct": -3.99,
+      "base_fuel_L": 1968.47,
+      "new_fuel_L": 1890.01,
+      "delta_fuel_L": -78.46,
+      "direction": "decrease"
+    }
+  ],
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent",
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "get_project_total_co2",
+    "run_sensitivity"
+  ],
+  "trace": {
+    "query": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?",
+    "subtraces": [
+      {
+        "query": "What is the total CO2 for the whole project?",
+        "detected_intents": [
+          "project_total"
+        ],
+        "routed_agents": [
+          "AnalystAgent"
+        ],
+        "functions_called": [
+          "get_project_total_co2"
+        ],
+        "parameters": {},
+        "notes": []
+      },
+      {
+        "query": "How much would it fall if loaded speed rose by 10%?",
+        "detected_intents": [
+          "sensitivity"
+        ],
+        "routed_agents": [
+          "SensitivityAgent"
+        ],
+        "functions_called": [
+          "run_sensitivity"
+        ],
+        "parameters": {
+          "stage": "transport",
+          "parameter": "SpeedLoaded_mps",
+          "delta_pct": 10.0
+        },
+        "notes": []
+      }
+    ],
+    "routed_agents": [
+      "AnalystAgent",
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "get_project_total_co2",
+      "run_sensitivity"
+    ],
+    "detected_intents": [
+      "project_total",
+      "sensitivity"
+    ],
+    "parameters": {},
+    "notes": [
+      "Multi-query prompt processed."
+    ]
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total CO2 for the whole project?",
+        "path": "deterministic_router"
+      },
+      {
+        "text": "How much would it fall if loaded speed rose by 10%?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.03,
+        "depth": 0
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 11,
+    "cypher_seconds": 0.02198410002165474,
+    "splits": [
+      {
+        "input": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?",
+        "method": "rule",
+        "parts": [
+          "What is the total CO2 for the whole project?",
+          "How much would it fall if loaded speed rose by 10%?"
+        ]
+      }
+    ],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 11,
+  "cypher_s": 0.022,
+  "max_turns_reached": false,
+  "latency_s": 0.0472,
+  "non_db_s": 0.0252,
+  "ended": "2026-11-18T06:25:51+00:00"
+}

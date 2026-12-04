@@ -1,0 +1,82 @@
+{
+  "run_id": "43caa9e6",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q33",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:42:24+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To calculate the change in transport CO₂ emissions when the empty return speed drops by 8%, we need to follow these steps:\n\n1. **Identify the relevant transport tasks and parameters:**\n   - For internal transport, the hauler is the TractorScraper.\n   - For borrow transport, the hauler is the ArticulatedDumpTruck.\n\n2. **Calculate the original and new empty return speeds:**\n   - TractorScraper original speed: 8.0 m/s\n   - ArticulatedDumpTruck original speed: 12.0 m/s\n   - New TractorScraper speed: \\(8.0 \\times (1 - 0.08) = 7.36\\) m/s\n   - New ArticulatedDumpTruck speed: \\(12.0 \\times (1 - 0.08) = 11.04\\) m/s\n\n3. **Calculate the original and new fuel consumption for each task:**\n\n   **For each task:**\n   - Calculate the number of trips \\(N = \\text{ceil}(V_{\\text{loose}} / C)\\).\n   - Calculate the one-way distance \\(D = D_{\\text{roundtrip}} / 2\\).\n   - Calculate the time for loaded and empty trips:\n     - \\(t_{\\text{loaded}} = (D / v_{\\text{loaded}}) / 3600\\)\n     - \\(t_{\\text{empty}} = (D / v_{\\text{empty}}) / 3600\\)\n   - Calculate the fuel consumption:\n     - \\(F = N \\times r \\times (LF_{\\text{loaded}} \\times t_{\\text{loaded}} + LF_{\\text{empty}} \\times t_{\\text{empty}})\\)\n\n4. **Calculate CO₂ emissions:**\n   - CO₂ (kg) = fuel (L) × diesel emission factor (2.6 kgCO₂/L)\n\n5. **Calculate the percent change in CO₂ emissions:**\n   - Percent change = \\(100 \\times (\\text{new CO₂} - \\text{original CO₂}) / \\text{original CO₂}\\)\n\n**Example Calculation for One Task:**\n\n**Task TT_INTERNAL_RP_0350_0395p24:**\n- \\(V_{\\text{loose}} = 99.264\\) m³\n- \\(C = 18.0\\) m³ (TractorScraper)\n- \\(D_{\\text{roundtrip}} = 45.24\\) m\n- \\(r = 40.0\\) L/h\n- \\(LF_{\\text{loaded}} = 0.4\\)\n- \\(LF_{\\text{empty}} = 0.75\\)\n\n**Original:**\n- \\(N = \\text{ceil}(99.264 / 18.0) = 6\\)\n- \\(D = 45.24 / 2 = 22.62\\) m\n- \\(t_{\\text{loaded}} = (22.62 / 4.0) / 3600 = 0.00157\\) h\n- \\(t_{\\text{empty}} = (22.62 / 8.0) / 3600 = 0.000785\\) h\n- \\(F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.000785) = 0.2268\\) L\n- CO₂ = \\(0.2268 \\times 2.6 = 0.5897\\) kg\n\n**New:**\n- \\(t_{\\text{empty}} = (22.62 / 7.36) / 3600 = 0.000857\\) h\n- \\(F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.000857) = 0.2304\\) L\n- CO₂ = \\(0.2304 \\times 2.6 = 0.5990\\) kg\n\n**Percent Change:**\n- Percent change = \\(100 \\times (0.5990 - 0.5897) / 0.5897 = 1.58\\%\\)\n\nRepeat this calculation for each transport task and sum the results to find the total change in CO₂ emissions.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18763,
+        "output_tokens": 923,
+        "total_tokens": 19686,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0d7727cf9f689854006afd56e11cd087d09a098c78aaa3a40f"
+        ],
+        "request_ids": [
+          "req_6022ca5e385a42d3b3f2083488d904e1"
+        ],
+        "request_seconds": [
+          6.8831
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 6.8868,
+  "non_db_s": 6.8868,
+  "ended": "2026-11-18T07:42:31+00:00"
+}

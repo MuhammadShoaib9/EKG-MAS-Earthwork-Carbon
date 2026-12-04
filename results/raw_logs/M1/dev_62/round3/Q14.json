@@ -1,0 +1,251 @@
+{
+  "run_id": "35f40256",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q14",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show compaction fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:03:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"task_breakdown\",\n  \"stage\": \"compaction\",\n  \"total_CO2_kg\": 903.16,\n  \"total_fuel_L\": 347.37,\n  \"tasks\": [\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"TaskName\": \"COMPACT_CUT_RP_0000_0050\",\n      \"TaskType\": \"Cut\",\n      \"Resource\": \"ROLLER_Sheepsfoot\",\n      \"TreatedVolume_m3\": 52.5,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 504.0,\n      \"Time_h\": 0.1,\n      \"Fuel_L\": 0.41,\n      \"CO2_kg\": 1.07\n    },\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"TaskName\": \"COMPACT_FILL_RP_0000_0050\",\n      \"TaskType\": \"Fill\",\n      \"Resource\": \"ROLLER_Vibratory\",\n      \"TreatedVolume_m3\": 158.85,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 355.0,\n      \"Time_h\": 0.45,\n      \"Fuel_L\": 2.21,\n      \"CO2_kg\": 5.76\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"TaskName\": \"COMPACT_CUT_RP_0050_0100\",\n      \"TaskType\": \"Cut\",\n      \"Resource\": \"ROLLER_Sheepsfoot\",\n      \"TreatedVolume_m3\": 52.5,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 504.0,\n      \"Time_h\": 0.1,\n      \"Fuel_L\": 0.41,\n      \"CO2_kg\": 1.07\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"TaskName\": \"COMPACT_FILL_RP_0050_0100\",\n      \"TaskType\": \"Fill\",\n      \"Resource\": \"ROLLER_Vibratory\",\n      \"TreatedVolume_m3\": 95.65,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 355.0,\n      \"Time_h\": 0.27,\n      \"Fuel_L\": 1.33,\n      \"CO2_kg\": 3.47\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"TaskName\": \"COMPACT_CUT_RP_0100_0150\",\n      \"TaskType\": \"Cut\",\n      \"Resource\": \"ROLLER_Sheepsfoot\",\n      \"TreatedVolume_m3\": 52.5,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 504.0,\n      \"Time_h\": 0.1,\n      \"Fuel_L\": 0.41,\n      \"CO2_kg\": 1.07\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"TaskName\": \"COMPACT_FILL_RP_0100_0150\",\n      \"TaskType\": \"Fill\",\n      \"Resource\": \"ROLLER_Vibratory\",\n      \"TreatedVolume_m3\": 913.12,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 355.0,\n      \"Time_h\": 2.57,\n      \"Fuel_L\": 12.73,\n      \"CO2_kg\": 33.1\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"TaskName\": \"COMPACT_CUT_RP_0150_0200\",\n      \"TaskType\": \"Cut\",\n      \"Resource\": \"ROLLER_Sheepsfoot\",\n      \"TreatedVolume_m3\": 52.5,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 504.0,\n      \"Time_h\": 0.1,\n      \"Fuel_L\": 0.41,\n      \"CO2_kg\": 1.07\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"TaskName\": \"COMPACT_FILL_RP_0150_0200\",\n      \"TaskType\": \"Fill\",\n      \"Resource\": \"ROLLER_Vibratory\",\n      \"TreatedVolume_m3\": 2877.29,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 355.0,\n      \"Time_h\": 8.11,\n      \"Fuel_L\": 40.12,\n      \"CO2_kg\": 104.31\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"TaskName\": \"COMPACT_CUT_RP_0200_0250\",\n      \"TaskType\": \"Cut\",\n      \"Resource\": \"ROLLER_Sheepsfoot\",\n      \"TreatedVolume_m3\": 52.5,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 504.0,\n      \"Time_h\": 0.1,\n      \"Fuel_L\": 0.41,\n      \"CO2_kg\": 1.07\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"TaskName\": \"COMPACT_FILL_RP_0200_0250\",\n      \"TaskType\": \"Fill\",\n      \"Resource\": \"ROLLER_Vibratory\",\n      \"TreatedVolume_m3\": 6288.24,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 355.0,\n      \"Time_h\": 17.71,\n      \"Fuel_L\": 87.68,\n      \"CO2_kg\": 227.97\n    },\n    {\n      \"RoadPart\": \"RP_0250_0300\",\n      \"TaskName\": \"COMPACT_FILL_RP_0250_0300\",\n      \"TaskType\": \"Fill\",\n      \"Resource\": \"ROLLER_Vibratory\",\n      \"TreatedVolume_m3\": 6693.09,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 355.0,\n      \"Time_h\": 18.85,\n      \"Fuel_L\": 93.33,\n      \"CO2_kg\": 242.65\n    },\n    {\n      \"RoadPart\": \"RP_0300_0350\",\n      \"TaskName\": \"COMPACT_FILL_RP_0300_0350\",\n      \"TaskType\": \"Fill\",\n      \"Resource\": \"ROLLER_Vibratory\",\n      \"TreatedVolume_m3\": 5864.12,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 355.0,\n      \"Time_h\": 16.52,\n      \"Fuel_L\": 81.77,\n      \"CO2_kg\": 212.59\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"TaskName\": \"COMPACT_CUT_RP_0350_0395p24\",\n      \"TaskType\": \"Cut\",\n      \"Resource\": \"ROLLER_Sheepsfoot\",\n      \"TreatedVolume_m3\": 47.5,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 504.0,\n      \"Time_h\": 0.09,\n      \"Fuel_L\": 0.37,\n      \"CO2_kg\": 0.97\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"TaskName\": \"COMPACT_FILL_RP_0350_0395p24\",\n      \"TaskType\": \"Fill\",\n      \"Resource\": \"ROLLER_Vibratory\",\n      \"TreatedVolume_m3\": 1847.42,\n      \"Passes_N\": 6,\n      \"Pr_m3ph\": 355.0,\n      \"Time_h\": 5.2,\n      \"Fuel_L\": 25.76,\n      \"CO2_kg\": 66.98\n    }\n  ]\n}",
+  "structured_output": {
+    "type": "task_breakdown",
+    "stage": "compaction",
+    "total_CO2_kg": 903.16,
+    "total_fuel_L": 347.37,
+    "tasks": [
+      {
+        "RoadPart": "RP_0000_0050",
+        "TaskName": "COMPACT_CUT_RP_0000_0050",
+        "TaskType": "Cut",
+        "Resource": "ROLLER_Sheepsfoot",
+        "TreatedVolume_m3": 52.5,
+        "Passes_N": 6,
+        "Pr_m3ph": 504.0,
+        "Time_h": 0.1,
+        "Fuel_L": 0.41,
+        "CO2_kg": 1.07
+      },
+      {
+        "RoadPart": "RP_0000_0050",
+        "TaskName": "COMPACT_FILL_RP_0000_0050",
+        "TaskType": "Fill",
+        "Resource": "ROLLER_Vibratory",
+        "TreatedVolume_m3": 158.85,
+        "Passes_N": 6,
+        "Pr_m3ph": 355.0,
+        "Time_h": 0.45,
+        "Fuel_L": 2.21,
+        "CO2_kg": 5.76
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "TaskName": "COMPACT_CUT_RP_0050_0100",
+        "TaskType": "Cut",
+        "Resource": "ROLLER_Sheepsfoot",
+        "TreatedVolume_m3": 52.5,
+        "Passes_N": 6,
+        "Pr_m3ph": 504.0,
+        "Time_h": 0.1,
+        "Fuel_L": 0.41,
+        "CO2_kg": 1.07
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "TaskName": "COMPACT_FILL_RP_0050_0100",
+        "TaskType": "Fill",
+        "Resource": "ROLLER_Vibratory",
+        "TreatedVolume_m3": 95.65,
+        "Passes_N": 6,
+        "Pr_m3ph": 355.0,
+        "Time_h": 0.27,
+        "Fuel_L": 1.33,
+        "CO2_kg": 3.47
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "TaskName": "COMPACT_CUT_RP_0100_0150",
+        "TaskType": "Cut",
+        "Resource": "ROLLER_Sheepsfoot",
+        "TreatedVolume_m3": 52.5,
+        "Passes_N": 6,
+        "Pr_m3ph": 504.0,
+        "Time_h": 0.1,
+        "Fuel_L": 0.41,
+        "CO2_kg": 1.07
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "TaskName": "COMPACT_FILL_RP_0100_0150",
+        "TaskType": "Fill",
+        "Resource": "ROLLER_Vibratory",
+        "TreatedVolume_m3": 913.12,
+        "Passes_N": 6,
+        "Pr_m3ph": 355.0,
+        "Time_h": 2.57,
+        "Fuel_L": 12.73,
+        "CO2_kg": 33.1
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "TaskName": "COMPACT_CUT_RP_0150_0200",
+        "TaskType": "Cut",
+        "Resource": "ROLLER_Sheepsfoot",
+        "TreatedVolume_m3": 52.5,
+        "Passes_N": 6,
+        "Pr_m3ph": 504.0,
+        "Time_h": 0.1,
+        "Fuel_L": 0.41,
+        "CO2_kg": 1.07
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "TaskName": "COMPACT_FILL_RP_0150_0200",
+        "TaskType": "Fill",
+        "Resource": "ROLLER_Vibratory",
+        "TreatedVolume_m3": 2877.29,
+        "Passes_N": 6,
+        "Pr_m3ph": 355.0,
+        "Time_h": 8.11,
+        "Fuel_L": 40.12,
+        "CO2_kg": 104.31
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "TaskName": "COMPACT_CUT_RP_0200_0250",
+        "TaskType": "Cut",
+        "Resource": "ROLLER_Sheepsfoot",
+        "TreatedVolume_m3": 52.5,
+        "Passes_N": 6,
+        "Pr_m3ph": 504.0,
+        "Time_h": 0.1,
+        "Fuel_L": 0.41,
+        "CO2_kg": 1.07
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "TaskName": "COMPACT_FILL_RP_0200_0250",
+        "TaskType": "Fill",
+        "Resource": "ROLLER_Vibratory",
+        "TreatedVolume_m3": 6288.24,
+        "Passes_N": 6,
+        "Pr_m3ph": 355.0,
+        "Time_h": 17.71,
+        "Fuel_L": 87.68,
+        "CO2_kg": 227.97
+      },
+      {
+        "RoadPart": "RP_0250_0300",
+        "TaskName": "COMPACT_FILL_RP_0250_0300",
+        "TaskType": "Fill",
+        "Resource": "ROLLER_Vibratory",
+        "TreatedVolume_m3": 6693.09,
+        "Passes_N": 6,
+        "Pr_m3ph": 355.0,
+        "Time_h": 18.85,
+        "Fuel_L": 93.33,
+        "CO2_kg": 242.65
+      },
+      {
+        "RoadPart": "RP_0300_0350",
+        "TaskName": "COMPACT_FILL_RP_0300_0350",
+        "TaskType": "Fill",
+        "Resource": "ROLLER_Vibratory",
+        "TreatedVolume_m3": 5864.12,
+        "Passes_N": 6,
+        "Pr_m3ph": 355.0,
+        "Time_h": 16.52,
+        "Fuel_L": 81.77,
+        "CO2_kg": 212.59
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "TaskName": "COMPACT_CUT_RP_0350_0395p24",
+        "TaskType": "Cut",
+        "Resource": "ROLLER_Sheepsfoot",
+        "TreatedVolume_m3": 47.5,
+        "Passes_N": 6,
+        "Pr_m3ph": 504.0,
+        "Time_h": 0.09,
+        "Fuel_L": 0.37,
+        "CO2_kg": 0.97
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "TaskName": "COMPACT_FILL_RP_0350_0395p24",
+        "TaskType": "Fill",
+        "Resource": "ROLLER_Vibratory",
+        "TreatedVolume_m3": 1847.42,
+        "Passes_N": 6,
+        "Pr_m3ph": 355.0,
+        "Time_h": 5.2,
+        "Fuel_L": 25.76,
+        "CO2_kg": 66.98
+      }
+    ]
+  },
+  "routed_agents_legacy_inferred": [
+    "CompactionAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "calculate_compaction_co2"
+  ],
+  "trace": {
+    "query": "Show compaction fuel and CO₂ per task.",
+    "detected_intents": [
+      "compaction"
+    ],
+    "routed_agents": [
+      "CompactionAgent"
+    ],
+    "functions_called": [
+      "calculate_compaction_co2"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show compaction fuel and CO₂ per task.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'by_task'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0112,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.00599449998117052,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.006,
+  "max_turns_reached": false,
+  "latency_s": 0.0115,
+  "non_db_s": 0.0055,
+  "ended": "2026-11-18T08:03:55+00:00"
+}

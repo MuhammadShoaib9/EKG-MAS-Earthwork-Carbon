@@ -1,0 +1,307 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q45",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Across all three stages, which parameter–stage combination produces the largest absolute CO₂ reduction for a 10% favourable change?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:03:23+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The parameter-stage combination that produces the largest absolute CO₂ reduction for a 10% favourable change is the \"FuelRate_Lph\" in the \"transport\" stage. This results in a reduction of 511.8 kg of CO₂.",
+  "structured_output": {
+    "raw_text": "The parameter-stage combination that produces the largest absolute CO₂ reduction for a 10% favourable change is the \"FuelRate_Lph\" in the \"transport\" stage. This results in a reduction of 511.8 kg of CO₂."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Across all three stages, which parameter–stage combination produces the largest absolute CO₂ reduction for a 10% favourable change?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Across all three stages, which parameter–stage combination produces the largest absolute CO₂ reduction for a 10% favoura",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0066,
+        "depth": 0
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "favourable_sweep_payload",
+        "args": [
+          "'transport'",
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.1387,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "favourable_sweep_payload",
+        "args": [
+          "'compaction'",
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.1028,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "favourable_sweep_payload",
+        "args": [
+          "'excavation'",
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0829,
+        "depth": 1
+      },
+      {
+        "name": "all_stage_best_reduction_payload",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.3245,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 69,
+    "cypher_seconds": 0.16448430009768344,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "SensitivityAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "SensitivityAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "best_reduction_across_stages",
+            "arguments": "{\"magnitude_pct\":10.0}"
+          }
+        ],
+        "input_tokens": 7806,
+        "output_tokens": 102,
+        "total_tokens": 7908,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_01a245d2f0feb0b8006afd157be4a487d086bbfd58ae51a561",
+          "resp_01a245d2f0feb0b8006afd157d600887d08f220edb5ec29502",
+          "resp_01a245d2f0feb0b8006afd157eec8087d08dc260c23e1c7fec",
+          "resp_01a245d2f0feb0b8006afd1580c5dc87d09aab803708dfb05a"
+        ],
+        "request_ids": [
+          "req_20f7584bc73b49c1b16fb350f322c70e",
+          "req_760fa0d1e3ad4fc99085579c85bd4bcd",
+          "req_4604957c60114b7491e9fb57ec8dc320",
+          "req_3dd79cbf42714b0787a39e571a9baaa7"
+        ],
+        "request_seconds": [
+          1.4597,
+          1.5637,
+          1.5148,
+          1.6573
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 69,
+  "cypher_s": 0.1645,
+  "max_turns_reached": false,
+  "latency_s": 6.5383,
+  "non_db_s": 6.3738,
+  "ended": "2026-11-18T03:03:30+00:00"
+}

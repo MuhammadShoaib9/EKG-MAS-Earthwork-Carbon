@@ -1,0 +1,130 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q21",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which roadpart is the biggest transport hotspot?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:53+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"hotspot\",\n  \"stage\": \"transport\",\n  \"RoadPart\": \"RP_0250_0300\",\n  \"CO2_kg\": 1959.03,\n  \"Fuel_L\": 753.47,\n  \"hotspot_zone\": \"RP_0250_0300\",\n  \"hotspot_CO2_kg\": 1959.03,\n  \"hotspot_fuel_L\": 753.47,\n  \"hotspot_share_pct\": 38.3,\n  \"all_zones_ranked\": [\n    {\n      \"RoadPart\": \"RP_0250_0300\",\n      \"Fuel_L\": 753.47,\n      \"CO2_kg\": 1959.03\n    },\n    {\n      \"RoadPart\": \"RP_0300_0350\",\n      \"Fuel_L\": 660.3,\n      \"CO2_kg\": 1716.78\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"Fuel_L\": 301.2,\n      \"CO2_kg\": 783.13\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"Fuel_L\": 200.81,\n      \"CO2_kg\": 522.11\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"Fuel_L\": 47.18,\n      \"CO2_kg\": 122.68\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"Fuel_L\": 4.37,\n      \"CO2_kg\": 11.35\n    },\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"Fuel_L\": 0.7,\n      \"CO2_kg\": 1.82\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"Fuel_L\": 0.43,\n      \"CO2_kg\": 1.12\n    }\n  ]\n}",
+  "structured_output": {
+    "type": "hotspot",
+    "stage": "transport",
+    "RoadPart": "RP_0250_0300",
+    "CO2_kg": 1959.03,
+    "Fuel_L": 753.47,
+    "hotspot_zone": "RP_0250_0300",
+    "hotspot_CO2_kg": 1959.03,
+    "hotspot_fuel_L": 753.47,
+    "hotspot_share_pct": 38.3,
+    "all_zones_ranked": [
+      {
+        "RoadPart": "RP_0250_0300",
+        "Fuel_L": 753.47,
+        "CO2_kg": 1959.03
+      },
+      {
+        "RoadPart": "RP_0300_0350",
+        "Fuel_L": 660.3,
+        "CO2_kg": 1716.78
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "Fuel_L": 301.2,
+        "CO2_kg": 783.13
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "Fuel_L": 200.81,
+        "CO2_kg": 522.11
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "Fuel_L": 47.18,
+        "CO2_kg": 122.68
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "Fuel_L": 4.37,
+        "CO2_kg": 11.35
+      },
+      {
+        "RoadPart": "RP_0000_0050",
+        "Fuel_L": 0.7,
+        "CO2_kg": 1.82
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "Fuel_L": 0.43,
+        "CO2_kg": 1.12
+      }
+    ]
+  },
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "identify_hotspot"
+  ],
+  "trace": {
+    "query": "Which roadpart is the biggest transport hotspot?",
+    "detected_intents": [
+      "hotspot"
+    ],
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "identify_hotspot"
+    ],
+    "parameters": {
+      "stage": "transport"
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which roadpart is the biggest transport hotspot?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "identify_hotspot_payload",
+        "args": [
+          "'transport'"
+        ],
+        "kwargs": {},
+        "seconds": 0.1117,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.0939284999622032,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0939,
+  "max_turns_reached": false,
+  "latency_s": 0.1119,
+  "non_db_s": 0.018,
+  "ended": "2026-11-18T02:57:53+00:00"
+}

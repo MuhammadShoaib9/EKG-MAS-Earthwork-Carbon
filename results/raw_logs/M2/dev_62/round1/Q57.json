@@ -1,0 +1,115 @@
+{
+  "run_id": "588298b4",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q57",
+  "category": "Robustness Queries",
+  "query": "What is the total transport CO2 for RP_0400_0450?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:23:59+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The entity \"RP_0400_0450\" was not found in the IFC model, so I cannot provide the total transport CO2 for it.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "search_ifc_properties"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "search_ifc_properties"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "What is the total transport CO2 for RP_0400_0450?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'RP_0400_0450'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.007,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"RP_0400_0450\",\"limit\":50,\"offset\":0}"
+          }
+        ],
+        "input_tokens": 3325,
+        "output_tokens": 77,
+        "total_tokens": 3402,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_00e8c9af7f06285c006afd1a50457087d0a7ccadeac76cba4a",
+          "resp_00e8c9af7f06285c006afd1a51859887d0b2488ebd4bd3b80b",
+          "resp_00e8c9af7f06285c006afd1a535cb087d0aee77834cc1cfb6a"
+        ],
+        "request_ids": [
+          "req_6cd9cb877620427787f5947a17d355b6",
+          "req_143556fdb3ff44da9e7bd0b08e6e86fc",
+          "req_4416b2738ec84118b85aaef79396b13b"
+        ],
+        "request_seconds": [
+          1.244,
+          1.8388,
+          1.3363
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 4.4352,
+  "non_db_s": 4.4352,
+  "ended": "2026-11-18T03:24:04+00:00"
+}

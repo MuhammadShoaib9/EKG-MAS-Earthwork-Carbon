@@ -1,0 +1,110 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q11",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Break transport CO₂ down by roadpart.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:05:16+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here's the breakdown of transport CO₂ emissions by road part:\n\n- **RP_0000_0050**: 1.82 kg CO₂\n- **RP_0050_0100**: 1.12 kg CO₂\n- **RP_0100_0150**: 11.35 kg CO₂\n- **RP_0150_0200**: 122.68 kg CO₂\n- **RP_0200_0250**: 783.13 kg CO₂\n- **RP_0250_0300**: 1959.03 kg CO₂\n- **RP_0300_0350**: 1716.78 kg CO₂\n- **RP_0350_0395p24**: 522.11 kg CO₂\n\nTotal CO₂ emissions from transport: 5118.02 kg.",
+  "structured_output": {
+    "raw_text": "Here's the breakdown of transport CO₂ emissions by road part:\n\n- **RP_0000_0050**: 1.82 kg CO₂\n- **RP_0050_0100**: 1.12 kg CO₂\n- **RP_0100_0150**: 11.35 kg CO₂\n- **RP_0150_0200**: 122.68 kg CO₂\n- **RP_0200_0250**: 783.13 kg CO₂\n- **RP_0250_0300**: 1959.03 kg CO₂\n- **RP_0300_0350**: 1716.78 kg CO₂\n- **RP_0350_0395p24**: 522.11 kg CO₂\n\nTotal CO₂ emissions from transport: 5118.02 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Break transport CO₂ down by roadpart.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Break transport CO₂ down by roadpart.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0181,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.008515299996361136,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\"}"
+          }
+        ],
+        "input_tokens": 1233,
+        "output_tokens": 215,
+        "total_tokens": 1448,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_067ff3b9a51c34d8006afd5c3ccdb487d0bc9cb9ea7ecc32fd",
+          "resp_067ff3b9a51c34d8006afd5c3e383887d09ce4b5c652d62453",
+          "resp_067ff3b9a51c34d8006afd5c3fc90487d0becb01d32759459b"
+        ],
+        "request_ids": [
+          "req_3c1b5b8c20a14c4ca6d851859af6425e",
+          "req_7680e6113e5e4b22aebf328ac257f674",
+          "req_3520b39b828e4fb5b514ba439b6a29df"
+        ],
+        "request_seconds": [
+          1.4042,
+          1.5496,
+          2.5247
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0085,
+  "max_turns_reached": false,
+  "latency_s": 5.5055,
+  "non_db_s": 5.497,
+  "ended": "2026-11-18T08:05:22+00:00"
+}

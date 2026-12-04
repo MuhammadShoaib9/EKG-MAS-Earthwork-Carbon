@@ -1,0 +1,125 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q26",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which stage burns the least diesel?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:07:03+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The stage that burns the least diesel is the \"Internal\" task for \"RP_0350_0395p24\" with only 0.29 liters of fuel used.",
+  "structured_output": {
+    "raw_text": "The stage that burns the least diesel is the \"Internal\" task for \"RP_0350_0395p24\" with only 0.29 liters of fuel used."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Which stage burns the least diesel?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which stage burns the least diesel?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0044,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_task'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.011,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.008895000006305054,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_task\"}"
+          }
+        ],
+        "input_tokens": 3689,
+        "output_tokens": 129,
+        "total_tokens": 3818,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_02b1ed0384dcb96e006afd5ca773a487d0be90ccca166dfb09",
+          "resp_02b1ed0384dcb96e006afd5ca8f9e487d0b7a45e0921b55aef",
+          "resp_02b1ed0384dcb96e006afd5caab2e487d0844e29fd1a24139f",
+          "resp_02b1ed0384dcb96e006afd5cac070887d0af6f13c7e55b6d71"
+        ],
+        "request_ids": [
+          "req_f6f3738f5862417dab290a9cef41c738",
+          "req_7ae020e98d93425aa53209a36bbdc982",
+          "req_10bd93b3e0c849d58894aa03b354ce9e",
+          "req_673d87e22ce649479004d464393da0e3"
+        ],
+        "request_seconds": [
+          1.1804,
+          2.0564,
+          1.3155,
+          1.5286
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0089,
+  "max_turns_reached": false,
+  "latency_s": 6.105,
+  "non_db_s": 6.0961,
+  "ended": "2026-11-18T08:07:09+00:00"
+}

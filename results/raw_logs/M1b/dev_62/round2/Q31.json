@@ -1,0 +1,125 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q31",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:30:17+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The current total transport CO₂ emissions are 5.118 tonnes. To estimate the reduction if the round-trip haul distance is cut by 15%, we can calculate the new emissions:\n\n1. **Current Emissions:** 5.118 tonnes\n2. **Reduction in Distance:** 15%\n\nAssuming emissions are directly proportional to distance, the reduction in CO₂ emissions would also be 15%.\n\n**Reduction in CO₂:** \\( 5.118 \\times 0.15 = 0.7677 \\) tonnes\n\n**New Emissions:** \\( 5.118 - 0.7677 = 4.3503 \\) tonnes\n\nSo, the estimated reduction in transport CO₂ emissions would be approximately 0.768 tonnes, resulting in new emissions of about 4.350 tonnes.",
+  "structured_output": {
+    "raw_text": "The current total transport CO₂ emissions are 5.118 tonnes. To estimate the reduction if the round-trip haul distance is cut by 15%, we can calculate the new emissions:\n\n1. **Current Emissions:** 5.118 tonnes\n2. **Reduction in Distance:** 15%\n\nAssuming emissions are directly proportional to distance, the reduction in CO₂ emissions would also be 15%.\n\n**Reduction in CO₂:** \\( 5.118 \\times 0.15 = 0.7677 \\) tonnes\n\n**New Emissions:** \\( 5.118 - 0.7677 = 4.3503 \\) tonnes\n\nSo, the estimated reduction in transport CO₂ emissions would be approximately 0.768 tonnes, resulting in new emissions of about 4.350 tonnes."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0034,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0099,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.008502499986207113,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1878,
+        "output_tokens": 211,
+        "total_tokens": 2089,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0a1767437cf0acde006afd45f96bc087d0a387e7ebbfefe27c",
+          "resp_0a1767437cf0acde006afd45fb38ec87d09b4b2f4c611aad59",
+          "resp_0a1767437cf0acde006afd45fd3b7c87d08546c835a187caec",
+          "resp_0a1767437cf0acde006afd4600008487d09c02bc8883c88938"
+        ],
+        "request_ids": [
+          "req_f7bc6f9bfd8642deb98fbac5673936c7",
+          "req_671f521158464f0399328f9334ff5f49",
+          "req_bc50f5b9a013411fba6065f97bc9ad5c",
+          "req_0cd68beb20f845128a7c2136b73e4d60"
+        ],
+        "request_seconds": [
+          1.7929,
+          2.0213,
+          2.7609,
+          2.7296
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0085,
+  "max_turns_reached": false,
+  "latency_s": 9.3257,
+  "non_db_s": 9.3172,
+  "ended": "2026-11-18T06:30:26+00:00"
+}

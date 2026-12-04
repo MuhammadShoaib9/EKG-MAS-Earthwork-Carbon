@@ -1,0 +1,147 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q43",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:31:33+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The most critical driver of CO₂ emissions in the excavation stage, when varied by 10%, is the Load Factor (LF).",
+  "structured_output": {
+    "raw_text": "The most critical driver of CO₂ emissions in the excavation stage, when varied by 10%, is the Load Factor (LF)."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "sensitivity_sweep_payload",
+        "args": [
+          "'excavation'",
+          "10.0",
+          "'increase'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0795,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 16,
+    "cypher_seconds": 0.0308218999998644,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "SensitivityAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "SensitivityAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "SensitivityAgent",
+            "name": "run_sensitivity_sweep",
+            "arguments": "{\"stage\":\"excavation\",\"delta_pct\":10}"
+          }
+        ],
+        "input_tokens": 3025,
+        "output_tokens": 67,
+        "total_tokens": 3092,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_03af0a6e542212b2006afd4645ba0887d0a42302f9b9dc4937",
+          "resp_03af0a6e542212b2006afd4647252487d094959b1bba370468",
+          "resp_03af0a6e542212b2006afd4649095c87d09aaf50ed8f2f2682"
+        ],
+        "request_ids": [
+          "req_a09ba7022a6c42adb6956dbe177819bb",
+          "req_0a72d074ce7b4072ba3eecd2f953222c",
+          "req_d52910745a12414f855f70a9c0d1372f"
+        ],
+        "request_seconds": [
+          1.3949,
+          1.8016,
+          2.2923
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 16,
+  "cypher_s": 0.0308,
+  "max_turns_reached": false,
+  "latency_s": 5.5763,
+  "non_db_s": 5.5455,
+  "ended": "2026-11-18T06:31:39+00:00"
+}

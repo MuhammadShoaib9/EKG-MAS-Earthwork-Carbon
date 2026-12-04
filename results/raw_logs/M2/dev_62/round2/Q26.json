@@ -1,0 +1,115 @@
+{
+  "run_id": "8e71a043",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q26",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which stage burns the least diesel?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:43:13+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The IFC model does not contain any transport-related data. Therefore, I cannot determine which stage burns the least diesel.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "search_ifc_relations"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "search_ifc_relations"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Which stage burns the least diesel?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "search_ifc_relations",
+        "args": [
+          "'transport'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0004,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_relations",
+            "arguments": "{\"query\":\"transport\",\"limit\":50,\"offset\":0}"
+          }
+        ],
+        "input_tokens": 3416,
+        "output_tokens": 111,
+        "total_tokens": 3527,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0267ec34ed8bb5c7006afd4901fa9887d09aea9829834385de",
+          "resp_0267ec34ed8bb5c7006afd49045ee087d0950a7df70f5f6c64",
+          "resp_0267ec34ed8bb5c7006afd4906cd6487d08642bf67ab0ad2d7"
+        ],
+        "request_ids": [
+          "req_eeab85a29ec848cd891792939986e208",
+          "req_76c4a12fd71342df8791dca628669e85",
+          "req_797758b4b974430b99164870055dc051"
+        ],
+        "request_seconds": [
+          2.3944,
+          2.4261,
+          1.4834
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 6.313,
+  "non_db_s": 6.313,
+  "ended": "2026-11-18T06:43:20+00:00"
+}

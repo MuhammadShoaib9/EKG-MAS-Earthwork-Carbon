@@ -1,0 +1,154 @@
+{
+  "run_id": "8e71a043",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q13",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Break compaction CO₂ down by roadpart.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:39:13+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Compaction-related data was not found in the IFC model. Therefore, I cannot provide a breakdown of CO₂ emissions by road part.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "CompactionAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "get_entity_table",
+    "search_ifc_relations"
+  ],
+  "trace": {
+    "routed_agents": [
+      "CompactionAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "get_entity_table",
+      "search_ifc_relations"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Break compaction CO₂ down by roadpart.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0033,
+        "depth": 0
+      },
+      {
+        "name": "get_entity_table",
+        "args": [
+          "'IfcRoadPart'",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0019,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_relations",
+        "args": [
+          "'compaction'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0007,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 5,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_entity_table",
+            "arguments": "{\"ifc_type\":\"IfcRoadPart\"}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "search_ifc_relations",
+            "arguments": "{\"query\":\"compaction\"}"
+          }
+        ],
+        "input_tokens": 13316,
+        "output_tokens": 95,
+        "total_tokens": 13411,
+        "requests": 5,
+        "model_returned": null,
+        "response_ids": [
+          "resp_028f98f029d99314006afd48114ff087d084438d6b97919ae8",
+          "resp_028f98f029d99314006afd4814083887d09023d01276dc4151",
+          "resp_028f98f029d99314006afd4816208887d096d771326daf9bfa",
+          "resp_028f98f029d99314006afd4818bfd087d0a417ca811a36e2ec",
+          "resp_028f98f029d99314006afd481ac69c87d0b0bd61a43c0ac8bb"
+        ],
+        "request_ids": [
+          "req_2fcada59c69040b8b93f57cddc4586c4",
+          "req_530f8e3195464d6f9056e242a2a275ab",
+          "req_cf66e649a56e45f0bbe04b9972c19c47",
+          "req_e10f88b3747d4df399af7957c14d750f",
+          "req_b765bbff809a4f6784909a47361ce38b"
+        ],
+        "request_seconds": [
+          2.6656,
+          2.1361,
+          2.611,
+          2.0177,
+          1.6378
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 11.0866,
+  "non_db_s": 11.0866,
+  "ended": "2026-11-18T06:39:24+00:00"
+}

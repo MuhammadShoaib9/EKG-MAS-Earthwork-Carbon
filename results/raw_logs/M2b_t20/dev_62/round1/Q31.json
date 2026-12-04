@@ -1,0 +1,294 @@
+{
+  "run_id": "01b16b3e",
+  "config": "M2b_t20",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q31",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-19T00:58:19+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The reduction in transport CO₂ emissions, if the round-trip haul distance is cut by 15%, is estimated to be 491.77 kg of CO₂. This calculation is based on the adjusted round-trip distances and the properties of the haulers used.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "search_ifc_properties",
+    "search_ifc_properties",
+    "search_ifc_properties",
+    "list_ifc_entities",
+    "list_ifc_entities",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_project_units",
+    "search_ifc_properties",
+    "calculate_transport_formula"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "search_ifc_properties",
+      "search_ifc_properties",
+      "search_ifc_properties",
+      "list_ifc_entities",
+      "list_ifc_entities",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_project_units",
+      "search_ifc_properties",
+      "calculate_transport_formula"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 20,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": true
+    },
+    "parts": [
+      {
+        "text": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'InternalRoundTripDistance_m'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0056,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'TransportVolume_Loose_m3'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0049,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'AssignedHauler'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0062,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "'TractorScraper'",
+          "1",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.002,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "'ArticulatedDumpTruck'",
+          "1",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0019,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21253",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21274",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_project_units",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'DieselEF_kgCO2_per_L'",
+          "1",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0091,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_formula",
+        "args": [
+          "'[{\"volume_loose_m3\":99.264,\"round_trip_m\":38.454,\"capacity_m3\":18.0,\"fuel_rate_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 9,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"InternalRoundTripDistance_m\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"TransportVolume_Loose_m3\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"AssignedHauler\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\",\"name_contains\":\"TractorScraper\",\"limit\":1}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\",\"name_contains\":\"ArticulatedDumpTruck\",\"limit\":1}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21253}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21274}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_project_units",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"DieselEF_kgCO2_per_L\",\"limit\":1}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"volume_loose_m3\\\":99.264,\\\"round_trip_m\\\":38.454,\\\"capacity_m3\\\":18.0,\\\"fuel_rate_L_per_h\\\":40.0,\\\"load_factor_loaded\\\":0.4,\\\"load_factor_empty\\\":0.75,\\\"speed_loaded_mps\\\":4.0,\\\"speed_empty_mps\\\":8.0},{\\\"volume_loose_m3\\\":7127.544,\\\"round_trip_m\\\":338.1011,\\\"capacity_m3\\\":18.0,\\\"fuel_rate_L_per_h\\\":40.0,\\\"load_factor_loaded\\\":0.4,\\\"load_factor_empty\\\":0.75,\\\"speed_loaded_mps\\\":4.0,\\\"speed_empty_mps\\\":8.0},{\\\"volume_loose_m3\\\":1268.229,\\\"round_trip_m\\\":48.5741,\\\"capacity_m3\\\":18.0,\\\"fuel_rate_L_per_h\\\":40.0,\\\"load_factor_loaded\\\":0.4,\\\"load_factor_empty\\\":0.75,\\\"speed_loaded_mps\\\":4.0,\\\"speed_empty_mps\\\":8.0},{\\\"volume_loose_m3\\\":3996.24,\\\"round_trip_m\\\":167.0845,\\\"capacity_m3\\\":18.0,\\\"fuel_rate_L_per_h\\\":40.0,\\\"load_factor_loaded\\\":0.4,\\\"load_factor_empty\\\":0.75,\\\"speed_loaded_mps\\\":4.0,\\\"speed_empty_mps\\\":8.0},{\\\"volume_loose_m3\\\":132.851,\\\"round_trip_m\\\":42.5,\\\"capacity_m3\\\":18.0,\\\"fuel_rate_L_per_h\\\":40.0,\\\"load_factor_loaded\\\":0.4,\\\"load_factor_empty\\\":0.75,\\\"speed_loaded_mps\\\":4.0,\\\"speed_empty_mps\\\":8.0},{\\\"volume_loose_m3\\\":220.624,\\\"round_trip_m\\\":42.5,\\\"capacity_m3\\\":18.0,\\\"fuel_rate_L_per_h\\\":40.0,\\\"load_factor_loaded\\\":0.4,\\\"load_factor_empty\\\":0.75,\\\"speed_loaded_mps\\\":4.0,\\\"speed_empty_mps\\\":8.0}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          }
+        ],
+        "input_tokens": 43369,
+        "output_tokens": 798,
+        "total_tokens": 44167,
+        "requests": 9,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0d27b14e32a4553d006afe49ac158087d09618f762851f3eb6",
+          "resp_0d27b14e32a4553d006afe49ad67f887d0b75b9c38b524c849",
+          "resp_0d27b14e32a4553d006afe49aefddc87d098d86ac8941bfce8",
+          "resp_0d27b14e32a4553d006afe49b0bce087d0b6ac0746e4dd935f",
+          "resp_0d27b14e32a4553d006afe49b40f8c87d0b6687a8f485395fd",
+          "resp_0d27b14e32a4553d006afe49b7084c87d09c06c3137125d00d",
+          "resp_0d27b14e32a4553d006afe49b9473087d093c8cc616d411bf0",
+          "resp_0d27b14e32a4553d006afe49baf50487d084f3b4a5d2f1731f",
+          "resp_0d27b14e32a4553d006afe49bf35d487d0b7c905821c78b756"
+        ],
+        "request_ids": [
+          "req_cd5cf7dd7eb24fc79b1e190e057b3e39",
+          "req_8f118fc19e1b41c8aaad1d29db5842bf",
+          "req_4e5a0b7ee62e4271bb520cd3cc867041",
+          "req_35162c44030c4048b1c2d07099c566fa",
+          "req_0ae1842072de4c639373524ac4fa2203",
+          "req_d353b7f9a8494aec861144ebca3ee2ce",
+          "req_75a449cdbbf44f5b8ec7b29d1fc693ea",
+          "req_1b1df6768a9b4630aeadc2e37a57a865",
+          "req_7c1110d170354c98817a5f1757558d98"
+        ],
+        "request_seconds": [
+          1.3101,
+          1.5658,
+          1.7513,
+          3.3115,
+          2.9647,
+          2.225,
+          1.6644,
+          4.2717,
+          2.0259
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 21.1445,
+  "non_db_s": 21.1445,
+  "ended": "2026-11-19T00:58:40+00:00"
+}

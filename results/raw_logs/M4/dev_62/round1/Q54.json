@@ -1,0 +1,113 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q54",
+  "category": "Compound Queries",
+  "query": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:07:53+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total CO2 for the whole project is 6.656 tonnes.\n\nIf the loaded speed increased by 10%, the CO2 emissions would decrease by 204.01 kg, which is a reduction of approximately 3.99%.",
+  "structured_output": {
+    "raw_text": "The total CO2 for the whole project is 6.656 tonnes.\n\nIf the loaded speed increased by 10%, the CO2 emissions would decrease by 204.01 kg, which is a reduction of approximately 3.99%."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0462,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 11,
+    "cypher_seconds": 0.04871059994911775,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "get_project_total_co2",
+            "arguments": "{}"
+          },
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"transport\",\"param\":\"SpeedLoaded_mps\",\"delta_pct\":10}"
+          }
+        ],
+        "input_tokens": 2721,
+        "output_tokens": 108,
+        "total_tokens": 2829,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_05915e3c2ee7db1c006afd249a2f0887d0baa56d2515862681",
+          "resp_05915e3c2ee7db1c006afd249bac7087d0b42515d1a6dc2ecd"
+        ],
+        "request_ids": [
+          "req_8ea67f72857e495baabec562f979c133",
+          "req_3004c12cc27e4886ae7a8c66e81c4033"
+        ],
+        "request_seconds": [
+          1.4195,
+          1.8499
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 11,
+  "cypher_s": 0.0487,
+  "max_turns_reached": false,
+  "latency_s": 3.3213,
+  "non_db_s": 3.2726,
+  "ended": "2026-11-18T04:07:57+00:00"
+}

@@ -1,0 +1,116 @@
+{
+  "run_id": "588298b4",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q62",
+  "category": "Robustness Queries",
+  "query": "What is the total compaction fuel for RP_0450_0500?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:24:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The entity \"RP_0450_0500\" was not found in the IFC model. Therefore, I cannot provide the total compaction fuel for it.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "CompactionAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "list_ifc_entities"
+  ],
+  "trace": {
+    "routed_agents": [
+      "CompactionAgent"
+    ],
+    "functions_called": [
+      "list_ifc_entities"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction fuel for RP_0450_0500?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "''",
+          "'RP_0450_0500'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0033,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"name_contains\":\"RP_0450_0500\"}"
+          }
+        ],
+        "input_tokens": 3318,
+        "output_tokens": 72,
+        "total_tokens": 3390,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0e94c89b4a0eeb14006afd1a81a3a887d0b7f819e9f28cf094",
+          "resp_0e94c89b4a0eeb14006afd1a830db487d0ac0f140062f3ee70",
+          "resp_0e94c89b4a0eeb14006afd1a846c2087d0aebd222606b79b00"
+        ],
+        "request_ids": [
+          "req_bcd7a202a3954e34aca40d5255a1321f",
+          "req_e157a5daff1f484484dc1c7fc31559c9",
+          "req_24a102c122ed47fb8c4244200d243f64"
+        ],
+        "request_seconds": [
+          1.4076,
+          1.3443,
+          1.432
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 4.1976,
+  "non_db_s": 4.1976,
+  "ended": "2026-11-18T03:24:53+00:00"
+}

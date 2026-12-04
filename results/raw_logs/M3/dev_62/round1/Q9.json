@@ -1,0 +1,106 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q9",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What percentage of total project CO₂ does transport account for?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:59:00+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Transport accounts for 76.9% of the total project CO₂ emissions.",
+  "structured_output": {
+    "raw_text": "Transport accounts for 76.9% of the total project CO₂ emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What percentage of total project CO₂ does transport account for?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What percentage of total project CO₂ does transport account for?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0308,
+        "depth": 1
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0308,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.016061800008174032,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1115,
+        "output_tokens": 30,
+        "total_tokens": 1145,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0d219811eccf7ac5006afd22845ec087d0a4bd09dcdd68c131",
+          "resp_0d219811eccf7ac5006afd2285b3b887d0a4f91cddf8677932"
+        ],
+        "request_ids": [
+          "req_10283bb147c94dfeabfd8f8de7920abe",
+          "req_695087c8138648a98449d3465c6bda4b"
+        ],
+        "request_seconds": [
+          1.299,
+          1.4829
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0161,
+  "max_turns_reached": false,
+  "latency_s": 2.818,
+  "non_db_s": 2.8019,
+  "ended": "2026-11-18T03:59:02+00:00"
+}

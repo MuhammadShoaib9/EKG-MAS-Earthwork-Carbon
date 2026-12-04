@@ -1,0 +1,787 @@
+{
+  "run_id": "6fe14915",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q36",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "A contractor proposes increasing compaction passes from the current value by 10%. How does that affect compaction CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:45:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The calculation for the increase in compaction passes did not yield any results. It seems there might be an issue with the input data or the calculation process. Please verify the input values or try again later.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "CompactionAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "list_ifc_entities",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_related",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_project_units",
+    "search_ifc_properties",
+    "search_ifc_properties",
+    "calculate_compaction_formula",
+    "calculate_compaction_formula"
+  ],
+  "trace": {
+    "routed_agents": [
+      "CompactionAgent"
+    ],
+    "functions_called": [
+      "list_ifc_entities",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_related",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_project_units",
+      "search_ifc_properties",
+      "search_ifc_properties",
+      "calculate_compaction_formula",
+      "calculate_compaction_formula"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": true
+    },
+    "parts": [
+      {
+        "text": "A contractor proposes increasing compaction passes from the current value by 10%. How does that affect compaction CO₂?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcTask'",
+          "'COMPACT'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0083,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22216",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22334",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21950",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21980",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22009",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22039",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22068",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22098",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22127",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22157",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22186",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22245",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22275",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22304",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22363",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "22393",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22393"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22334"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "21950"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "21980"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22009"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22039"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22127"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22157"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22186"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22363"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22216"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22068"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22098"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_related",
+        "args": [
+          "22275"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21881",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21901",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_project_units",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'DieselEF_kgCO2_per_L'",
+          "1",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0049,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'DieselEF_kgCO2_per_L'",
+          "1",
+          "1"
+        ],
+        "kwargs": {},
+        "seconds": 0.0058,
+        "depth": 0
+      },
+      {
+        "name": "calculate_compaction_formula",
+        "args": [
+          "'[{\"treated_volume_m3\": 95.653, \"passes\": 6.6, \"load_factor\": 0.495, \"width_m\": ",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_compaction_formula",
+        "args": [
+          "'[{\"treated_volume_m3\": 47.50305, \"passes\": 6.6, \"load_factor\": 0.495, \"width_m\"",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 10,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"name_contains\":\"COMPACT\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22216}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22334}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21950}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21980}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22009}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22039}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22068}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22098}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22127}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22157}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22186}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22245}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22275}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22304}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22363}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":22393}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22216}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22334}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":21950}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":21980}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22009}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22039}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22068}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22098}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22127}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22157}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22186}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22275}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22363}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_related",
+            "arguments": "{\"entity_id\":22393}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21881}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21901}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "get_project_units",
+            "arguments": "{}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"DieselEF_kgCO2_per_L\",\"limit\":1,\"offset\":0}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"DieselEF_kgCO2_per_L\",\"limit\":1,\"offset\":1}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "calculate_compaction_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"treated_volume_m3\\\": 95.653, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 6693.087, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 1847.418, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 6288.238, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 913.125, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 2877.293, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 5864.117, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 158.849, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}], \\\"emission_factor_kgCO2_per_L\\\": 2.6\"}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "calculate_compaction_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"treated_volume_m3\\\": 47.50305, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6.6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}], \\\"emission_factor_kgCO2_per_L\\\": 2.6\"}"
+          }
+        ],
+        "input_tokens": 215222,
+        "output_tokens": 1851,
+        "total_tokens": 217073,
+        "requests": 10,
+        "model_returned": null,
+        "response_ids": [
+          "resp_06f62a6379fe9279006afd65c3ebdc87d08031a27a0ed00c95",
+          "resp_06f62a6379fe9279006afd65c56a0887d0bff15814f7984338",
+          "resp_06f62a6379fe9279006afd65c6fba487d0bdfc05cfd5800b48",
+          "resp_06f62a6379fe9279006afd65ca82d887d0b653acc917622bb1",
+          "resp_06f62a6379fe9279006afd65ce625887d0ba71004aa34c2886",
+          "resp_06f62a6379fe9279006afd65d1339c87d0b73fca92e1160a92",
+          "resp_06f62a6379fe9279006afd65d35f9c87d0ac14dbcff13c008c",
+          "resp_06f62a6379fe9279006afd65d5235c87d0b4f462020feb3371",
+          "resp_06f62a6379fe9279006afd65d72b2887d088ea2511c4465d52",
+          "resp_06f62a6379fe9279006afd65df4c1487d0a5141405a94b2e87"
+        ],
+        "request_ids": [
+          "req_55ea57e8445c4e80bf5ce7c0dddcddfc",
+          "req_5d03b76bb03f4c8aa2aff2a73769eb17",
+          "req_86408a524a9a40c6984e536eae436fc2",
+          "req_3e46fb1253e24317a36808627c6647e5",
+          "req_26065ff966cb41a78953ccc9938de375",
+          "req_d3be79d97bed442ba57d627375fff7a6",
+          "req_8825162d1eb147868541427a5aef0286",
+          "req_1dc672daba474d97a3ecaf77f4141bf6",
+          "req_69e336af81e74942a70f0f7a71ed4678",
+          "req_a4eff3c13b004525986136a32b210b57"
+        ],
+        "request_seconds": [
+          1.4842,
+          1.5548,
+          3.5017,
+          3.8467,
+          2.7951,
+          2.1879,
+          1.7289,
+          2.0272,
+          8.139,
+          2.0118
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 29.3399,
+  "non_db_s": 29.3399,
+  "ended": "2026-11-18T08:46:24+00:00"
+}

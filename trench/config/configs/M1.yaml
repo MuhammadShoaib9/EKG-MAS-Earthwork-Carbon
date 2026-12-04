@@ -1,0 +1,9 @@
+# M1 = full system (graph + router + splitter + supervisor + 5 specialists)
+# Step 2 working copy (src/ekgmas/agents/m1_system.py): real logging, explicit settings.
+name: M1
+backend: m1_v2
+data: graph
+router: "on"
+splitter: rule_llm   # cheap rule first, LLM if unsure
+architecture: supervisor
+agents: supervisor + 5 specialists

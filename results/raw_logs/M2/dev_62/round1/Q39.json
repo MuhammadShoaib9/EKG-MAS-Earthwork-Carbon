@@ -1,0 +1,23 @@
+{
+  "run_id": "588298b4",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q39",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:18:32+00:00",
+  "error": "Max turns (10) exceeded",
+  "error_type": "MaxTurnsExceeded",
+  "answer_text": "",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {},
+  "fallback_llm_used": false,
+  "max_turns_reached": true,
+  "output_limit_reached": false,
+  "latency_s": 16.4323,
+  "ended": "2026-11-18T03:18:49+00:00"
+}

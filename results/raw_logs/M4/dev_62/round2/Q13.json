@@ -1,0 +1,102 @@
+{
+  "run_id": "2ade2f16",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q13",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Break compaction CO₂ down by roadpart.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:29:19+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here's the breakdown of compaction CO₂ emissions by road part:\n\n- **RP_0000_0050**: 6.83 kg CO₂\n- **RP_0050_0100**: 4.54 kg CO₂\n- **RP_0100_0150**: 34.18 kg CO₂\n- **RP_0150_0200**: 105.38 kg CO₂\n- **RP_0200_0250**: 229.04 kg CO₂\n- **RP_0250_0300**: 242.65 kg CO₂\n- **RP_0300_0350**: 212.59 kg CO₂\n- **RP_0350_0395p24**: 67.95 kg CO₂\n\nTotal CO₂ emissions for compaction: 903.16 kg.",
+  "structured_output": {
+    "raw_text": "Here's the breakdown of compaction CO₂ emissions by road part:\n\n- **RP_0000_0050**: 6.83 kg CO₂\n- **RP_0050_0100**: 4.54 kg CO₂\n- **RP_0100_0150**: 34.18 kg CO₂\n- **RP_0150_0200**: 105.38 kg CO₂\n- **RP_0200_0250**: 229.04 kg CO₂\n- **RP_0250_0300**: 242.65 kg CO₂\n- **RP_0300_0350**: 212.59 kg CO₂\n- **RP_0350_0395p24**: 67.95 kg CO₂\n\nTotal CO₂ emissions for compaction: 903.16 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Break compaction CO₂ down by roadpart.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Break compaction CO₂ down by roadpart.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'by_zone'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.014,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.005706199997803196,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"by_zone\"}"
+          }
+        ],
+        "input_tokens": 2639,
+        "output_tokens": 202,
+        "total_tokens": 2841,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_053b90c39434d2f7006afd53cfd67887d0b74f7f38548faa4b",
+          "resp_053b90c39434d2f7006afd53d17af887d0b1219787828bae94"
+        ],
+        "request_ids": [
+          "req_d73815ca55d5436f9071da5b5fa26617",
+          "req_6e6ba1e62e6f49d7b2006154f22d1df3"
+        ],
+        "request_seconds": [
+          1.6333,
+          3.1923
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0057,
+  "max_turns_reached": false,
+  "latency_s": 4.8458,
+  "non_db_s": 4.8401,
+  "ended": "2026-11-18T07:29:24+00:00"
+}

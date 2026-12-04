@@ -1,0 +1,108 @@
+{
+  "run_id": "35f40256",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q10",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What is the combined CO₂ from compaction and excavation, and how does that compare to transport?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:03:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"stage_comparison\",\n  \"total_CO2_kg\": 6656.04,\n  \"total_fuel_L\": 2560.02,\n  \"combined_compaction_excavation_CO2_kg\": 1538.01,\n  \"transport_vs_combined_ratio\": 3.3277,\n  \"stages_ranked\": [\n    {\n      \"stage\": \"transport\",\n      \"CO2_kg\": 5118.02,\n      \"Fuel_L\": 1968.47,\n      \"share_pct\": 76.9\n    },\n    {\n      \"stage\": \"compaction\",\n      \"CO2_kg\": 903.16,\n      \"Fuel_L\": 347.37,\n      \"share_pct\": 13.6\n    },\n    {\n      \"stage\": \"excavation\",\n      \"CO2_kg\": 634.85,\n      \"Fuel_L\": 244.17,\n      \"share_pct\": 9.5\n    }\n  ],\n  \"dominant_stage\": \"transport\"\n}",
+  "structured_output": {
+    "type": "stage_comparison",
+    "total_CO2_kg": 6656.04,
+    "total_fuel_L": 2560.02,
+    "combined_compaction_excavation_CO2_kg": 1538.01,
+    "transport_vs_combined_ratio": 3.3277,
+    "stages_ranked": [
+      {
+        "stage": "transport",
+        "CO2_kg": 5118.02,
+        "Fuel_L": 1968.47,
+        "share_pct": 76.9
+      },
+      {
+        "stage": "compaction",
+        "CO2_kg": 903.16,
+        "Fuel_L": 347.37,
+        "share_pct": 13.6
+      },
+      {
+        "stage": "excavation",
+        "CO2_kg": 634.85,
+        "Fuel_L": 244.17,
+        "share_pct": 9.5
+      }
+    ],
+    "dominant_stage": "transport"
+  },
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "compare_stages"
+  ],
+  "trace": {
+    "query": "What is the combined CO₂ from compaction and excavation, and how does that compare to transport?",
+    "detected_intents": [
+      "comparison"
+    ],
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "compare_stages"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the combined CO₂ from compaction and excavation, and how does that compare to transport?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0319,
+        "depth": 1
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0319,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.01680450004641898,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0168,
+  "max_turns_reached": false,
+  "latency_s": 0.0322,
+  "non_db_s": 0.0154,
+  "ended": "2026-11-18T08:03:55+00:00"
+}

@@ -1,0 +1,468 @@
+{
+  "run_id": "588298b4",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q43",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:19:51+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The most critical driver of CO₂ emissions when varied by 10% is the **fuel consumption rate**. Here's the impact of a 10% increase on each parameter:\n\n1. **Load Factor**: CO₂ increased from 6348.54 kg to 6983.4 kg.\n2. **Bucket Capacity**: CO₂ decreased to 5771.4 kg.\n3. **Cycle Time**: CO₂ increased to 6983.4 kg.\n4. **Fuel Consumption Rate**: CO₂ increased to 6983.4 kg.\n5. **Time Idle**: CO₂ increased to 6428.57 kg.\n6. **Time Move**: CO₂ increased to 6430.41 kg.\n7. **Time Work**: CO₂ increased to 6889.48 kg.\n8. **Power Idle**: CO₂ increased to 6295.95 kg.\n9. **Power Move**: CO₂ increased to 6179.5 kg.\n10. **Power Work**: CO₂ increased to 6889.48 kg.\n\nThe fuel consumption rate has the largest impact on CO₂ emissions when increased by 10%.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "list_ifc_entities",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "search_ifc_properties",
+    "search_ifc_properties",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula",
+    "calculate_excavation_formula"
+  ],
+  "trace": {
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "list_ifc_entities",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "search_ifc_properties",
+      "search_ifc_properties",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula",
+      "calculate_excavation_formula"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0036,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcEarthworksCut'",
+          "''",
+          "6",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0026,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "20506",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "3960",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "3065",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "6998",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "625",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "5765",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'excavation'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0059,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'fuel_rate'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0054,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1,\"cycle_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1,\"cycle_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1.1,\"cycl",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1,\"cycle_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1,\"cycle_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1,\"cycle_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1,\"cycle_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.561,\"bucket_capacity_m3\":1,\"cycle",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1,\"cycle_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\":79.411,\"load_factor\":0.51,\"bucket_capacity_m3\":1,\"cycle_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 9,
+        "final_agent": "SensitivityAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "SensitivityAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "SensitivityAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcEarthworksCut\",\"limit\":6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":625}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":3960}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":3065}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":6998}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":5765}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":20506}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"excavation\",\"limit\":50}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"fuel_rate\",\"limit\":50}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.561,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.561,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.561,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.561,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.561,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.561,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1.1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1.1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1.1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1.1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1.1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1.1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1.1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1.1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1.1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1.1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1.1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1.1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":43.67,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":43.67,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":43.67,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":43.67,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":43.67,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":43.67,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":27.5,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":57.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":27.5,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":57.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":27.5,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":57.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":27.5,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":57.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":27.5,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":57.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":27.5,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":57.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":16.5,\\\"time_work_pct\\\":58.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":16.5,\\\"time_work_pct\\\":58.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":16.5,\\\"time_work_pct\\\":58.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":16.5,\\\"time_work_pct\\\":58.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":16.5,\\\"time_work_pct\\\":58.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":16.5,\\\"time_work_pct\\\":58.5,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":60}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":11,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":59},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":11,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":59},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":11,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":59},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":11,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":59},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":11,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":59},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":11,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":59}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":27.5,\\\"power_work_pct\\\":57.5},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":27.5,\\\"power_work_pct\\\":57.5},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":27.5,\\\"power_work_pct\\\":57.5},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":27.5,\\\"power_work_pct\\\":57.5},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":27.5,\\\"power_work_pct\\\":57.5},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":27.5,\\\"power_work_pct\\\":57.5}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\":79.411,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":66},{\\\"cut_volume_bank_m3\\\":869.589,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":66},{\\\"cut_volume_bank_m3\\\":0.537,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":66},{\\\"cut_volume_bank_m3\\\":3500.662,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":66},{\\\"cut_volume_bank_m3\\\":73.118,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":66},{\\\"cut_volume_bank_m3\\\":5752.485,\\\"load_factor\\\":0.51,\\\"bucket_capacity_m3\\\":1,\\\"cycle_time_min\\\":1,\\\"fuel_rate_L_per_h\\\":39.7,\\\"time_idle_pct\\\":25,\\\"time_move_pct\\\":15,\\\"time_work_pct\\\":60,\\\"power_idle_pct\\\":10,\\\"power_move_pct\\\":25,\\\"power_work_pct\\\":66}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          }
+        ],
+        "input_tokens": 65272,
+        "output_tokens": 5545,
+        "total_tokens": 70817,
+        "requests": 9,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0a902bf4e207e556006afd19581b4487d08394ce178f09bd35",
+          "resp_0a902bf4e207e556006afd1959a5f487d08ba0193bab618b93",
+          "resp_0a902bf4e207e556006afd195af1ec87d09883f733ffd8be4e",
+          "resp_0a902bf4e207e556006afd195c3abc87d096ca311334adac19",
+          "resp_0a902bf4e207e556006afd195e62c487d09d4a22e3b4978f9d",
+          "resp_0a902bf4e207e556006afd195ff06487d09c0d07564fb5416d",
+          "resp_0a902bf4e207e556006afd1963034487d0b13906a4f82438ab",
+          "resp_0a902bf4e207e556006afd1966fb0887d0976e6691baf6887b",
+          "resp_0a902bf4e207e556006afd198097d887d084c8f65b66b4d281"
+        ],
+        "request_ids": [
+          "req_22afcdf774c64ea0aed9079dc65c09a9",
+          "req_7932292b69444a738d2bb67774c94fd7",
+          "req_9c3b32b92d6445f38c1c4eaf0cddf70a",
+          "req_930473c7b1cc4063b77f2e410b6da228",
+          "req_a2c696b66e154aaead31fa2766f32ebe",
+          "req_2bc7ea8b199545a89e3a12396b9f9d59",
+          "req_4ffd10c81a6b49a6b815747ab4afc236",
+          "req_42172fed083041fb9bdfc9e6cd64c9ba",
+          "req_c45e61933f3d455fa4920554c104870f"
+        ],
+        "request_seconds": [
+          1.5471,
+          1.3007,
+          1.2788,
+          2.117,
+          1.568,
+          3.0775,
+          3.9472,
+          25.6079,
+          3.1013
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 43.5923,
+  "non_db_s": 43.5923,
+  "ended": "2026-11-18T03:20:35+00:00"
+}

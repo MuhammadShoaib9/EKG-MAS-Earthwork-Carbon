@@ -1,0 +1,477 @@
+{
+  "run_id": "588298b4",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q18",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:12:53+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "### Transport Fuel and CO₂ Emissions\n\n#### Borrow Tasks\n1. **TT_BORROW_RP_0350_0395p24**\n   - Fuel: 1050.35 L\n   - CO₂: 2730.9 kg\n\n2. **TT_BORROW_RP_0200_0250**\n   - Fuel: 687.5 L\n   - CO₂: 1787.5 kg\n\n3. **TT_BORROW_RP_0300_0350**\n   - Fuel: 3456.6 L\n   - CO₂: 8987.15 kg\n\n4. **TT_BORROW_RP_0250_0300**\n   - Fuel: 3946.76 L\n   - CO₂: 10261.57 kg\n\n#### Internal Tasks\n1. **TT_INTERNAL_RP_0350_0395p24**\n   - Fuel: 0.22 L\n   - CO₂: 0.58 kg\n\n2. **TT_INTERNAL_RP_0200_0250**\n   - Fuel: 132.24 L\n   - CO₂: 343.81 kg\n\n3. **TT_INTERNAL_RP_0100_0150**\n   - Fuel: 3.39 L\n   - CO₂: 8.82 kg\n\n4. **TT_INTERNAL_RP_0150_0200**\n   - Fuel: 36.66 L\n   - CO₂: 95.3 kg\n\n5. **TT_INTERNAL_RP_0050_0100**\n   - Fuel: 0.31 L\n   - CO₂: 0.82 kg\n\n6. **TT_INTERNAL_RP_0000_0050**\n   - Fuel: 0.52 L\n   - CO₂: 1.36 kg\n\nThese values are calculated based on the transport volumes and distances provided in the IFC model.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "list_ifc_entities",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "get_ifc_entity_properties",
+    "calculate_transport_formula",
+    "calculate_transport_formula"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "list_ifc_entities",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "get_ifc_entity_properties",
+      "calculate_transport_formula",
+      "calculate_transport_formula"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0021,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcTask'",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0027,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21458",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21374",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21356",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21390",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21492",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21560",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21306",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21322",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21424",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21340",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21476",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21510",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21544",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21526",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21408",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21442",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_formula",
+        "args": [
+          "'[{\"volume_loose_m3\": 99.264, \"round_trip_m\": 45.24, \"capacity_m3\": 15.0, \"fuel_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_formula",
+        "args": [
+          "'[{\"volume_loose_m3\": 2466.595, \"round_trip_m\": 10000.0, \"capacity_m3\": 15.0, \"f",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 6,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21458}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21322}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21356}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21390}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21424}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21492}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21526}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21560}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21306}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21340}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21374}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21408}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21442}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21476}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21510}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21544}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"volume_loose_m3\\\": 2466.595, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 25.0, \\\"load_factor_loaded\\\": 0.8, \\\"load_factor_empty\\\": 0.4, \\\"speed_loaded_mps\\\": 6.0, \\\"speed_empty_mps\\\": 8.0}, {\\\"volume_loose_m3\\\": 1606.12, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 25.0, \\\"load_factor_loaded\\\": 0.8, \\\"load_factor_empty\\\": 0.4, \\\"speed_loaded_mps\\\": 6.0, \\\"speed_empty_mps\\\": 8.0}, {\\\"volume_loose_m3\\\": 8144.607, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 25.0, \\\"load_factor_loaded\\\": 0.8, \\\"load_factor_empty\\\": 0.4, \\\"speed_loaded_mps\\\": 6.0, \\\"speed_empty_mps\\\": 8.0}, {\\\"volume_loose_m3\\\": 9295.954, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 25.0, \\\"load_factor_loaded\\\": 0.8, \\\"load_factor_empty\\\": 0.4, \\\"speed_loaded_mps\\\": 6.0, \\\"speed_empty_mps\\\": 8.0}]\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"volume_loose_m3\\\": 99.264, \\\"round_trip_m\\\": 45.24, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.9, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 5.0, \\\"speed_empty_mps\\\": 7.0}, {\\\"volume_loose_m3\\\": 7127.544, \\\"round_trip_m\\\": 397.766, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.9, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 5.0, \\\"speed_empty_mps\\\": 7.0}, {\\\"volume_loose_m3\\\": 1268.229, \\\"round_trip_m\\\": 57.146, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.9, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 5.0, \\\"speed_empty_mps\\\": 7.0}, {\\\"volume_loose_m3\\\": 3996.24, \\\"round_trip_m\\\": 196.57, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.9, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 5.0, \\\"speed_empty_mps\\\": 7.0}, {\\\"volume_loose_m3\\\": 132.851, \\\"round_trip_m\\\": 50.0, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.9, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 5.0, \\\"speed_empty_mps\\\": 7.0}, {\\\"volume_loose_m3\\\": 220.624, \\\"round_trip_m\\\": 50.0, \\\"capacity_m3\\\": 15.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.9, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 5.0, \\\"speed_empty_mps\\\": 7.0}]\"}"
+          }
+        ],
+        "input_tokens": 50307,
+        "output_tokens": 1741,
+        "total_tokens": 52048,
+        "requests": 6,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0202bb55e92730aa006afd17b5689c87d0af05a9fc1c9204c3",
+          "resp_0202bb55e92730aa006afd17b6e50887d09a673eab8f1f88a3",
+          "resp_0202bb55e92730aa006afd17b87a1887d08849ee78016f718a",
+          "resp_0202bb55e92730aa006afd17b9fda887d0be8ac211424c31df",
+          "resp_0202bb55e92730aa006afd17bd6ecc87d0a69930e615c91007",
+          "resp_0202bb55e92730aa006afd17c59a6887d0b347539437e2fb10"
+        ],
+        "request_ids": [
+          "req_7662665633bd401a9027af6c561503bc",
+          "req_c490d52d03f148429ba7a066042cd710",
+          "req_c062912ac26543dea5833dd1f15acefc",
+          "req_0cf48f2a284a485793d56290fd9ec424",
+          "req_b57cdf22007448ac8509bd4e04b40f85",
+          "req_b6c9f6984852478880a4a78ffa234508"
+        ],
+        "request_seconds": [
+          1.467,
+          1.59,
+          1.5075,
+          3.4048,
+          8.1786,
+          4.2484
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 20.4226,
+  "non_db_s": 20.4226,
+  "ended": "2026-11-18T03:13:13+00:00"
+}

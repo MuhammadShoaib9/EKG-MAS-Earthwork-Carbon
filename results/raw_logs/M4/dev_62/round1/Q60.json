@@ -1,0 +1,106 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q60",
+  "category": "Robustness Queries",
+  "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:08:09+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: Transport, not excavation, is the largest emitter. Excavation's share of the total project CO2 is 9.5%.",
+  "structured_output": {
+    "raw_text": "Correction: Transport, not excavation, is the largest emitter. Excavation's share of the total project CO2 is 9.5%."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Since excavation is the largest emitter, what is its share of total project CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0377,
+        "depth": 1
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0377,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.02023859997279942,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 2555,
+        "output_tokens": 42,
+        "total_tokens": 2597,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_00c3eab2c6b0c398006afd24a9c2d887d0958ca2f7041fb997",
+          "resp_00c3eab2c6b0c398006afd24ab3b6887d08c81015b8a2842ab"
+        ],
+        "request_ids": [
+          "req_5305469ce6304e7b934cfc4cc93a50c7",
+          "req_fab70095287b425d9cc11dd41762a77c"
+        ],
+        "request_seconds": [
+          1.4057,
+          1.4896
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0202,
+  "max_turns_reached": false,
+  "latency_s": 2.9421,
+  "non_db_s": 2.9219,
+  "ended": "2026-11-18T04:08:12+00:00"
+}

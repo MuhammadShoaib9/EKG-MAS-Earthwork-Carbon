@@ -1,0 +1,125 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q18",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:06:03+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here are the transport fuel and CO₂ emissions per task, separated by borrow and internal tasks:\n\n- **Total CO₂ Emissions:** 5118.02 kg\n- **Total Fuel Consumption:** 1968.47 L\n\n### Internal Tasks\n- **CO₂ Emissions:** 578.55 kg\n- **Fuel Consumption:** 222.52 L\n- **Percentage of Total CO₂:** 11.3%\n\n### Borrow Tasks\n- **CO₂ Emissions:** 4539.47 kg\n- **Fuel Consumption:** 1745.95 L\n- **Percentage of Total CO₂:** 88.7%",
+  "structured_output": {
+    "raw_text": "Here are the transport fuel and CO₂ emissions per task, separated by borrow and internal tasks:\n\n- **Total CO₂ Emissions:** 5118.02 kg\n- **Total Fuel Consumption:** 1968.47 L\n\n### Internal Tasks\n- **CO₂ Emissions:** 578.55 kg\n- **Fuel Consumption:** 222.52 L\n- **Percentage of Total CO₂:** 11.3%\n\n### Borrow Tasks\n- **CO₂ Emissions:** 4539.47 kg\n- **Fuel Consumption:** 1745.95 L\n- **Percentage of Total CO₂:** 88.7%"
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0022,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'internal_vs_borrow'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0181,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.012014000036288053,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"internal_vs_borrow\"}"
+          }
+        ],
+        "input_tokens": 1902,
+        "output_tokens": 179,
+        "total_tokens": 2081,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_08039cbb4e27e1d4006afd5c6c06f487d0a329cb0eeb5f55dc",
+          "resp_08039cbb4e27e1d4006afd5c6d4ef087d0a97bd18fb38667cb",
+          "resp_08039cbb4e27e1d4006afd5c6e7d2887d0abb603637379a152",
+          "resp_08039cbb4e27e1d4006afd5c701e6887d0b1d67aa0ad4a98c2"
+        ],
+        "request_ids": [
+          "req_f7c04367065f4f95a6d342e79270c9c5",
+          "req_16fe26f947214365acca3184dbdd8e04",
+          "req_da3f82aad321463d9cc1d71a9302301d",
+          "req_a8a16df6e6c8465fae9bc66eee949381"
+        ],
+        "request_seconds": [
+          1.2806,
+          1.1654,
+          1.6045,
+          3.3
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.012,
+  "max_turns_reached": false,
+  "latency_s": 7.3814,
+  "non_db_s": 7.3694,
+  "ended": "2026-11-18T08:06:11+00:00"
+}

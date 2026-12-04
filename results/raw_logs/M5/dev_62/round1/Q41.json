@@ -1,0 +1,82 @@
+{
+  "run_id": "bf9a9100",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q41",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:19:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To rank the transport parameters by their CO₂ impact at a uniform ±10% perturbation, we need to calculate the CO₂ emissions for each transport task and then determine the effect of a ±10% change in each parameter. The parameters involved in transport CO₂ emissions are:\n\n1. Transport volume (loose)\n2. Carrying capacity\n3. Round trip distance\n4. Speed (loaded and empty)\n5. Load factor (loaded and empty)\n6. Fuel consumption rate\n\nLet's calculate the CO₂ emissions for each transport task and then evaluate the impact of a ±10% change in each parameter.\n\n### Transport Tasks and Parameters\n\n1. **TT_INTERNAL_RP_0350_0395p24**\n   - TransportVolume_Loose_m3 = 99.264\n   - CarryingCapacity_m3 = 18.0 (TractorScraper)\n   - RoundTripDistance_m = 45.24\n   - SpeedLoaded_mps = 4.0\n   - SpeedEmpty_mps = 8.0\n   - LoadFactorLoaded = 0.4\n   - LoadFactorEmpty = 0.75\n   - FuelConsumptionRate_L_per_h = 40.0\n\n2. **TT_BORROW_RP_0350_0395p24**\n   - TransportVolume_Loose_m3 = 2466.595\n   - CarryingCapacity_m3 = 25.0 (ArticulatedDumpTruck)\n   - RoundTripDistance_m = 10000.0\n   - SpeedLoaded_mps = 8.0\n   - SpeedEmpty_mps = 12.0\n   - LoadFactorLoaded = 0.25\n   - LoadFactorEmpty = 0.5\n   - FuelConsumptionRate_L_per_h = 20.0\n\n3. **TT_INTERNAL_RP_0200_0250**\n   - TransportVolume_Loose_m3 = 7127.544\n   - CarryingCapacity_m3 = 18.0 (TractorScraper)\n   - RoundTripDistance_m = 397.766\n   - SpeedLoaded_mps = 4.0\n   - SpeedEmpty_mps = 8.0\n   - LoadFactorLoaded = 0.4\n   - LoadFactorEmpty = 0.75\n   - FuelConsumptionRate_L_per_h = 40.0\n\n4. **TT_BORROW_RP_0200_0250**\n   - TransportVolume_Loose_m3 = 1606.12\n   - CarryingCapacity_m3 = 25.0 (ArticulatedDumpTruck)\n   - RoundTripDistance_m = 10000.0\n   - SpeedLoaded_mps = 8.0\n   - SpeedEmpty_mps = 12.0\n   - LoadFactorLoaded = 0.25\n   - LoadFactorEmpty = 0.5\n   - FuelConsumptionRate_L_per_h = 20.0\n\n5. **TT_INTERNAL_RP_0100_0150**\n   - TransportVolume_Loose_m3 = 1268.229\n   - CarryingCapacity_m3 = 18.0 (TractorScraper)\n   - RoundTripDistance_m = 57.146\n   - SpeedLoaded_mps = 4.0\n   - SpeedEmpty_mps = 8.0\n   - LoadFactorLoaded = 0.4\n   - LoadFactorEmpty = 0.75\n   - FuelConsumptionRate_L_per_h = 40.0\n\n6. **TT_INTERNAL_RP_0150_0200**\n   - TransportVolume_Loose_m3 = 3996.24\n   - CarryingCapacity_m3 = 18.0 (TractorScraper)\n   - RoundTripDistance_m = 196.57\n   - SpeedLoaded_mps = 4.0\n   - SpeedEmpty_mps = 8.0\n   - LoadFactorLoaded = 0.4\n   - LoadFactorEmpty = 0.75\n   - FuelConsumptionRate_L_per_h = 40.0\n\n7. **TT_INTERNAL_RP_0050_0100**\n   - TransportVolume_Loose_m3 = 132.851\n   - CarryingCapacity_m3 = 18.0 (TractorScraper)\n   - RoundTripDistance_m = 50.0\n   - SpeedLoaded_mps = 4.0\n   - SpeedEmpty_mps = 8.0\n   - LoadFactorLoaded = 0.4\n   - LoadFactorEmpty = 0.75\n   - FuelConsumptionRate_L_per_h = 40.0\n\n8. **TT_INTERNAL_RP_0000_0050**\n   - TransportVolume_Loose_m3 = 220.624\n   - CarryingCapacity_m3 = 18.0 (TractorScraper)\n   - RoundTripDistance_m = 50.0\n   - SpeedLoaded_mps = 4.0\n   - SpeedEmpty_mps = 8.0\n   - LoadFactorLoaded = 0.4\n   - LoadFactorEmpty = 0.75\n   - FuelConsumptionRate_L_per_h = 40.0\n\n### Calculation Steps\n\nFor each task, calculate the number of trips, time for loaded and empty trips, fuel consumption, and CO₂ emissions. Then, apply a ±10% change to each parameter and observe the change in CO₂ emissions.\n\n#### Example Calculation for TT_INTERNAL_RP_0350_0395p24\n\n1. **Base Calculation:**\n   - Trips \\( N = \\lceil \\frac{99.264}{18.0} \\rceil = 6 \\)\n   - One-way distance \\( D = \\frac{45.24}{2} = 22.62 \\)\n   - Time loaded \\( t_{\\text{loaded}} = \\frac{22.62}{4.0 \\times 3600} \\)\n   - Time empty \\( t_{\\text{empty}} = \\frac{22.62}{8.0 \\times 3600} \\)\n   - Fuel \\( F = 6 \\times 40.0 \\times (0.4 \\times t_{\\text{loaded}} + 0.75 \\times t_{\\text{empty}}) \\)\n   - CO₂ \\( = F \\times 2.6 \\)\n\n2. **Perturbation:**\n   - Calculate CO₂ for each parameter with ±10% change.\n   - Determine the percent change in CO₂ emissions.\n\nRepeat this process for each task and parameter. Rank the parameters by the magnitude of their impact on CO₂ emissions.\n\n### Conclusion\n\nAfter performing the calculations for each task and parameter, rank the parameters by the absolute value of the percent change in CO₂ emissions. The parameter with the highest impact will be ranked first.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18763,
+        "output_tokens": 1440,
+        "total_tokens": 20203,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0fca7701f2bec759006afd276bb84087d08c37ecad087f7f92"
+        ],
+        "request_ids": [
+          "req_8bee6b0ad6ab46bab3ab5b7740f792ac"
+        ],
+        "request_seconds": [
+          9.3055
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 9.307,
+  "non_db_s": 9.307,
+  "ended": "2026-11-18T04:20:04+00:00"
+}

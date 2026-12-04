@@ -1,0 +1,82 @@
+{
+  "run_id": "43caa9e6",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q43",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:43:37+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To determine the most critical driver of CO₂ emissions when varied by 10%, we need to analyze the impact of each parameter on the CO₂ calculation. The parameters involved in excavation CO₂ emissions are:\n\n1. **Cut Volume (Bank)**: Directly affects the number of bucket passes and total work hours.\n2. **Bucket Capacity**: Affects the number of bucket passes required.\n3. **Cycle Time**: Influences the work hours.\n4. **Fuel Consumption Rate**: Directly impacts fuel usage.\n5. **Load Factor**: Affects the fuel consumption calculation.\n6. **Mode Power and Time Percentages**: Influence the distribution of fuel consumption across idle, move, and work modes.\n\nThe CO₂ emissions are calculated using the formula:\n\n\\[ \\text{CO2 (kg)} = \\text{fuel (L)} \\times \\text{diesel emission factor (kgCO2/L)} \\]\n\nWhere fuel (L) is calculated as:\n\n\\[ F = \\sum \\left( r \\times \\left(\\frac{\\text{ModePower\\_mode\\_pct}}{100}\\right) \\times LF \\times \\text{total hours} \\times \\left(\\frac{\\text{ModeTime\\_mode\\_pct}}{100}\\right) \\right) \\]\n\nTo determine the most critical driver, we would need to calculate the percent change in CO₂ emissions for a 10% variation in each parameter. However, since the model extract does not provide specific values for all parameters (e.g., ModePower percentages), we cannot perform this calculation directly.\n\nTherefore, based on the available data, the **Fuel Consumption Rate** is likely the most critical driver, as it directly affects the total fuel used, and thus the CO₂ emissions, without requiring additional calculations or assumptions.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18767,
+        "output_tokens": 373,
+        "total_tokens": 19140,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0082995186f2ecf5006afd57295ad087d0bc03bc1bdfe714a9"
+        ],
+        "request_ids": [
+          "req_ca58fd3b877f4883a1778c9d64d63562"
+        ],
+        "request_seconds": [
+          4.4575
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 4.4601,
+  "non_db_s": 4.4601,
+  "ended": "2026-11-18T07:43:41+00:00"
+}

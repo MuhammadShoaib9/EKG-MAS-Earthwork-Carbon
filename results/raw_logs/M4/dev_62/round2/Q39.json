@@ -1,0 +1,101 @@
+{
+  "run_id": "2ade2f16",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q39",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:31:03+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "If the excavator fuel rate rises by 10% due to equipment aging, the CO₂ emissions from excavation would increase by 63.49 kg, which is a 10% increase from the base level.",
+  "structured_output": {
+    "raw_text": "If the excavator fuel rate rises by 10% due to equipment aging, the CO₂ emissions from excavation would increase by 63.49 kg, which is a 10% increase from the base level."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.012437799974577501,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"excavation\",\"param\":\"FuelRate_Lph\",\"delta_pct\":10}"
+          }
+        ],
+        "input_tokens": 2523,
+        "output_tokens": 75,
+        "total_tokens": 2598,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0e8c6e21712c0078006afd5437432c87d0ac886ba6d193d621",
+          "resp_0e8c6e21712c0078006afd5439649887d09622fe0321ba2b7c"
+        ],
+        "request_ids": [
+          "req_4e458fa8b11f427f86d8f625c4904aa4",
+          "req_b59f4b63ddcd42c9a74bf35edacd6d8b"
+        ],
+        "request_seconds": [
+          2.073,
+          1.9384
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0124,
+  "max_turns_reached": false,
+  "latency_s": 4.0478,
+  "non_db_s": 4.0354,
+  "ended": "2026-11-18T07:31:07+00:00"
+}

@@ -1,0 +1,101 @@
+{
+  "run_id": "e4c95d04",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q37",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Assess the CO₂ benefit of improving compaction roller speed by 15%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:05:21+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Improving the compaction roller speed by 15% results in a CO₂ reduction of 117.8 kg, which is a 13.04% decrease. Additionally, fuel consumption is reduced by 45.31 liters.",
+  "structured_output": {
+    "raw_text": "Improving the compaction roller speed by 15% results in a CO₂ reduction of 117.8 kg, which is a 13.04% decrease. Additionally, fuel consumption is reduced by 45.31 liters."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Assess the CO₂ benefit of improving compaction roller speed by 15%.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Assess the CO₂ benefit of improving compaction roller speed by 15%.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "15.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.011694600019836798,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"compaction\",\"param\":\"Speed_kmh\",\"delta_pct\":15}"
+          }
+        ],
+        "input_tokens": 2504,
+        "output_tokens": 77,
+        "total_tokens": 2581,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_046f9833b4b6d891006afd6a522f2c87d096fc89d46ce98848",
+          "resp_046f9833b4b6d891006afd6a53c06887d08d937ad9fb63932d"
+        ],
+        "request_ids": [
+          "req_2b3628cac01b4220bbd39c5102f82626",
+          "req_f67cab84095b4666a47ff57c89eb703b"
+        ],
+        "request_seconds": [
+          1.5223,
+          1.7549
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0117,
+  "max_turns_reached": false,
+  "latency_s": 3.3082,
+  "non_db_s": 3.2965,
+  "ended": "2026-11-18T09:05:25+00:00"
+}

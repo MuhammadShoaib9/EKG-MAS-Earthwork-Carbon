@@ -1,0 +1,101 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q35",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:06:46+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Reducing the empty load factor for haulers by 10% decreases transport emissions by 287.39 kg of CO2, which is a 5.62% reduction.",
+  "structured_output": {
+    "raw_text": "Reducing the empty load factor for haulers by 10% decreases transport emissions by 287.39 kg of CO2, which is a 5.62% reduction."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.008949799987021834,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"transport\",\"param\":\"LF_Empty\",\"delta_pct\":-10}"
+          }
+        ],
+        "input_tokens": 2521,
+        "output_tokens": 66,
+        "total_tokens": 2587,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_00c213dae5e2d74d006afd24570c7887d0849c50afb44d2c0d",
+          "resp_00c213dae5e2d74d006afd24587f6487d0b25c953333c3e01b"
+        ],
+        "request_ids": [
+          "req_13c563e2404d40fab7627de22895920d",
+          "req_f796af0eac7d4a1da4549a4d5ebe6631"
+        ],
+        "request_seconds": [
+          1.3961,
+          2.1784
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0089,
+  "max_turns_reached": false,
+  "latency_s": 3.5989,
+  "non_db_s": 3.59,
+  "ended": "2026-11-18T04:06:50+00:00"
+}

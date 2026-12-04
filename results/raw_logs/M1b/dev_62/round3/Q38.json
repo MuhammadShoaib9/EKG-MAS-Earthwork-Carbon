@@ -1,0 +1,90 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q38",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:08:12+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "This question is out of scope as it involves calculating the impact of a change in the compaction load factor, which is not directly modeled in the available tools.",
+  "structured_output": {
+    "raw_text": "This question is out of scope as it involves calculating the impact of a change in the compaction load factor, which is not directly modeled in the available tools."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [],
+        "input_tokens": 645,
+        "output_tokens": 48,
+        "total_tokens": 693,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0589c5a6d0454de5006afd5cec6b1c87d08e88a40088bfe69e",
+          "resp_0589c5a6d0454de5006afd5cedea5887d09d704e77fb2647d4"
+        ],
+        "request_ids": [
+          "req_81023820aa38490bba72f662c6193b2b",
+          "req_9b7051cdf5bd482297f306272adb7732"
+        ],
+        "request_seconds": [
+          1.5029,
+          1.5131
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 3.0215,
+  "non_db_s": 3.0215,
+  "ended": "2026-11-18T08:08:15+00:00"
+}

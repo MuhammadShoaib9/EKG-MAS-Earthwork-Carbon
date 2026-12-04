@@ -1,0 +1,90 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q33",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:00:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "This question is out of scope as it involves changes in speed, which are not covered by the current model or tools.",
+  "structured_output": {
+    "raw_text": "This question is out of scope as it involves changes in speed, which are not covered by the current model or tools."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [],
+        "input_tokens": 776,
+        "output_tokens": 39,
+        "total_tokens": 815,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_00f466bcd24848e7006afd22f7b41087d0adb1f7bf5f4d7954",
+          "resp_00f466bcd24848e7006afd22f92ec887d0a1aa2c954a61057a"
+        ],
+        "request_ids": [
+          "req_970935497d3d4c2ea7abc930ac5dc279",
+          "req_c2375166932d426dbd29f11362afba45"
+        ],
+        "request_seconds": [
+          1.4842,
+          1.3643
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 2.852,
+  "non_db_s": 2.852,
+  "ended": "2026-11-18T04:00:58+00:00"
+}

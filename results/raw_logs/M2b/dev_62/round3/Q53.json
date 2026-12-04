@@ -1,0 +1,23 @@
+{
+  "run_id": "6fe14915",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q53",
+  "category": "Compound Queries",
+  "query": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:55:09+00:00",
+  "error": "Max turns (10) exceeded",
+  "error_type": "MaxTurnsExceeded",
+  "answer_text": "",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {},
+  "fallback_llm_used": false,
+  "max_turns_reached": true,
+  "output_limit_reached": false,
+  "latency_s": 24.4787,
+  "ended": "2026-11-18T08:55:33+00:00"
+}

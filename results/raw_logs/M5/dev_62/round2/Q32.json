@@ -1,0 +1,82 @@
+{
+  "run_id": "43caa9e6",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q32",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:42:09+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To determine the sensitivity of transport CO₂ to a 12% rise in loaded speed, we need to calculate the change in fuel consumption and CO₂ emissions for transport tasks. We'll use the transport equation provided and focus on the tasks where the loaded speed is relevant.\n\n### Step-by-Step Calculation\n\n1. **Identify Relevant Transport Tasks:**\n   - We have two types of transport tasks: `INTERNAL_CUT_TO_FILL` and `BORROW_TO_FILL`.\n   - Each task has a specific hauler with defined speeds.\n\n2. **Select a Task for Calculation:**\n   - Let's consider the task `TT_INTERNAL_RP_0350_0395p24` using the `TractorScraper`.\n\n3. **Extract Parameters:**\n   - **Transport Volume (Loose):** 99.264 m³\n   - **Carrying Capacity:** 18.0 m³\n   - **Round Trip Distance:** 45.24 m\n   - **Loaded Speed:** 4.0 m/s (TractorScraper)\n   - **Empty Speed:** 8.0 m/s\n   - **Fuel Rate:** 40.0 L/h\n   - **Load Factor Loaded:** 0.4\n   - **Load Factor Empty:** 0.75\n\n4. **Calculate Original Fuel Consumption:**\n   - **Trips (N):** \\( N = \\lceil \\frac{99.264}{18.0} \\rceil = 6 \\)\n   - **One-way Distance (D):** \\( D = \\frac{45.24}{2} = 22.62 \\) m\n   - **Time Loaded (t_loaded):** \\( t_{\\text{loaded}} = \\frac{22.62}{4.0} / 3600 = 0.00157 \\) hours\n   - **Time Empty (t_empty):** \\( t_{\\text{empty}} = \\frac{22.62}{8.0} / 3600 = 0.000785 \\) hours\n   - **Fuel (F):** \n     \\[\n     F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.000785) = 6 \\times 40.0 \\times (0.000628 + 0.000589) = 0.291456 \\text{ L}\n     \\]\n\n5. **Calculate CO₂ Emissions:**\n   - **Diesel Emission Factor:** 2.6 kgCO₂/L\n   - **CO₂ (Original):** \\( 0.291456 \\times 2.6 = 0.7578 \\) kgCO₂\n\n6. **Adjust Loaded Speed by 12%:**\n   - **New Loaded Speed:** \\( 4.0 \\times 1.12 = 4.48 \\) m/s\n\n7. **Recalculate with New Loaded Speed:**\n   - **New Time Loaded (t_loaded):** \\( t_{\\text{loaded}} = \\frac{22.62}{4.48} / 3600 = 0.00141 \\) hours\n   - **New Fuel (F):** \n     \\[\n     F = 6 \\times 40.0 \\times (0.4 \\times 0.00141 + 0.75 \\times 0.000785) = 6 \\times 40.0 \\times (0.000564 + 0.000589) = 0.27648 \\text{ L}\n     \\]\n\n8. **Calculate New CO₂ Emissions:**\n   - **CO₂ (New):** \\( 0.27648 \\times 2.6 = 0.7188 \\) kgCO₂\n\n9. **Calculate Percent Change in CO₂:**\n   - **Percent Change:** \n     \\[\n     \\text{Percent Change} = 100 \\times \\frac{0.7188 - 0.7578}{0.7578} = -5.15\\%\n     \\]\n\n### Conclusion\n\nThe transport CO₂ emissions decrease by approximately 5.15% with a 12% increase in loaded speed for the `TT_INTERNAL_RP_0350_0395p24` task using the `TractorScraper`.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18761,
+        "output_tokens": 907,
+        "total_tokens": 19668,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0d39da461e82cd5c006afd56d2087087d091c85fd31f9bae22"
+        ],
+        "request_ids": [
+          "req_0d44e20fb2c34b1b996de8f041b9fe95"
+        ],
+        "request_seconds": [
+          15.0582
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 15.0613,
+  "non_db_s": 15.0613,
+  "ended": "2026-11-18T07:42:24+00:00"
+}

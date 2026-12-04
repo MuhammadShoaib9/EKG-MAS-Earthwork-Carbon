@@ -1,0 +1,260 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q20",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "For each roadpart, show the CO₂ contribution from all three stages side by side.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:00:48+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here are the CO₂ contributions from the transport stage for each road part:\n\n- **RP_0000_0050**: 1.82 kg CO₂\n- **RP_0050_0100**: 1.12 kg CO₂\n- **RP_0100_0150**: 11.35 kg CO₂\n- **RP_0150_0200**: 122.68 kg CO₂\n- **RP_0200_0250**: 783.13 kg CO₂\n- **RP_0250_0300**: 1959.03 kg CO₂\n- **RP_0300_0350**: 1716.78 kg CO₂\n\nFor road parts RP_0350_0400, RP_0400_0450, and RP_0450_0500, the data is not found in the model.",
+  "structured_output": {
+    "raw_text": "Here are the CO₂ contributions from the transport stage for each road part:\n\n- **RP_0000_0050**: 1.82 kg CO₂\n- **RP_0050_0100**: 1.12 kg CO₂\n- **RP_0100_0150**: 11.35 kg CO₂\n- **RP_0150_0200**: 122.68 kg CO₂\n- **RP_0200_0250**: 783.13 kg CO₂\n- **RP_0250_0300**: 1959.03 kg CO₂\n- **RP_0300_0350**: 1716.78 kg CO₂\n\nFor road parts RP_0350_0400, RP_0400_0450, and RP_0450_0500, the data is not found in the model."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "For each roadpart, show the CO₂ contribution from all three stages side by side.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "For each roadpart, show the CO₂ contribution from all three stages side by side.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0203,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0100_0150'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0393,
+        "depth": 1
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0000_0050'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0406,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0350_0400'"
+        ],
+        "kwargs": {},
+        "seconds": 2.1841,
+        "depth": 7
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0150_0200'"
+        ],
+        "kwargs": {},
+        "seconds": 2.2177,
+        "depth": 3
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0400_0450'"
+        ],
+        "kwargs": {},
+        "seconds": 2.2187,
+        "depth": 8
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0300_0350'"
+        ],
+        "kwargs": {},
+        "seconds": 2.2198,
+        "depth": 6
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0250_0300'"
+        ],
+        "kwargs": {},
+        "seconds": 2.221,
+        "depth": 5
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0050_0100'"
+        ],
+        "kwargs": {},
+        "seconds": 2.2245,
+        "depth": 2
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0450_0500'"
+        ],
+        "kwargs": {},
+        "seconds": 2.2241,
+        "depth": 9
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_zone'",
+          "'RP_0200_0250'"
+        ],
+        "kwargs": {},
+        "seconds": 2.2318,
+        "depth": 4
+      }
+    ],
+    "cypher_calls": 51,
+    "cypher_seconds": 17.35797250000178,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0000_0050\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0050_0100\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0100_0150\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0150_0200\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0200_0250\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0250_0300\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0300_0350\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0350_0400\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0400_0450\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_zone\",\"road_part\":\"RP_0450_0500\"}"
+          }
+        ],
+        "input_tokens": 2892,
+        "output_tokens": 559,
+        "total_tokens": 3451,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0b296b83cc72797a006afd14e07d6487d09fe2a82b0766e1cb",
+          "resp_0b296b83cc72797a006afd14e239f487d08da4b97c89b74358",
+          "resp_0b296b83cc72797a006afd14e3b11c87d087983ef8154ca729",
+          "resp_0b296b83cc72797a006afd14e8f71087d09bfb9358308fc9f7"
+        ],
+        "request_ids": [
+          "req_b03d155bee9042eca60581c2fac03566",
+          "req_41dd3c97215a463ab291dc2e91a1d9fe",
+          "req_fb74cbdc6ac740259db7eebc67660070",
+          "req_9e741c8532be4f6ca47e401845beb1ed"
+        ],
+        "request_seconds": [
+          1.7282,
+          1.4717,
+          3.0075,
+          2.3426
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 51,
+  "cypher_s": 17.358,
+  "max_turns_reached": false,
+  "latency_s": 10.8157,
+  "non_db_s": -6.5423,
+  "ended": "2026-11-18T03:00:59+00:00"
+}

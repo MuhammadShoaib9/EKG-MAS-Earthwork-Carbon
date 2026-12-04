@@ -1,0 +1,131 @@
+{
+  "run_id": "215e2ca4",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q25",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which roadpart has the highest excavation emissions, and what drives it?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:25:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"hotspot\",\n  \"stage\": \"excavation\",\n  \"RoadPart\": \"RP_0000_0050\",\n  \"CO2_kg\": 355.4,\n  \"Fuel_L\": 136.69,\n  \"hotspot_zone\": \"RP_0000_0050\",\n  \"hotspot_CO2_kg\": 355.4,\n  \"hotspot_fuel_L\": 136.69,\n  \"hotspot_share_pct\": 56.0,\n  \"all_zones_ranked\": [\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"Fuel_L\": 136.69,\n      \"CO2_kg\": 355.4\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"Fuel_L\": 83.18,\n      \"CO2_kg\": 216.28\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"Fuel_L\": 20.66,\n      \"CO2_kg\": 53.72\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"Fuel_L\": 1.89,\n      \"CO2_kg\": 4.91\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"Fuel_L\": 1.74,\n      \"CO2_kg\": 4.52\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"Fuel_L\": 0.01,\n      \"CO2_kg\": 0.03\n    },\n    {\n      \"RoadPart\": \"RP_0250_0300\",\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    },\n    {\n      \"RoadPart\": \"RP_0300_0350\",\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    }\n  ],\n  \"driver\": \"highest excavation workload represented by cut volume under the shared excavator mode model\"\n}",
+  "structured_output": {
+    "type": "hotspot",
+    "stage": "excavation",
+    "RoadPart": "RP_0000_0050",
+    "CO2_kg": 355.4,
+    "Fuel_L": 136.69,
+    "hotspot_zone": "RP_0000_0050",
+    "hotspot_CO2_kg": 355.4,
+    "hotspot_fuel_L": 136.69,
+    "hotspot_share_pct": 56.0,
+    "all_zones_ranked": [
+      {
+        "RoadPart": "RP_0000_0050",
+        "Fuel_L": 136.69,
+        "CO2_kg": 355.4
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "Fuel_L": 83.18,
+        "CO2_kg": 216.28
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "Fuel_L": 20.66,
+        "CO2_kg": 53.72
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "Fuel_L": 1.89,
+        "CO2_kg": 4.91
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "Fuel_L": 1.74,
+        "CO2_kg": 4.52
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "Fuel_L": 0.01,
+        "CO2_kg": 0.03
+      },
+      {
+        "RoadPart": "RP_0250_0300",
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      },
+      {
+        "RoadPart": "RP_0300_0350",
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      }
+    ],
+    "driver": "highest excavation workload represented by cut volume under the shared excavator mode model"
+  },
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "identify_hotspot"
+  ],
+  "trace": {
+    "query": "Which roadpart has the highest excavation emissions, and what drives it?",
+    "detected_intents": [
+      "hotspot"
+    ],
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "identify_hotspot"
+    ],
+    "parameters": {
+      "stage": "excavation"
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which roadpart has the highest excavation emissions, and what drives it?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "identify_hotspot_payload",
+        "args": [
+          "'excavation'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0307,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.014510600041830912,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0145,
+  "max_turns_reached": false,
+  "latency_s": 0.0309,
+  "non_db_s": 0.0164,
+  "ended": "2026-11-18T06:25:49+00:00"
+}

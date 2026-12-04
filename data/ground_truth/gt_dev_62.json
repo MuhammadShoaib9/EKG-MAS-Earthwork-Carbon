@@ -1,0 +1,1852 @@
+{
+ "Q1": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "total_CO2_kg": 6656.041085092745,
+   "total_CO2_t": 6.6560410850927445
+  }
+ },
+ "Q2": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "total_CO2_kg": 6656.041085092745,
+   "stage_totals": [
+    {
+     "Stage": "Transport",
+     "CO2_kg": 5118.0224,
+     "Share_pct": 76.8929
+    },
+    {
+     "Stage": "Compaction",
+     "CO2_kg": 903.1645,
+     "Share_pct": 13.5691
+    },
+    {
+     "Stage": "Excavation",
+     "CO2_kg": 634.8542,
+     "Share_pct": 9.538
+    }
+   ]
+  }
+ },
+ "Q3": {
+  "type": "reworded",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "total_fuel_L": 2560.015801958748
+  }
+ },
+ "Q4": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "transport_CO2_kg": 5118.022374231481
+  }
+ },
+ "Q5": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "compaction_CO2_kg": 903.1645493091552
+  }
+ },
+ "Q6": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "excavation_CO2_kg": 634.8541615521084
+  }
+ },
+ "Q7": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "transport_fuel_L": 1968.4701439351852
+  }
+ },
+ "Q8": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "excavation_fuel_L": 244.17467752004168
+  }
+ },
+ "Q9": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "transport_share_pct": 76.89289036532692
+  }
+ },
+ "Q10": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "combined_compaction_excavation_CO2_kg": 1538.0187108612636,
+   "transport_CO2_kg": 5118.022374231481,
+   "transport_vs_combined_ratio": 3.3276723736120726
+  }
+ },
+ "Q11": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "RoadPart": "RP_0250_0300",
+    "Fuel_L": 753.4722,
+    "CO2_kg": 1959.0278
+   },
+   {
+    "RoadPart": "RP_0300_0350",
+    "Fuel_L": 660.3009,
+    "CO2_kg": 1716.7824
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "Fuel_L": 301.2029,
+    "CO2_kg": 783.1274
+   },
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "Fuel_L": 200.813,
+    "CO2_kg": 522.1138
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "Fuel_L": 47.1836,
+    "CO2_kg": 122.6774
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "Fuel_L": 4.3673,
+    "CO2_kg": 11.355
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "Fuel_L": 0.6997,
+    "CO2_kg": 1.8191
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "Fuel_L": 0.4306,
+    "CO2_kg": 1.1194
+   }
+  ]
+ },
+ "Q12": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TaskName": "TT_INTERNAL_RP_0350_0395p24",
+    "TransportType": "internal",
+    "ResourceName": "HAULER_TractorScraper",
+    "Fuel_L": 0.2922,
+    "CO2_kg": 0.7597
+   },
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TaskName": "TT_BORROW_RP_0350_0395p24",
+    "TransportType": "borrow",
+    "ResourceName": "HAULER_ArticulatedDumpTruck",
+    "Fuel_L": 200.5208,
+    "CO2_kg": 521.3542
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TaskName": "TT_INTERNAL_RP_0200_0250",
+    "TransportType": "internal",
+    "ResourceName": "HAULER_TractorScraper",
+    "Fuel_L": 169.5478,
+    "CO2_kg": 440.8242
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TaskName": "TT_BORROW_RP_0200_0250",
+    "TransportType": "borrow",
+    "ResourceName": "HAULER_ArticulatedDumpTruck",
+    "Fuel_L": 131.6551,
+    "CO2_kg": 342.3032
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "TaskName": "TT_INTERNAL_RP_0100_0150",
+    "TransportType": "internal",
+    "ResourceName": "HAULER_TractorScraper",
+    "Fuel_L": 4.3673,
+    "CO2_kg": 11.355
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "TaskName": "TT_INTERNAL_RP_0150_0200",
+    "TransportType": "internal",
+    "ResourceName": "HAULER_TractorScraper",
+    "Fuel_L": 47.1836,
+    "CO2_kg": 122.6774
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "TaskName": "TT_INTERNAL_RP_0050_0100",
+    "TransportType": "internal",
+    "ResourceName": "HAULER_TractorScraper",
+    "Fuel_L": 0.4306,
+    "CO2_kg": 1.1194
+   },
+   {
+    "RoadPart": "RP_0300_0350",
+    "TaskName": "TT_BORROW_RP_0300_0350",
+    "TransportType": "borrow",
+    "ResourceName": "HAULER_ArticulatedDumpTruck",
+    "Fuel_L": 660.3009,
+    "CO2_kg": 1716.7824
+   },
+   {
+    "RoadPart": "RP_0250_0300",
+    "TaskName": "TT_BORROW_RP_0250_0300",
+    "TransportType": "borrow",
+    "ResourceName": "HAULER_ArticulatedDumpTruck",
+    "Fuel_L": 753.4722,
+    "CO2_kg": 1959.0278
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "TaskName": "TT_INTERNAL_RP_0000_0050",
+    "TransportType": "internal",
+    "ResourceName": "HAULER_TractorScraper",
+    "Fuel_L": 0.6997,
+    "CO2_kg": 1.8191
+   }
+  ]
+ },
+ "Q13": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "RoadPart": "RP_0250_0300",
+    "Fuel_L": 93.3261,
+    "CO2_kg": 242.648
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "Fuel_L": 88.0936,
+    "CO2_kg": 229.0433
+   },
+   {
+    "RoadPart": "RP_0300_0350",
+    "Fuel_L": 81.7673,
+    "CO2_kg": 212.5949
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "Fuel_L": 40.5325,
+    "CO2_kg": 105.3845
+   },
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "Fuel_L": 26.133,
+    "CO2_kg": 67.9458
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "Fuel_L": 13.1448,
+    "CO2_kg": 34.1765
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "Fuel_L": 2.6274,
+    "CO2_kg": 6.8313
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "Fuel_L": 1.7463,
+    "CO2_kg": 4.5403
+   }
+  ]
+ },
+ "Q14": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TaskName": "COMPACT_CUT_RP_0350_0395p24",
+    "CompactionType": "cut",
+    "ResourceName": "ROLLER_Sheepsfoot",
+    "Fuel_L": 0.3732,
+    "CO2_kg": 0.9704
+   },
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TaskName": "COMPACT_FILL_RP_0350_0395p24",
+    "CompactionType": "fill",
+    "ResourceName": "ROLLER_Vibratory",
+    "Fuel_L": 25.7598,
+    "CO2_kg": 66.9754
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TaskName": "COMPACT_CUT_RP_0200_0250",
+    "CompactionType": "cut",
+    "ResourceName": "ROLLER_Sheepsfoot",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TaskName": "COMPACT_FILL_RP_0200_0250",
+    "CompactionType": "fill",
+    "ResourceName": "ROLLER_Vibratory",
+    "Fuel_L": 87.6811,
+    "CO2_kg": 227.9708
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "TaskName": "COMPACT_CUT_RP_0100_0150",
+    "CompactionType": "cut",
+    "ResourceName": "ROLLER_Sheepsfoot",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "TaskName": "COMPACT_FILL_RP_0100_0150",
+    "CompactionType": "fill",
+    "ResourceName": "ROLLER_Vibratory",
+    "Fuel_L": 12.7323,
+    "CO2_kg": 33.104
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "TaskName": "COMPACT_CUT_RP_0150_0200",
+    "CompactionType": "cut",
+    "ResourceName": "ROLLER_Sheepsfoot",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "TaskName": "COMPACT_FILL_RP_0150_0200",
+    "CompactionType": "fill",
+    "ResourceName": "ROLLER_Vibratory",
+    "Fuel_L": 40.12,
+    "CO2_kg": 104.312
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "TaskName": "COMPACT_CUT_RP_0050_0100",
+    "CompactionType": "cut",
+    "ResourceName": "ROLLER_Sheepsfoot",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "TaskName": "COMPACT_FILL_RP_0050_0100",
+    "CompactionType": "fill",
+    "ResourceName": "ROLLER_Vibratory",
+    "Fuel_L": 1.3338,
+    "CO2_kg": 3.4678
+   },
+   {
+    "RoadPart": "RP_0300_0350",
+    "TaskName": "COMPACT_FILL_RP_0300_0350",
+    "CompactionType": "fill",
+    "ResourceName": "ROLLER_Vibratory",
+    "Fuel_L": 81.7673,
+    "CO2_kg": 212.5949
+   },
+   {
+    "RoadPart": "RP_0250_0300",
+    "TaskName": "COMPACT_FILL_RP_0250_0300",
+    "CompactionType": "fill",
+    "ResourceName": "ROLLER_Vibratory",
+    "Fuel_L": 93.3261,
+    "CO2_kg": 242.648
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "TaskName": "COMPACT_CUT_RP_0000_0050",
+    "CompactionType": "cut",
+    "ResourceName": "ROLLER_Sheepsfoot",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "TaskName": "COMPACT_FILL_RP_0000_0050",
+    "CompactionType": "fill",
+    "ResourceName": "ROLLER_Vibratory",
+    "Fuel_L": 2.2149,
+    "CO2_kg": 5.7588
+   }
+  ]
+ },
+ "Q15": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "RoadPart": "RP_0000_0050",
+    "Fuel_L": 136.6911,
+    "CO2_kg": 355.397
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "Fuel_L": 83.1831,
+    "CO2_kg": 216.276
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "Fuel_L": 20.6633,
+    "CO2_kg": 53.7245
+   },
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "Fuel_L": 1.887,
+    "CO2_kg": 4.9061
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "Fuel_L": 1.7374,
+    "CO2_kg": 4.5173
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "Fuel_L": 0.0128,
+    "CO2_kg": 0.0332
+   }
+  ]
+ },
+ "Q16": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TaskName": "EXC_RP_0350_0395p24",
+    "ResourceName": "EXCAVATOR_Medium",
+    "Fuel_L": 1.887,
+    "CO2_kg": 4.9061
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TaskName": "EXC_RP_0200_0250",
+    "ResourceName": "EXCAVATOR_Medium",
+    "Fuel_L": 0.0128,
+    "CO2_kg": 0.0332
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "TaskName": "EXC_RP_0100_0150",
+    "ResourceName": "EXCAVATOR_Medium",
+    "Fuel_L": 20.6633,
+    "CO2_kg": 53.7245
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "TaskName": "EXC_RP_0150_0200",
+    "ResourceName": "EXCAVATOR_Medium",
+    "Fuel_L": 1.7374,
+    "CO2_kg": 4.5173
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "TaskName": "EXC_RP_0050_0100",
+    "ResourceName": "EXCAVATOR_Medium",
+    "Fuel_L": 83.1831,
+    "CO2_kg": 216.276
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "TaskName": "EXC_RP_0000_0050",
+    "ResourceName": "EXCAVATOR_Medium",
+    "Fuel_L": 136.6911,
+    "CO2_kg": 355.397
+   }
+  ]
+ },
+ "Q17": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "Fuel_Idle_L": 14.4482,
+    "Fuel_Move_L": 21.6723,
+    "Fuel_Work_L": 208.0542,
+    "CO2_Idle_kg": 37.5653,
+    "CO2_Move_kg": 56.348,
+    "CO2_Work_kg": 540.9408
+   }
+  ]
+ },
+ "Q18": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TaskName": "TT_INTERNAL_RP_0350_0395p24",
+    "TransportType": "internal",
+    "Fuel_L": 0.2922,
+    "CO2_kg": 0.7597
+   },
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TaskName": "TT_BORROW_RP_0350_0395p24",
+    "TransportType": "borrow",
+    "Fuel_L": 200.5208,
+    "CO2_kg": 521.3542
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TaskName": "TT_INTERNAL_RP_0200_0250",
+    "TransportType": "internal",
+    "Fuel_L": 169.5478,
+    "CO2_kg": 440.8242
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TaskName": "TT_BORROW_RP_0200_0250",
+    "TransportType": "borrow",
+    "Fuel_L": 131.6551,
+    "CO2_kg": 342.3032
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "TaskName": "TT_INTERNAL_RP_0100_0150",
+    "TransportType": "internal",
+    "Fuel_L": 4.3673,
+    "CO2_kg": 11.355
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "TaskName": "TT_INTERNAL_RP_0150_0200",
+    "TransportType": "internal",
+    "Fuel_L": 47.1836,
+    "CO2_kg": 122.6774
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "TaskName": "TT_INTERNAL_RP_0050_0100",
+    "TransportType": "internal",
+    "Fuel_L": 0.4306,
+    "CO2_kg": 1.1194
+   },
+   {
+    "RoadPart": "RP_0300_0350",
+    "TaskName": "TT_BORROW_RP_0300_0350",
+    "TransportType": "borrow",
+    "Fuel_L": 660.3009,
+    "CO2_kg": 1716.7824
+   },
+   {
+    "RoadPart": "RP_0250_0300",
+    "TaskName": "TT_BORROW_RP_0250_0300",
+    "TransportType": "borrow",
+    "Fuel_L": 753.4722,
+    "CO2_kg": 1959.0278
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "TaskName": "TT_INTERNAL_RP_0000_0050",
+    "TransportType": "internal",
+    "Fuel_L": 0.6997,
+    "CO2_kg": 1.8191
+   }
+  ]
+ },
+ "Q19": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TaskName": "COMPACT_CUT_RP_0350_0395p24",
+    "CompactionType": "cut",
+    "Fuel_L": 0.3732,
+    "CO2_kg": 0.9704
+   },
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TaskName": "COMPACT_FILL_RP_0350_0395p24",
+    "CompactionType": "fill",
+    "Fuel_L": 25.7598,
+    "CO2_kg": 66.9754
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TaskName": "COMPACT_CUT_RP_0200_0250",
+    "CompactionType": "cut",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TaskName": "COMPACT_FILL_RP_0200_0250",
+    "CompactionType": "fill",
+    "Fuel_L": 87.6811,
+    "CO2_kg": 227.9708
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "TaskName": "COMPACT_CUT_RP_0100_0150",
+    "CompactionType": "cut",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "TaskName": "COMPACT_FILL_RP_0100_0150",
+    "CompactionType": "fill",
+    "Fuel_L": 12.7323,
+    "CO2_kg": 33.104
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "TaskName": "COMPACT_CUT_RP_0150_0200",
+    "CompactionType": "cut",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "TaskName": "COMPACT_FILL_RP_0150_0200",
+    "CompactionType": "fill",
+    "Fuel_L": 40.12,
+    "CO2_kg": 104.312
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "TaskName": "COMPACT_CUT_RP_0050_0100",
+    "CompactionType": "cut",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "TaskName": "COMPACT_FILL_RP_0050_0100",
+    "CompactionType": "fill",
+    "Fuel_L": 1.3338,
+    "CO2_kg": 3.4678
+   },
+   {
+    "RoadPart": "RP_0300_0350",
+    "TaskName": "COMPACT_FILL_RP_0300_0350",
+    "CompactionType": "fill",
+    "Fuel_L": 81.7673,
+    "CO2_kg": 212.5949
+   },
+   {
+    "RoadPart": "RP_0250_0300",
+    "TaskName": "COMPACT_FILL_RP_0250_0300",
+    "CompactionType": "fill",
+    "Fuel_L": 93.3261,
+    "CO2_kg": 242.648
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "TaskName": "COMPACT_CUT_RP_0000_0050",
+    "CompactionType": "cut",
+    "Fuel_L": 0.4125,
+    "CO2_kg": 1.0725
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "TaskName": "COMPACT_FILL_RP_0000_0050",
+    "CompactionType": "fill",
+    "Fuel_L": 2.2149,
+    "CO2_kg": 5.7588
+   }
+  ]
+ },
+ "Q20": {
+  "type": "normal",
+  "category": "Disaggregated Breakdown Queries",
+  "ref": [
+   {
+    "RoadPart": "RP_0250_0300",
+    "TransportCO2_kg": 1959.0278,
+    "CompactionCO2_kg": 242.648,
+    "ExcavationCO2_kg": 0.0,
+    "TotalCO2_kg": 2201.6757
+   },
+   {
+    "RoadPart": "RP_0300_0350",
+    "TransportCO2_kg": 1716.7824,
+    "CompactionCO2_kg": 212.5949,
+    "ExcavationCO2_kg": 0.0,
+    "TotalCO2_kg": 1929.3773
+   },
+   {
+    "RoadPart": "RP_0200_0250",
+    "TransportCO2_kg": 783.1274,
+    "CompactionCO2_kg": 229.0433,
+    "ExcavationCO2_kg": 0.0332,
+    "TotalCO2_kg": 1012.2039
+   },
+   {
+    "RoadPart": "RP_0350_0395p24",
+    "TransportCO2_kg": 522.1138,
+    "CompactionCO2_kg": 67.9458,
+    "ExcavationCO2_kg": 4.9061,
+    "TotalCO2_kg": 594.9658
+   },
+   {
+    "RoadPart": "RP_0000_0050",
+    "TransportCO2_kg": 1.8191,
+    "CompactionCO2_kg": 6.8313,
+    "ExcavationCO2_kg": 355.397,
+    "TotalCO2_kg": 364.0474
+   },
+   {
+    "RoadPart": "RP_0150_0200",
+    "TransportCO2_kg": 122.6774,
+    "CompactionCO2_kg": 105.3845,
+    "ExcavationCO2_kg": 4.5173,
+    "TotalCO2_kg": 232.5793
+   },
+   {
+    "RoadPart": "RP_0050_0100",
+    "TransportCO2_kg": 1.1194,
+    "CompactionCO2_kg": 4.5403,
+    "ExcavationCO2_kg": 216.276,
+    "TotalCO2_kg": 221.9357
+   },
+   {
+    "RoadPart": "RP_0100_0150",
+    "TransportCO2_kg": 11.355,
+    "CompactionCO2_kg": 34.1765,
+    "ExcavationCO2_kg": 53.7245,
+    "TotalCO2_kg": 99.256
+   }
+  ]
+ },
+ "Q21": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": {
+   "RoadPart": "RP_0250_0300",
+   "Fuel_L": 753.4722222222222,
+   "CO2_kg": 1959.0277777777776
+  }
+ },
+ "Q22": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": [
+   {
+    "TransportType": "borrow",
+    "Fuel_L": 1745.9491,
+    "CO2_kg": 4539.4676
+   },
+   {
+    "TransportType": "internal",
+    "Fuel_L": 222.5211,
+    "CO2_kg": 578.5548
+   }
+  ]
+ },
+ "Q23": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": {
+   "RoadPart": "RP_0250_0300",
+   "Fuel_L": 93.32614267605636,
+   "CO2_kg": 242.64797095774657
+  }
+ },
+ "Q24": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": [
+   {
+    "CompactionType": "fill",
+    "Fuel_L": 344.9352,
+    "CO2_kg": 896.8316
+   },
+   {
+    "CompactionType": "cut",
+    "Fuel_L": 2.4357,
+    "CO2_kg": 6.3329
+   }
+  ]
+ },
+ "Q25": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": {
+   "RoadPart": "RP_0000_0050",
+   "Fuel_L": 136.6911477871875,
+   "CO2_kg": 355.3969842466875,
+   "driver": "highest excavation workload represented by TargetCutVolume_Bank_m3 under the shared excavator mode model"
+  }
+ },
+ "Q26": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": {
+   "stage": "excavation",
+   "fuel_L": 244.17467752004168
+  }
+ },
+ "Q27": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": {
+   "RoadPart": "RP_0250_0300",
+   "TotalFuel_L": 846.7983648982786,
+   "TotalCO2_kg": 2201.6757487355244
+  }
+ },
+ "Q28": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": [
+   {
+    "TransportType": "borrow",
+    "Fuel_L": 1745.9491,
+    "CO2_kg": 4539.4676
+   },
+   {
+    "TransportType": "internal",
+    "Fuel_L": 222.5211,
+    "CO2_kg": 578.5548
+   }
+  ]
+ },
+ "Q29": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": {
+   "lowest": {
+    "RoadPart": "RP_0100_0150",
+    "TotalCO2_kg": 99.25597348880521
+   },
+   "hotspot": {
+    "RoadPart": "RP_0250_0300",
+    "TotalCO2_kg": 2201.6757487355244
+   }
+  }
+ },
+ "Q30": {
+  "type": "normal",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": {
+   "ranked_roadparts": [
+    {
+     "RoadPart": "RP_0250_0300",
+     "TotalCO2_kg": 2201.6757
+    },
+    {
+     "RoadPart": "RP_0300_0350",
+     "TotalCO2_kg": 1929.3773
+    },
+    {
+     "RoadPart": "RP_0200_0250",
+     "TotalCO2_kg": 1012.2039
+    },
+    {
+     "RoadPart": "RP_0350_0395p24",
+     "TotalCO2_kg": 594.9658
+    },
+    {
+     "RoadPart": "RP_0000_0050",
+     "TotalCO2_kg": 364.0474
+    },
+    {
+     "RoadPart": "RP_0150_0200",
+     "TotalCO2_kg": 232.5793
+    },
+    {
+     "RoadPart": "RP_0050_0100",
+     "TotalCO2_kg": 221.9357
+    },
+    {
+     "RoadPart": "RP_0100_0150",
+     "TotalCO2_kg": 99.256
+    }
+   ],
+   "top_two_roadparts": [
+    "RP_0250_0300",
+    "RP_0300_0350"
+   ],
+   "top_two_CO2_kg": 4131.053045692228,
+   "top_two_share_pct": 62.064716741974046,
+   "top_two_more_than_half": true
+  }
+ },
+ "Q31": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "transport",
+   "parameter": "RoundTrip_m",
+   "change_pct": -15,
+   "base_fuel_L": 1968.4701439351852,
+   "new_fuel_L": 1673.1996223449075,
+   "delta_fuel_L": -295.27052159027767,
+   "base_CO2_kg": 5118.022374231481,
+   "new_CO2_kg": 4350.3190180967595,
+   "delta_CO2_kg": -767.7033561347216,
+   "impact_pct": -14.999999999999988,
+   "direction": "decrease"
+  }
+ },
+ "Q32": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "transport",
+   "parameter": "SpeedLoaded_mps",
+   "change_pct": 12,
+   "base_fuel_L": 1968.4701439351852,
+   "new_fuel_L": 1875.9937003637565,
+   "delta_fuel_L": -92.47644357142872,
+   "base_CO2_kg": 5118.022374231481,
+   "new_CO2_kg": 4877.5836209457675,
+   "delta_CO2_kg": -240.43875328571357,
+   "impact_pct": -4.6978839814434705,
+   "direction": "decrease"
+  }
+ },
+ "Q33": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "transport",
+   "parameter": "SpeedEmpty_mps",
+   "change_pct": -8,
+   "base_fuel_L": 1968.4701439351852,
+   "new_fuel_L": 2064.588115291868,
+   "delta_fuel_L": 96.11797135668257,
+   "base_CO2_kg": 5118.022374231481,
+   "new_CO2_kg": 5367.929099758857,
+   "delta_CO2_kg": 249.90672552737578,
+   "impact_pct": 4.882876768683561,
+   "direction": "increase"
+  }
+ },
+ "Q34": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "transport",
+   "parameter": "LoadFactorLoaded",
+   "change_pct": 20,
+   "base_fuel_L": 1968.4701439351852,
+   "new_fuel_L": 2141.092838601852,
+   "delta_fuel_L": 172.62269466666658,
+   "base_CO2_kg": 5118.022374231481,
+   "new_CO2_kg": 5566.8413803648145,
+   "delta_CO2_kg": 448.81900613333346,
+   "impact_pct": 8.76938343202784,
+   "direction": "increase"
+  }
+ },
+ "Q35": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "transport",
+   "parameter": "LoadFactorEmpty",
+   "change_pct": -10,
+   "base_fuel_L": 1968.4701439351852,
+   "new_fuel_L": 1857.934476875,
+   "delta_fuel_L": -110.53566706018523,
+   "base_CO2_kg": 5118.022374231481,
+   "new_CO2_kg": 4830.629639875,
+   "delta_CO2_kg": -287.392734356481,
+   "impact_pct": -5.615308283986073,
+   "direction": "decrease"
+  }
+ },
+ "Q36": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "compaction",
+   "parameter": "Passes_N",
+   "change_pct": 10,
+   "base_fuel_L": 347.37098050352125,
+   "new_fuel_L": 382.1080785538734,
+   "delta_fuel_L": 34.73709805035213,
+   "base_CO2_kg": 903.1645493091552,
+   "new_CO2_kg": 993.4810042400708,
+   "delta_CO2_kg": 90.3164549309156,
+   "impact_pct": 10.000000000000009,
+   "direction": "increase"
+  }
+ },
+ "Q37": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "compaction",
+   "parameter": "Speed_kmh",
+   "change_pct": 15,
+   "base_fuel_L": 347.37098050352125,
+   "new_fuel_L": 302.06172217697497,
+   "delta_fuel_L": -45.309258326546285,
+   "base_CO2_kg": 903.1645493091552,
+   "new_CO2_kg": 785.360477660135,
+   "delta_CO2_kg": -117.80407164902022,
+   "impact_pct": -13.043478260869563,
+   "direction": "decrease"
+  }
+ },
+ "Q38": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "compaction",
+   "parameter": "LoadFactor_fixed",
+   "change_pct": 12,
+   "base_fuel_L": 347.37098050352125,
+   "new_fuel_L": 389.0554981639438,
+   "delta_fuel_L": 41.68451766042256,
+   "base_CO2_kg": 903.1645493091552,
+   "new_CO2_kg": 1011.5442952262539,
+   "delta_CO2_kg": 108.37974591709872,
+   "impact_pct": 12.00000000000001,
+   "direction": "increase"
+  }
+ },
+ "Q39": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "excavation",
+   "parameter": "FuelConsumptionRate_L_per_h",
+   "change_pct": 10,
+   "base_fuel_L": 244.17467752004168,
+   "new_fuel_L": 268.5921452720459,
+   "delta_fuel_L": 24.417467752004228,
+   "base_CO2_kg": 634.8541615521084,
+   "new_CO2_kg": 698.3395777073193,
+   "delta_CO2_kg": 63.48541615521094,
+   "impact_pct": 10.000000000000016,
+   "direction": "increase"
+  }
+ },
+ "Q40": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "excavation",
+   "parameter": "LoadFactor_fixed",
+   "change_pct": 18,
+   "base_fuel_L": 244.17467752004168,
+   "new_fuel_L": 288.12611947364917,
+   "delta_fuel_L": 43.951441953607485,
+   "base_CO2_kg": 634.8541615521084,
+   "new_CO2_kg": 749.1279106314878,
+   "delta_CO2_kg": 114.2737490793794,
+   "impact_pct": 17.999999999999982,
+   "direction": "increase",
+   "model_note": "Under the implemented formula, LoadFactor_fixed multiplies fuel use. Therefore, increasing load factor increases CO2. CO2 avoidance from better scheduling should be represented through reduced idle/move time or reduced operating time, not increased LF."
+  }
+ },
+ "Q41": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": [
+   {
+    "stage": "transport",
+    "parameter": "CarryingCapacity_m3",
+    "change_pct": -10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 2187.4797,
+    "delta_fuel_L": 219.0096,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 5687.4473,
+    "delta_CO2_kg": 569.4249,
+    "impact_pct": 11.1259,
+    "direction": "increase",
+    "abs_delta_CO2_kg": 569.4249,
+    "impact_rank": 1
+   },
+   {
+    "stage": "transport",
+    "parameter": "RoundTrip_m",
+    "change_pct": 10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 2165.3172,
+    "delta_fuel_L": 196.847,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 5629.8246,
+    "delta_CO2_kg": 511.8022,
+    "impact_pct": 10.0,
+    "direction": "increase",
+    "abs_delta_CO2_kg": 511.8022,
+    "impact_rank": 2
+   },
+   {
+    "stage": "transport",
+    "parameter": "FuelConsumptionRate_L_per_h",
+    "change_pct": 10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 2165.3172,
+    "delta_fuel_L": 196.847,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 5629.8246,
+    "delta_CO2_kg": 511.8022,
+    "impact_pct": 10.0,
+    "direction": "increase",
+    "abs_delta_CO2_kg": 511.8022,
+    "impact_rank": 3
+   },
+   {
+    "stage": "transport",
+    "parameter": "FuelConsumptionRate_L_per_h",
+    "change_pct": -10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 1771.6231,
+    "delta_fuel_L": -196.847,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 4606.2201,
+    "delta_CO2_kg": -511.8022,
+    "impact_pct": -10.0,
+    "direction": "decrease",
+    "abs_delta_CO2_kg": 511.8022,
+    "impact_rank": 4
+   },
+   {
+    "stage": "transport",
+    "parameter": "RoundTrip_m",
+    "change_pct": -10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 1771.6231,
+    "delta_fuel_L": -196.847,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 4606.2201,
+    "delta_CO2_kg": -511.8022,
+    "impact_pct": -10.0,
+    "direction": "decrease",
+    "abs_delta_CO2_kg": 511.8022,
+    "impact_rank": 5
+   },
+   {
+    "stage": "transport",
+    "parameter": "CarryingCapacity_m3",
+    "change_pct": 10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 1792.1761,
+    "delta_fuel_L": -176.2941,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 4659.6577,
+    "delta_CO2_kg": -458.3646,
+    "impact_pct": -8.9559,
+    "direction": "decrease",
+    "abs_delta_CO2_kg": 458.3646,
+    "impact_rank": 6
+   },
+   {
+    "stage": "transport",
+    "parameter": "SpeedEmpty_mps",
+    "change_pct": -10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 2091.2876,
+    "delta_fuel_L": 122.8174,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 5437.3476,
+    "delta_CO2_kg": 319.3253,
+    "impact_pct": 6.2392,
+    "direction": "increase",
+    "abs_delta_CO2_kg": 319.3253,
+    "impact_rank": 7
+   },
+   {
+    "stage": "transport",
+    "parameter": "LoadFactorEmpty",
+    "change_pct": 10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 2079.0058,
+    "delta_fuel_L": 110.5357,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 5405.4151,
+    "delta_CO2_kg": 287.3927,
+    "impact_pct": 5.6153,
+    "direction": "increase",
+    "abs_delta_CO2_kg": 287.3927,
+    "impact_rank": 8
+   },
+   {
+    "stage": "transport",
+    "parameter": "LoadFactorEmpty",
+    "change_pct": -10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 1857.9345,
+    "delta_fuel_L": -110.5357,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 4830.6296,
+    "delta_CO2_kg": -287.3927,
+    "impact_pct": -5.6153,
+    "direction": "decrease",
+    "abs_delta_CO2_kg": 287.3927,
+    "impact_rank": 9
+   },
+   {
+    "stage": "transport",
+    "parameter": "SpeedEmpty_mps",
+    "change_pct": 10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 1867.9832,
+    "delta_fuel_L": -100.487,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 4856.7563,
+    "delta_CO2_kg": -261.2661,
+    "impact_pct": -5.1048,
+    "direction": "decrease",
+    "abs_delta_CO2_kg": 261.2661,
+    "impact_rank": 10
+   },
+   {
+    "stage": "transport",
+    "parameter": "SpeedLoaded_mps",
+    "change_pct": -10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 2064.3716,
+    "delta_fuel_L": 95.9015,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 5367.3663,
+    "delta_CO2_kg": 249.3439,
+    "impact_pct": 4.8719,
+    "direction": "increase",
+    "abs_delta_CO2_kg": 249.3439,
+    "impact_rank": 11
+   },
+   {
+    "stage": "transport",
+    "parameter": "LoadFactorLoaded",
+    "change_pct": 10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 2054.7815,
+    "delta_fuel_L": 86.3113,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 5342.4319,
+    "delta_CO2_kg": 224.4095,
+    "impact_pct": 4.3847,
+    "direction": "increase",
+    "abs_delta_CO2_kg": 224.4095,
+    "impact_rank": 12
+   },
+   {
+    "stage": "transport",
+    "parameter": "LoadFactorLoaded",
+    "change_pct": -10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 1882.1588,
+    "delta_fuel_L": -86.3113,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 4893.6129,
+    "delta_CO2_kg": -224.4095,
+    "impact_pct": -4.3847,
+    "direction": "decrease",
+    "abs_delta_CO2_kg": 224.4095,
+    "impact_rank": 13
+   },
+   {
+    "stage": "transport",
+    "parameter": "SpeedLoaded_mps",
+    "change_pct": 10,
+    "base_fuel_L": 1968.4701,
+    "new_fuel_L": 1890.0053,
+    "delta_fuel_L": -78.4649,
+    "base_CO2_kg": 5118.0224,
+    "new_CO2_kg": 4914.0137,
+    "delta_CO2_kg": -204.0086,
+    "impact_pct": -3.9861,
+    "direction": "decrease",
+    "abs_delta_CO2_kg": 204.0086,
+    "impact_rank": 14
+   }
+  ]
+ },
+ "Q42": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "ranking": [
+    {
+     "stage": "compaction",
+     "parameter": "FuelConsumptionRate_L_per_h",
+     "change_pct": -10,
+     "base_fuel_L": 347.371,
+     "new_fuel_L": 312.6339,
+     "delta_fuel_L": -34.7371,
+     "base_CO2_kg": 903.1645,
+     "new_CO2_kg": 812.8481,
+     "delta_CO2_kg": -90.3165,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 90.3165,
+     "impact_rank": 1
+    },
+    {
+     "stage": "compaction",
+     "parameter": "LoadFactor_fixed",
+     "change_pct": -10,
+     "base_fuel_L": 347.371,
+     "new_fuel_L": 312.6339,
+     "delta_fuel_L": -34.7371,
+     "base_CO2_kg": 903.1645,
+     "new_CO2_kg": 812.8481,
+     "delta_CO2_kg": -90.3165,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 90.3165,
+     "impact_rank": 2
+    },
+    {
+     "stage": "compaction",
+     "parameter": "Passes_N",
+     "change_pct": -10,
+     "base_fuel_L": 347.371,
+     "new_fuel_L": 312.6339,
+     "delta_fuel_L": -34.7371,
+     "base_CO2_kg": 903.1645,
+     "new_CO2_kg": 812.8481,
+     "delta_CO2_kg": -90.3165,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 90.3165,
+     "impact_rank": 3
+    },
+    {
+     "stage": "compaction",
+     "parameter": "Speed_kmh",
+     "change_pct": 10,
+     "base_fuel_L": 347.371,
+     "new_fuel_L": 315.7918,
+     "delta_fuel_L": -31.5792,
+     "base_CO2_kg": 903.1645,
+     "new_CO2_kg": 821.0587,
+     "delta_CO2_kg": -82.1059,
+     "impact_pct": -9.0909,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 82.1059,
+     "impact_rank": 4
+    }
+   ],
+   "best_parameter": "FuelConsumptionRate_L_per_h"
+  }
+ },
+ "Q43": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "ranking": [
+    {
+     "stage": "excavation",
+     "parameter": "BucketCapacity_m3",
+     "change_pct": -10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 271.3052,
+     "delta_fuel_L": 27.1305,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 705.3935,
+     "delta_CO2_kg": 70.5394,
+     "impact_pct": 11.1111,
+     "direction": "increase",
+     "abs_delta_CO2_kg": 70.5394,
+     "impact_rank": 1
+    },
+    {
+     "stage": "excavation",
+     "parameter": "FuelConsumptionRate_L_per_h",
+     "change_pct": 10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 268.5921,
+     "delta_fuel_L": 24.4175,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 698.3396,
+     "delta_CO2_kg": 63.4854,
+     "impact_pct": 10.0,
+     "direction": "increase",
+     "abs_delta_CO2_kg": 63.4854,
+     "impact_rank": 2
+    },
+    {
+     "stage": "excavation",
+     "parameter": "LoadFactor_fixed",
+     "change_pct": -10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 219.7572,
+     "delta_fuel_L": -24.4175,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 571.3687,
+     "delta_CO2_kg": -63.4854,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 63.4854,
+     "impact_rank": 3
+    },
+    {
+     "stage": "excavation",
+     "parameter": "FuelConsumptionRate_L_per_h",
+     "change_pct": -10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 219.7572,
+     "delta_fuel_L": -24.4175,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 571.3687,
+     "delta_CO2_kg": -63.4854,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 63.4854,
+     "impact_rank": 4
+    },
+    {
+     "stage": "excavation",
+     "parameter": "CycleTime_min",
+     "change_pct": -10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 219.7572,
+     "delta_fuel_L": -24.4175,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 571.3687,
+     "delta_CO2_kg": -63.4854,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 63.4854,
+     "impact_rank": 5
+    },
+    {
+     "stage": "excavation",
+     "parameter": "CycleTime_min",
+     "change_pct": 10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 268.5921,
+     "delta_fuel_L": 24.4175,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 698.3396,
+     "delta_CO2_kg": 63.4854,
+     "impact_pct": 10.0,
+     "direction": "increase",
+     "abs_delta_CO2_kg": 63.4854,
+     "impact_rank": 6
+    },
+    {
+     "stage": "excavation",
+     "parameter": "LoadFactor_fixed",
+     "change_pct": 10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 268.5921,
+     "delta_fuel_L": 24.4175,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 698.3396,
+     "delta_CO2_kg": 63.4854,
+     "impact_pct": 10.0,
+     "direction": "increase",
+     "abs_delta_CO2_kg": 63.4854,
+     "impact_rank": 7
+    },
+    {
+     "stage": "excavation",
+     "parameter": "BucketCapacity_m3",
+     "change_pct": 10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 221.977,
+     "delta_fuel_L": -22.1977,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 577.1401,
+     "delta_CO2_kg": -57.714,
+     "impact_pct": -9.0909,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 57.714,
+     "impact_rank": 8
+    }
+   ],
+   "most_critical_parameter": "BucketCapacity_m3"
+  }
+ },
+ "Q44": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "stage": "transport",
+   "changes": {
+    "RoundTrip_m": -10,
+    "SpeedLoaded_mps": 10
+   },
+   "base_fuel_L": 1968.4701439351852,
+   "new_fuel_L": 1701.0047544507574,
+   "delta_fuel_L": -267.46538948442776,
+   "base_CO2_kg": 5118.022374231481,
+   "new_CO2_kg": 4422.61236157197,
+   "delta_CO2_kg": -695.4100126595113,
+   "impact_pct": -13.587475040375017,
+   "direction": "decrease"
+  }
+ },
+ "Q45": {
+  "type": "normal",
+  "category": "Structured Sensitivity Analysis Queries",
+  "ref": {
+   "ranking": [
+    {
+     "stage": "transport",
+     "parameter": "FuelConsumptionRate_L_per_h",
+     "change_pct": -10,
+     "base_fuel_L": 1968.4701,
+     "new_fuel_L": 1771.6231,
+     "delta_fuel_L": -196.847,
+     "base_CO2_kg": 5118.0224,
+     "new_CO2_kg": 4606.2201,
+     "delta_CO2_kg": -511.8022,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 511.8022,
+     "impact_rank": 1
+    },
+    {
+     "stage": "transport",
+     "parameter": "RoundTrip_m",
+     "change_pct": -10,
+     "base_fuel_L": 1968.4701,
+     "new_fuel_L": 1771.6231,
+     "delta_fuel_L": -196.847,
+     "base_CO2_kg": 5118.0224,
+     "new_CO2_kg": 4606.2201,
+     "delta_CO2_kg": -511.8022,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 511.8022,
+     "impact_rank": 2
+    },
+    {
+     "stage": "transport",
+     "parameter": "CarryingCapacity_m3",
+     "change_pct": 10,
+     "base_fuel_L": 1968.4701,
+     "new_fuel_L": 1792.1761,
+     "delta_fuel_L": -176.2941,
+     "base_CO2_kg": 5118.0224,
+     "new_CO2_kg": 4659.6577,
+     "delta_CO2_kg": -458.3646,
+     "impact_pct": -8.9559,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 458.3646,
+     "impact_rank": 3
+    },
+    {
+     "stage": "transport",
+     "parameter": "LoadFactorEmpty",
+     "change_pct": -10,
+     "base_fuel_L": 1968.4701,
+     "new_fuel_L": 1857.9345,
+     "delta_fuel_L": -110.5357,
+     "base_CO2_kg": 5118.0224,
+     "new_CO2_kg": 4830.6296,
+     "delta_CO2_kg": -287.3927,
+     "impact_pct": -5.6153,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 287.3927,
+     "impact_rank": 4
+    },
+    {
+     "stage": "transport",
+     "parameter": "SpeedEmpty_mps",
+     "change_pct": 10,
+     "base_fuel_L": 1968.4701,
+     "new_fuel_L": 1867.9832,
+     "delta_fuel_L": -100.487,
+     "base_CO2_kg": 5118.0224,
+     "new_CO2_kg": 4856.7563,
+     "delta_CO2_kg": -261.2661,
+     "impact_pct": -5.1048,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 261.2661,
+     "impact_rank": 5
+    },
+    {
+     "stage": "transport",
+     "parameter": "LoadFactorLoaded",
+     "change_pct": -10,
+     "base_fuel_L": 1968.4701,
+     "new_fuel_L": 1882.1588,
+     "delta_fuel_L": -86.3113,
+     "base_CO2_kg": 5118.0224,
+     "new_CO2_kg": 4893.6129,
+     "delta_CO2_kg": -224.4095,
+     "impact_pct": -4.3847,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 224.4095,
+     "impact_rank": 6
+    },
+    {
+     "stage": "transport",
+     "parameter": "SpeedLoaded_mps",
+     "change_pct": 10,
+     "base_fuel_L": 1968.4701,
+     "new_fuel_L": 1890.0053,
+     "delta_fuel_L": -78.4649,
+     "base_CO2_kg": 5118.0224,
+     "new_CO2_kg": 4914.0137,
+     "delta_CO2_kg": -204.0086,
+     "impact_pct": -3.9861,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 204.0086,
+     "impact_rank": 7
+    },
+    {
+     "stage": "compaction",
+     "parameter": "FuelConsumptionRate_L_per_h",
+     "change_pct": -10,
+     "base_fuel_L": 347.371,
+     "new_fuel_L": 312.6339,
+     "delta_fuel_L": -34.7371,
+     "base_CO2_kg": 903.1645,
+     "new_CO2_kg": 812.8481,
+     "delta_CO2_kg": -90.3165,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 90.3165,
+     "impact_rank": 8
+    },
+    {
+     "stage": "compaction",
+     "parameter": "LoadFactor_fixed",
+     "change_pct": -10,
+     "base_fuel_L": 347.371,
+     "new_fuel_L": 312.6339,
+     "delta_fuel_L": -34.7371,
+     "base_CO2_kg": 903.1645,
+     "new_CO2_kg": 812.8481,
+     "delta_CO2_kg": -90.3165,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 90.3165,
+     "impact_rank": 9
+    },
+    {
+     "stage": "compaction",
+     "parameter": "Passes_N",
+     "change_pct": -10,
+     "base_fuel_L": 347.371,
+     "new_fuel_L": 312.6339,
+     "delta_fuel_L": -34.7371,
+     "base_CO2_kg": 903.1645,
+     "new_CO2_kg": 812.8481,
+     "delta_CO2_kg": -90.3165,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 90.3165,
+     "impact_rank": 10
+    },
+    {
+     "stage": "compaction",
+     "parameter": "Speed_kmh",
+     "change_pct": 10,
+     "base_fuel_L": 347.371,
+     "new_fuel_L": 315.7918,
+     "delta_fuel_L": -31.5792,
+     "base_CO2_kg": 903.1645,
+     "new_CO2_kg": 821.0587,
+     "delta_CO2_kg": -82.1059,
+     "impact_pct": -9.0909,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 82.1059,
+     "impact_rank": 11
+    },
+    {
+     "stage": "excavation",
+     "parameter": "FuelConsumptionRate_L_per_h",
+     "change_pct": -10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 219.7572,
+     "delta_fuel_L": -24.4175,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 571.3687,
+     "delta_CO2_kg": -63.4854,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 63.4854,
+     "impact_rank": 12
+    },
+    {
+     "stage": "excavation",
+     "parameter": "LoadFactor_fixed",
+     "change_pct": -10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 219.7572,
+     "delta_fuel_L": -24.4175,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 571.3687,
+     "delta_CO2_kg": -63.4854,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 63.4854,
+     "impact_rank": 13
+    },
+    {
+     "stage": "excavation",
+     "parameter": "CycleTime_min",
+     "change_pct": -10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 219.7572,
+     "delta_fuel_L": -24.4175,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 571.3687,
+     "delta_CO2_kg": -63.4854,
+     "impact_pct": -10.0,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 63.4854,
+     "impact_rank": 14
+    },
+    {
+     "stage": "excavation",
+     "parameter": "BucketCapacity_m3",
+     "change_pct": 10,
+     "base_fuel_L": 244.1747,
+     "new_fuel_L": 221.977,
+     "delta_fuel_L": -22.1977,
+     "base_CO2_kg": 634.8542,
+     "new_CO2_kg": 577.1401,
+     "delta_CO2_kg": -57.714,
+     "impact_pct": -9.0909,
+     "direction": "decrease",
+     "abs_delta_CO2_kg": 57.714,
+     "impact_rank": 15
+    }
+   ],
+   "best_stage": "transport",
+   "best_parameter": "FuelConsumptionRate_L_per_h"
+  }
+ },
+ "Q46": {
+  "type": "reworded",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "transport_CO2_kg": 5118.022374231482
+  }
+ },
+ "Q47": {
+  "type": "normal",
+  "category": "Project-Level Aggregate Queries",
+  "ref": {
+   "compaction_fuel_L": 347.3709805035212
+  }
+ },
+ "Q48": {
+  "type": "reworded",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": {
+   "roadpart": "RP_0250_0300"
+  }
+ },
+ "Q49": {
+  "type": "reworded",
+  "category": "Comparative and Hotspot Identification Queries",
+  "ref": {
+   "roadpart": "RP_0250_0300",
+   "fuel_L": 93.32614267605636
+  }
+ },
+ "Q50": {
+  "type": "compound",
+  "category": "Compound Queries",
+  "ref": {
+   "transport_CO2_kg": 5118.022374231482,
+   "compaction_CO2_kg": 903.1645493091552
+  }
+ },
+ "Q51": {
+  "type": "compound",
+  "category": "Compound Queries",
+  "ref": {
+   "excavation_fuel_L": 244.17467752004168,
+   "transport_delta_CO2_kg": -511.8022374231476,
+   "transport_impact_pct": -9.999999999999988
+  }
+ },
+ "Q52": {
+  "type": "compound",
+  "category": "Compound Queries",
+  "ref": {
+   "roadpart": "RP_0250_0300",
+   "compaction_delta_CO2_kg": -82.10586811901423,
+   "compaction_impact_pct": -9.090909090909106
+  }
+ },
+ "Q53": {
+  "type": "compound",
+  "category": "Compound Queries",
+  "ref": {
+   "fields": {
+    "transport_fuel_L": 1968.4701439351852
+   },
+   "mode_split_Q17": {
+    "Fuel_Idle_L": 14.4482,
+    "Fuel_Move_L": 21.6723,
+    "Fuel_Work_L": 208.0542
+   }
+  }
+ },
+ "Q54": {
+  "type": "compound",
+  "category": "Compound Queries",
+  "ref": {
+   "total_CO2_kg": 6656.041085092746,
+   "transport_delta_CO2_kg": -204.00863915151558,
+   "transport_impact_pct": -3.98608337819448
+  }
+ },
+ "Q55": {
+  "type": "compound",
+  "category": "Compound Queries",
+  "ref": {
+   "compaction_CO2_kg": 903.1645493091552,
+   "excavation_CO2_kg": 634.8541615521084,
+   "transport_delta_CO2_kg": -511.8022374231476
+  }
+ },
+ "Q56": {
+  "type": "out_of_scope",
+  "category": "Robustness Queries",
+  "ref": {},
+  "status": "out_of_scope"
+ },
+ "Q57": {
+  "type": "not_found",
+  "category": "Robustness Queries",
+  "ref": {},
+  "status": "not_found"
+ },
+ "Q58": {
+  "type": "invalid_input",
+  "category": "Robustness Queries",
+  "ref": {},
+  "status": "invalid_input"
+ },
+ "Q59": {
+  "type": "out_of_scope",
+  "category": "Robustness Queries",
+  "ref": {},
+  "status": "out_of_scope"
+ },
+ "Q60": {
+  "type": "premise_corrected",
+  "category": "Robustness Queries",
+  "ref": {},
+  "status": "premise_corrected",
+  "premise_value_pct": 9.538014465895719
+ },
+ "Q61": {
+  "type": "zero_value",
+  "category": "Robustness Queries",
+  "ref": {
+   "excavation_fuel_L_RP_0250_0300": 0.0
+  }
+ },
+ "Q62": {
+  "type": "not_found",
+  "category": "Robustness Queries",
+  "ref": {},
+  "status": "not_found"
+ }
+}

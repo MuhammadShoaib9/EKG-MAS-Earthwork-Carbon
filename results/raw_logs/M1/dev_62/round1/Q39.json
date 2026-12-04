@@ -1,0 +1,94 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q39",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:54+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"sensitivity\",\n  \"stage\": \"excavation\",\n  \"parameter\": \"FuelRate_Lph\",\n  \"change_pct\": 10.0,\n  \"delta_pct\": 10.0,\n  \"base_CO2_kg\": 634.85,\n  \"new_CO2_kg\": 698.34,\n  \"delta_CO2_kg\": 63.49,\n  \"impact_pct\": 10.0,\n  \"base_fuel_L\": 244.17,\n  \"new_fuel_L\": 268.59,\n  \"delta_fuel_L\": 24.42,\n  \"direction\": \"increase\"\n}",
+  "structured_output": {
+    "type": "sensitivity",
+    "stage": "excavation",
+    "parameter": "FuelRate_Lph",
+    "change_pct": 10.0,
+    "delta_pct": 10.0,
+    "base_CO2_kg": 634.85,
+    "new_CO2_kg": 698.34,
+    "delta_CO2_kg": 63.49,
+    "impact_pct": 10.0,
+    "base_fuel_L": 244.17,
+    "new_fuel_L": 268.59,
+    "delta_fuel_L": 24.42,
+    "direction": "increase"
+  },
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "run_sensitivity"
+  ],
+  "trace": {
+    "query": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+    "detected_intents": [
+      "sensitivity"
+    ],
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "run_sensitivity"
+    ],
+    "parameters": {
+      "stage": "excavation",
+      "parameter": "FuelRate_Lph",
+      "delta_pct": 10.0
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.01732159999664873,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0173,
+  "max_turns_reached": false,
+  "latency_s": 0.0305,
+  "non_db_s": 0.0132,
+  "ended": "2026-11-18T02:57:54+00:00"
+}

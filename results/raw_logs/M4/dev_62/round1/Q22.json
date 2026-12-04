@@ -1,0 +1,121 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q22",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare borrow hauling vs internal hauling emissions.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:06:01+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Borrow hauling emissions are significantly higher than internal hauling emissions. Here's the breakdown:\n\n- **Borrow Hauling:**\n  - CO2 Emissions: 4539.47 kg\n  - Fuel Consumption: 1745.95 L\n  - Share of Transport Emissions: 88.7%\n\n- **Internal Hauling:**\n  - CO2 Emissions: 578.55 kg\n  - Fuel Consumption: 222.52 L\n  - Share of Transport Emissions: 11.3%\n\nOverall, transport is the dominant stage, contributing 76.9% of the total project emissions.",
+  "structured_output": {
+    "raw_text": "Borrow hauling emissions are significantly higher than internal hauling emissions. Here's the breakdown:\n\n- **Borrow Hauling:**\n  - CO2 Emissions: 4539.47 kg\n  - Fuel Consumption: 1745.95 L\n  - Share of Transport Emissions: 88.7%\n\n- **Internal Hauling:**\n  - CO2 Emissions: 578.55 kg\n  - Fuel Consumption: 222.52 L\n  - Share of Transport Emissions: 11.3%\n\nOverall, transport is the dominant stage, contributing 76.9% of the total project emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Compare borrow hauling vs internal hauling emissions.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Compare borrow hauling vs internal hauling emissions.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'internal_vs_borrow'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0239,
+        "depth": 0
+      },
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0426,
+        "depth": 2
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0426,
+        "depth": 1
+      }
+    ],
+    "cypher_calls": 9,
+    "cypher_seconds": 0.03117000000202097,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"internal_vs_borrow\"}"
+          },
+          {
+            "agent": "EarthworkAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 2661,
+        "output_tokens": 176,
+        "total_tokens": 2837,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0bee07825bc9e2f4006afd242975d087d0bc964f36fd41870f",
+          "resp_0bee07825bc9e2f4006afd242b433087d096fedda64f819650"
+        ],
+        "request_ids": [
+          "req_ff7151a355e340d48f6ec47c2bbcd9d4",
+          "req_8d4f173729ed44479117d21713c69906"
+        ],
+        "request_seconds": [
+          1.7583,
+          2.2571
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 9,
+  "cypher_s": 0.0312,
+  "max_turns_reached": false,
+  "latency_s": 4.0632,
+  "non_db_s": 4.032,
+  "ended": "2026-11-18T04:06:05+00:00"
+}

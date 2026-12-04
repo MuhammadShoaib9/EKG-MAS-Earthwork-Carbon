@@ -1,0 +1,101 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q40",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "If the excavation load factor is improved by 18% through better scheduling, how much CO₂ is avoided?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:07:03+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: Improving the excavation load factor by 18% actually increases CO₂ emissions by 114.27 kg. This is because the tool interpreted the change as an increase in load factor, which led to higher emissions.",
+  "structured_output": {
+    "raw_text": "Correction: Improving the excavation load factor by 18% actually increases CO₂ emissions by 114.27 kg. This is because the tool interpreted the change as an increase in load factor, which led to higher emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "If the excavation load factor is improved by 18% through better scheduling, how much CO₂ is avoided?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "If the excavation load factor is improved by 18% through better scheduling, how much CO₂ is avoided?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "18.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.007860600017011166,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"excavation\",\"param\":\"LF\",\"delta_pct\":18}"
+          }
+        ],
+        "input_tokens": 2515,
+        "output_tokens": 73,
+        "total_tokens": 2588,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_05711f59ab00ef72006afd24676c3c87d0967858b88e5bcc42",
+          "resp_05711f59ab00ef72006afd246906ac87d0a5e8a56fcc4deec0"
+        ],
+        "request_ids": [
+          "req_e7b0d615621e42878eabbc5e5fa0c64c",
+          "req_3d624a9cb4184f648aeff0f845fbe1e9"
+        ],
+        "request_seconds": [
+          1.5367,
+          1.6328
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0079,
+  "max_turns_reached": false,
+  "latency_s": 3.1936,
+  "non_db_s": 3.1857,
+  "ended": "2026-11-18T04:07:06+00:00"
+}

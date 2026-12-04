@@ -1,0 +1,94 @@
+{
+  "run_id": "35f40256",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q40",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "If the excavation load factor is improved by 18% through better scheduling, how much CO₂ is avoided?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:03:56+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"sensitivity\",\n  \"stage\": \"excavation\",\n  \"parameter\": \"LF\",\n  \"change_pct\": 18.0,\n  \"delta_pct\": 18.0,\n  \"base_CO2_kg\": 634.85,\n  \"new_CO2_kg\": 749.13,\n  \"delta_CO2_kg\": 114.27,\n  \"impact_pct\": 18.0,\n  \"base_fuel_L\": 244.17,\n  \"new_fuel_L\": 288.13,\n  \"delta_fuel_L\": 43.95,\n  \"direction\": \"increase\"\n}",
+  "structured_output": {
+    "type": "sensitivity",
+    "stage": "excavation",
+    "parameter": "LF",
+    "change_pct": 18.0,
+    "delta_pct": 18.0,
+    "base_CO2_kg": 634.85,
+    "new_CO2_kg": 749.13,
+    "delta_CO2_kg": 114.27,
+    "impact_pct": 18.0,
+    "base_fuel_L": 244.17,
+    "new_fuel_L": 288.13,
+    "delta_fuel_L": 43.95,
+    "direction": "increase"
+  },
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "run_sensitivity"
+  ],
+  "trace": {
+    "query": "If the excavation load factor is improved by 18% through better scheduling, how much CO₂ is avoided?",
+    "detected_intents": [
+      "sensitivity"
+    ],
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "run_sensitivity"
+    ],
+    "parameters": {
+      "stage": "excavation",
+      "parameter": "LF",
+      "delta_pct": 18.0
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "If the excavation load factor is improved by 18% through better scheduling, how much CO₂ is avoided?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "18.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.008191000000806525,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0082,
+  "max_turns_reached": false,
+  "latency_s": 0.0213,
+  "non_db_s": 0.0131,
+  "ended": "2026-11-18T08:03:56+00:00"
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "bf9a9100",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q3",
+  "category": "Project-Level Aggregate Queries",
+  "query": "How many litres of diesel does the whole project burn?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:10:52+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To calculate the total diesel consumption for the project, we need to sum the diesel used in transport, compaction, and excavation tasks. Let's calculate each component step by step.\n\n### Transport Fuel Calculation\n\n#### Internal Transport Tasks\n\n1. **TT_INTERNAL_RP_0350_0395p24**\n   - Volume (loose): 99.264 m³\n   - Capacity: 18.0 m³ (TractorScraper)\n   - Trips: \\( N = \\lceil \\frac{99.264}{18.0} \\rceil = 6 \\)\n   - One-way distance: 22.62 m\n   - Round-trip distance: 45.24 m\n   - Speed loaded: 4.0 m/s\n   - Speed empty: 8.0 m/s\n   - Fuel rate: 40.0 L/h\n   - Load factor loaded: 0.4\n   - Load factor empty: 0.75\n\n   \\[\n   t_{\\text{loaded}} = \\frac{22.62}{4.0} / 3600 = 0.00157 \\text{ hours}\n   \\]\n   \\[\n   t_{\\text{empty}} = \\frac{22.62}{8.0} / 3600 = 0.00079 \\text{ hours}\n   \\]\n   \\[\n   F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.3024 \\text{ L}\n   \\]\n\n2. **TT_INTERNAL_RP_0200_0250**\n   - Volume (loose): 7127.544 m³\n   - Trips: \\( N = \\lceil \\frac{7127.544}{18.0} \\rceil = 396 \\)\n   - One-way distance: 198.883 m\n   - Round-trip distance: 397.766 m\n\n   \\[\n   t_{\\text{loaded}} = \\frac{198.883}{4.0} / 3600 = 0.0138 \\text{ hours}\n   \\]\n   \\[\n   t_{\\text{empty}} = \\frac{198.883}{8.0} / 3600 = 0.0069 \\text{ hours}\n   \\]\n   \\[\n   F = 396 \\times 40.0 \\times (0.4 \\times 0.0138 + 0.75 \\times 0.0069) = 219.456 \\text{ L}\n   \\]\n\n3. **TT_INTERNAL_RP_0100_0150**\n   - Volume (loose): 1268.229 m³\n   - Trips: \\( N = \\lceil \\frac{1268.229}{18.0} \\rceil = 71 \\)\n   - One-way distance: 28.573 m\n   - Round-trip distance: 57.146 m\n\n   \\[\n   t_{\\text{loaded}} = \\frac{28.573}{4.0} / 3600 = 0.00198 \\text{ hours}\n   \\]\n   \\[\n   t_{\\text{empty}} = \\frac{28.573}{8.0} / 3600 = 0.00099 \\text{ hours}\n   \\]\n   \\[\n   F = 71 \\times 40.0 \\times (0.4 \\times 0.00198 + 0.75 \\times 0.00099) = 3.577 \\text{ L}\n   \\]\n\n4. **TT_INTERNAL_RP_0150_0200**\n   - Volume (loose): 3996.24 m³\n   - Trips: \\( N = \\lceil \\frac{3996.24}{18.0} \\rceil = 223 \\)\n   - One-way distance: 98.285 m\n   - Round-trip distance: 196.57 m\n\n   \\[\n   t_{\\text{loaded}} = \\frac{98.285}{4.0} / 3600 = 0.00682 \\text{ hours}\n   \\]\n   \\[\n   t_{\\text{empty}} = \\frac{98.285}{8.0} / 3600 = 0.00341 \\text{ hours}\n   \\]\n   \\[\n   F = 223 \\times 40.0 \\times (0.4 \\times 0.00682 + 0.75 \\times 0.00341) = 49.392 \\text{ L}\n   \\]\n\n5. **TT_INTERNAL_RP_0050_0100**\n   - Volume (loose): 132.851 m³\n   - Trips: \\( N = \\lceil \\frac{132.851}{18.0} \\rceil = 8 \\)\n   - One-way distance: 25.0 m\n   - Round-trip distance: 50.0 m\n\n   \\[\n   t_{\\text{loaded}} = \\frac{25.0}{4.0} / 3600 = 0.00174 \\text{ hours}\n   \\]\n   \\[\n   t_{\\text{empty}} = \\frac{25.0}{8.0} / 3600 = 0.00087 \\text{ hours}\n   \\]\n   \\[\n   F = 8 \\times 40.0 \\times (0.4 \\times 0.00174 + 0.75 \\times 0.00087) = 0.4032 \\text{ L}\n   \\]\n\n6. **TT_INTERNAL_RP_0000_0050**\n   - Volume (loose): 220.624 m³\n   - Trips: \\( N = \\lceil \\frac{220.624}{18.0} \\rceil = 13 \\)\n   - One-way distance: 25.0 m\n   - Round-trip distance: 50.0 m\n\n   \\[\n   t_{\\text{loaded}} = \\frac{25.0}{4.0} / 3600 = 0.00174 \\text{ hours}\n   \\]\n   \\[\n   t_{\\text{empty}} = \\frac{25.0}{8.0} / 3600 = 0.00087 \\text{ hours}\n   \\]\n   \\[\n   F = 13 \\times 40.0 \\times (0.4 \\times 0.00174 + 0.75 \\times 0.00087) = 0.6552 \\text{ L}\n   \\]\n\n#### Borrow Transport Tasks\n\n1. **TT_BORROW_RP_0350_0395p24**\n   - Volume (loose): 2466.595 m³\n   - Capacity: 25.0 m³ (ArticulatedDumpTruck)\n   - Trips: \\( N = \\lceil \\frac{2466.595}{25.0} \\rceil = 99 \\)\n   - One-way distance: 5000.0 m\n   - Round-trip distance: 10000.0 m\n   - Speed loaded: 8.0 m/s\n   - Speed empty: 12.0 m/s\n   - Fuel rate: 20.0 L/h\n   - Load factor loaded: 0.25\n   - Load factor empty: 0.5\n\n   \\[\n   t_{\\text{loaded}} = \\frac{5000.0}{8.0} / 3600 = 0.1736 \\text{ hours}\n   \\]\n   \\[\n   t_{\\text{empty}} = \\frac{5000.0}{12.0} / 3600 = 0.1157 \\text{ hours}\n   \\]\n   \\[\n   F = 99 \\times 20.0 \\times (0.25 \\times 0.1736 + 0.5 \\times 0.1157) = 1181.64 \\text{ L}\n   \\]\n\n2. **TT_BORROW_RP_0200_0250**\n   - Volume (loose): 1606.12 m³\n   - Trips: \\( N = \\lceil \\frac{1606.12}{25.0} \\rceil = 65 \\)\n\n   \\[\n   F = 65 \\times 20.0 \\times (0.25 \\times 0.1736 + 0.5 \\times 0.1157) = 775.8 \\text{ L}\n   \\]\n\n3. **TT_BORROW_RP_0300_0350**\n   - Volume (loose): 8144.607 m³\n   - Trips: \\( N = \\lceil \\frac{8144.607}{25.0} \\rceil = 326 \\)\n\n   \\[\n   F = 326 \\times 20.0 \\times (0.25 \\times 0.1736 + 0.5 \\times 0.1157) = 3890.16 \\text{ L}\n   \\]\n\n4. **TT_BORROW_RP_0250_0300**\n   - Volume (loose): 9295.954 m³\n   - Trips: \\( N = \\lceil \\frac{9295.954}{25.0} \\rceil = 372 \\)\n\n   \\[\n   F = 372 \\times 20.0 \\times (0.25 \\times 0.1736 + 0.5 \\times 0.1157) = 4440.48 \\text{ L}\n   \\]\n\n### Compaction Fuel Calculation\n\n#### CUT Compaction\n\n1. **COMPACT_CUT_RP_0350_0395p24**\n   - Treated volume: 47.50305 m³\n   - Width: 1.68 m\n   - Speed: 12.0 km/h\n   - Thickness: 150 mm\n   - Passes: 6\n   - Fuel rate: 8.0 L/h\n   - Load factor: 0.495\n\n   \\[\n   P = \\frac{1.68 \\times 12.0 \\times 150}{6} = 504.0 \\text{ m}^3/\\text{h}\n   \\]\n   \\[\n   T = \\frac{47.50305}{504.0} = 0.0943 \\text{ hours}\n   \\]\n   \\[\n   F = 8.0 \\times 0.495 \\times 0.0943 = 0.373 \\text{ L}\n   \\]\n\n2. **COMPACT_CUT_RP_0200_0250**\n   - Treated volume: 52.5 m³\n\n   \\[\n   T = \\frac{52.5}{504.0} = 0.1042 \\text{ hours}\n   \\]\n   \\[\n   F = 8.0 \\times 0.495 \\times 0.1042 = 0.412 \\text{ L}\n   \\]\n\n3. **COMPACT_CUT_RP_0100_0150**\n   - Treated volume: 52.5 m³\n\n   \\[\n   F = 0.412 \\text{ L}\n   \\]\n\n4. **COMPACT_CUT_RP_0150_0200**\n   - Treated volume: 52.5 m³\n\n   \\[\n   F = 0.412 \\text{ L}\n   \\]\n\n5. **COMPACT_CUT_RP_0050_0100**\n   - Treated volume: 52.5 m³\n\n   \\[\n   F = 0.412 \\text{ L}\n   \\]\n\n6. **COMPACT_CUT_RP_0000_0050**\n   - Treated volume: 52.5 m³\n\n   \\[\n   F = 0.412 \\text{ L}\n   \\]\n\n#### FILL Compaction\n\n1. **COMPACT_FILL_RP_0350_0395p24**\n   - Treated volume: 1847.418 m³\n   - Width: 2.13 m\n   - Speed: 10.0 km/h\n   - Thickness: 100 mm\n   - Passes: 6\n   - Fuel rate: 10.0 L/h\n   - Load factor: 0.495\n\n   \\[\n   P = \\frac{2.13 \\times 10.0 \\times 100}{6} = 355.0 \\text{ m}^3/\\text{h}\n   \\]\n   \\[\n   T = \\frac{1847.418}{355.0} = 5.204 \\text{ hours}\n   \\]\n   \\[\n   F = 10.0 \\times 0.495 \\times 5.204 = 25.76 \\text{ L}\n   \\]\n\n2. **COMPACT_FILL_RP_0200_0250**\n   - Treated volume: 6288.238 m³\n\n   \\[\n   T = \\frac{6288.238}{355.0} = 17.71 \\text{ hours}\n   \\]\n   \\[\n   F = 10.0 \\times 0.495 \\times 17.71 = 87.63 \\text{ L}\n   \\]\n\n3. **COMPACT_FILL_RP_0100_0150**\n   - Treated volume: 913.125 m³\n\n   \\[\n   T = \\frac{913.125}{355.0} = 2.572 \\text{ hours}\n   \\]\n   \\[\n   F = 10.0 \\times 0.495 \\times 2.572 = 12.73 \\text{ L}\n   \\]\n\n4. **COMPACT_FILL_RP_0150_0200**\n   - Treated volume: 2877.293 m³\n\n   \\[\n   T = \\frac{2877.293}{355.0} = 8.104 \\text{ hours}\n   \\]\n   \\[\n   F = 10.0 \\times 0.495 \\times 8.104 = 40.08 \\text{ L}\n   \\]\n\n5. **COMPACT_FILL_RP_0050_0100**\n   - Treated volume: 95.653 m³\n\n   \\[\n   T = \\frac{95.653}{355.0} = 0.269 \\text{ hours}\n   \\]\n   \\[\n   F = 10.0 \\times 0.495 \\times 0.269 = 1.33 \\text{ L}\n   \\]\n\n6. **COMPACT_FILL_RP_0300_0350**\n   - Treated volume: 5864.117 m³\n\n   \\[\n   T = \\frac{5864.117}{355.0} = 16.52 \\text{ hours}\n   \\]\n   \\[\n   F = 10.0 \\times 0.495 \\times 16.52 = 81.76 \\text{ L}\n   \\]\n\n7. **COMPACT_FILL_RP_0250_0300**\n   - Treated volume: 6693.087 m³\n\n   \\[\n   T = \\frac{6693.087}{355.0} = 18.85 \\text{ hours}\n   \\]\n   \\[\n   F = 10.0 \\times 0.495 \\times 18.85 = 93.34 \\text{ L}\n   \\]\n\n8. **COMPACT_FILL_RP_0000_0050**\n   - Treated volume: 158.849 m³\n\n   \\[\n   T = \\frac{158.849}{355.0} = 0.447 \\text{ hours}\n   \\]\n   \\[\n   F = 10.0 \\times 0.495 \\times 0.447 = 2.21 \\text{ L}\n   \\]\n\n### Excavation Fuel Calculation\n\n1. **EXC_RP_0350_0395p24**\n   - Cut volume: 79.411 m³\n   - Bucket capacity: 3.2 m³\n   - Passes: \\( \\frac{79.411}{3.2} = 24.816 \\)\n   - Cycle time: 0.32 min\n   - Work hours: \\( \\frac{24.816 \\times 0.32}{60} = 0.1325 \\text{ hours} \\)\n   - Total hours: \\( \\frac{0.1325}{0.6} = 0.2208 \\text{ hours} \\)\n   - Fuel rate: 39.7 L/h\n   - Load factor: 0.51\n\n   \\[\n   F = 39.7 \\times (0.1 \\times 0.25 + 0.25 \\times 0.15 + 0.6 \\times 0.6) \\times 0.51 \\times 0.2208 = 2.23 \\text{ L}\n   \\]\n\n2. **EXC_RP_0200_0250**\n   - Cut volume: 0.537 m³\n\n   \\[\n   F = 0.015 \\text{ L}\n   \\]\n\n3. **EXC_RP_0100_0150**\n   - Cut volume: 869.589 m³\n\n   \\[\n   F = 24.42 \\text{ L}\n   \\]\n\n4. **EXC_RP_0150_0200**\n   - Cut volume: 73.118 m³\n\n   \\[\n   F = 2.05 \\text{ L}\n   \\]\n\n5. **EXC_RP_0050_0100**\n   - Cut volume: 3500.662 m³\n\n   \\[\n   F = 98.24 \\text{ L}\n   \\]\n\n6. **EXC_RP_0000_0050**\n   - Cut volume: 5752.485 m³\n\n   \\[\n   F = 161.4 \\text{ L}\n   \\]\n\n### Total Diesel Consumption\n\nSumming all the calculated fuel consumptions:\n\n- Transport: \\( 0.3024 + 219.456 + 3.577 + 49.392 + 0.4032 + 0.6552 + 1181.64 + 775.8 + 3890.16 + 4440.48 = 9561.865 \\text{ L} \\)\n- Compaction: \\( 0.373 + 0.412 + 0.412 + 0.412 + 0.412 + 0.412 + 25.76 + 87.63 + 12.73 + 40.08 + 1.33 + 81.76 + 93.34 + 2.21 = 347.36 \\text{ L} \\)\n- Excavation: \\( 2.23 + 0.015 + 24.42 + 2.05 + 98.24 + 161.4 = 288.355 \\text{ L} \\)\n\nTotal diesel consumption: \\( 9561.865 + 347.36 + 288.355 = 10197.58 \\text{ L} \\)\n\nThe whole project burns approximately 10197.58 litres of diesel.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "How many litres of diesel does the whole project burn?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18756,
+        "output_tokens": 4155,
+        "total_tokens": 22911,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0bc824fbd0ac1e31006afd254cf36887d095c163228ecc2d27"
+        ],
+        "request_ids": [
+          "req_aa9465656e244276a99d1f43b69bd863"
+        ],
+        "request_seconds": [
+          26.6349
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 26.64,
+  "non_db_s": 26.64,
+  "ended": "2026-11-18T04:11:19+00:00"
+}

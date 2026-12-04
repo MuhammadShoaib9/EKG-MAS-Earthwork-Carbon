@@ -1,0 +1,83 @@
+{
+  "run_id": "215e2ca4",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q4",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What is the total transport CO₂ for the project?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:25:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"stage_total\",\n  \"stage\": \"transport\",\n  \"total_CO2_kg\": 5118.02,\n  \"total_CO2_tonne\": 5.118,\n  \"total_fuel_L\": 1968.47,\n  \"emission_factor_kgCO2_per_L\": 2.6\n}",
+  "structured_output": {
+    "type": "stage_total",
+    "stage": "transport",
+    "total_CO2_kg": 5118.02,
+    "total_CO2_tonne": 5.118,
+    "total_fuel_L": 1968.47,
+    "emission_factor_kgCO2_per_L": 2.6
+  },
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "calculate_transport_co2"
+  ],
+  "trace": {
+    "query": "What is the total transport CO₂ for the project?",
+    "detected_intents": [
+      "transport"
+    ],
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "calculate_transport_co2"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total transport CO₂ for the project?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0152,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.010075900034280494,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0101,
+  "max_turns_reached": false,
+  "latency_s": 0.0155,
+  "non_db_s": 0.0054,
+  "ended": "2026-11-18T06:25:49+00:00"
+}

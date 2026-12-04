@@ -1,0 +1,82 @@
+{
+  "run_id": "43caa9e6",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q61",
+  "category": "Robustness Queries",
+  "query": "What is the excavation fuel consumption for RP_0250_0300?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:47:09+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The excavation fuel consumption for RP_0250_0300 cannot be calculated because the task EXC_RP_0250_0300 is not active (IsActive=False). Therefore, no excavation is performed for this road part, and no fuel consumption is recorded.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "What is the excavation fuel consumption for RP_0250_0300?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18760,
+        "output_tokens": 55,
+        "total_tokens": 18815,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0332fb7fb209d75e006afd57fda94c87d08ea80cb7c583df9d"
+        ],
+        "request_ids": [
+          "req_0cb85ffdc1cf4e138a85050934e937fe"
+        ],
+        "request_seconds": [
+          2.3604
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 2.3622,
+  "non_db_s": 2.3622,
+  "ended": "2026-11-18T07:47:11+00:00"
+}

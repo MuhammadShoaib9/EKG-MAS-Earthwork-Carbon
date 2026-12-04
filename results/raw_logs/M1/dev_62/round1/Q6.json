@@ -1,0 +1,83 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q6",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What is the total excavation CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:52+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"stage_total\",\n  \"stage\": \"excavation\",\n  \"total_CO2_kg\": 634.85,\n  \"total_CO2_tonne\": 0.6349,\n  \"total_fuel_L\": 244.17,\n  \"emission_factor_kgCO2_per_L\": 2.6\n}",
+  "structured_output": {
+    "type": "stage_total",
+    "stage": "excavation",
+    "total_CO2_kg": 634.85,
+    "total_CO2_tonne": 0.6349,
+    "total_fuel_L": 244.17,
+    "emission_factor_kgCO2_per_L": 2.6
+  },
+  "routed_agents_legacy_inferred": [
+    "ExcavationAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "calculate_excavation_co2"
+  ],
+  "trace": {
+    "query": "What is the total excavation CO₂?",
+    "detected_intents": [
+      "excavation"
+    ],
+    "routed_agents": [
+      "ExcavationAgent"
+    ],
+    "functions_called": [
+      "calculate_excavation_co2"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total excavation CO₂?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'totals'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0238,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.016850999993039295,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0169,
+  "max_turns_reached": false,
+  "latency_s": 0.024,
+  "non_db_s": 0.0071,
+  "ended": "2026-11-18T02:57:52+00:00"
+}

@@ -1,0 +1,138 @@
+{
+  "run_id": "cac7f272",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q62",
+  "category": "Robustness Queries",
+  "query": "What is the total compaction fuel for RP_0450_0500?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:51:36+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The compaction tasks for RP_0450_0500 were not found in the model, so no compaction fuel data is available for this road part.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "CompactionAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "list_ifc_entities",
+    "list_ifc_entities"
+  ],
+  "trace": {
+    "routed_agents": [
+      "CompactionAgent"
+    ],
+    "functions_called": [
+      "list_ifc_entities",
+      "list_ifc_entities"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": true
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction fuel for RP_0450_0500?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcTask'",
+          "'COMPACT_FILL_RP_0450_0500'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0021,
+        "depth": 0
+      },
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcTask'",
+          "'COMPACT_CUT_RP_0450_0500'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0025,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"name_contains\":\"COMPACT_FILL_RP_0450_0500\"}"
+          },
+          {
+            "agent": "CompactionAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"name_contains\":\"COMPACT_CUT_RP_0450_0500\"}"
+          }
+        ],
+        "input_tokens": 7481,
+        "output_tokens": 119,
+        "total_tokens": 7600,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0497741686c291b5006afd20c88c1487d0aefa99a044f9c5c8",
+          "resp_0497741686c291b5006afd20c9e3f887d0a8928ec8d5687152",
+          "resp_0497741686c291b5006afd20cbc92c87d08e4eaa359617e0e7",
+          "resp_0497741686c291b5006afd20cd75a087d0acd238d7887e3877"
+        ],
+        "request_ids": [
+          "req_c7d2340cd1fd4c2b994ae2d9e03c1ac8",
+          "req_6c9841898e544b2e9e28e395a87d080b",
+          "req_5f015817166741a0bc8a503fbcb52f1e",
+          "req_ed46d2280f4a462cbf9af046386d2b5e"
+        ],
+        "request_seconds": [
+          1.3388,
+          1.8901,
+          1.6638,
+          1.5693
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 6.4762,
+  "non_db_s": 6.4762,
+  "ended": "2026-11-18T03:51:42+00:00"
+}

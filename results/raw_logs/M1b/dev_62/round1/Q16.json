@@ -1,0 +1,110 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q16",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show excavation fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:00:21+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here is the breakdown of excavation fuel and CO₂ emissions per task:\n\n1. **Task: EXC_RP_0000_0050**\n   - Road Part: RP_0000_0050\n   - Resource: Excavator Medium\n   - Cut Volume: 5752.48 m³\n   - Operating Hours: 15.98\n   - Fuel: 136.69 L\n   - CO₂: 355.4 kg\n\n2. **Task: EXC_RP_0050_0100**\n   - Road Part: RP_0050_0100\n   - Resource: Excavator Medium\n   - Cut Volume: 3500.66 m³\n   - Operating Hours: 9.72\n   - Fuel: 83.18 L\n   - CO₂: 216.28 kg\n\n3. **Task: EXC_RP_0100_0150**\n   - Road Part: RP_0100_0150\n   - Resource: Excavator Medium\n   - Cut Volume: 869.59 m³\n   - Operating Hours: 2.42\n   - Fuel: 20.66 L\n   - CO₂: 53.72 kg\n\n4. **Task: EXC_RP_0150_0200**\n   - Road Part: RP_0150_0200\n   - Resource: Excavator Medium\n   - Cut Volume: 73.12 m³\n   - Operating Hours: 0.2\n   - Fuel: 1.74 L\n   - CO₂: 4.52 kg\n\n5. **Task: EXC_RP_0200_0250**\n   - Road Part: RP_0200_0250\n   - Resource: Excavator Medium\n   - Cut Volume: 0.54 m³\n   - Operating Hours: 0.0\n   - Fuel: 0.01 L\n   - CO₂: 0.03 kg\n\n6. **Task: EXC_RP_0250_0300**\n   - Road Part: RP_0250_0300\n   - Resource: Excavator Medium\n   - Cut Volume: 0.0 m³\n   - Operating Hours: 0.0\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n7. **Task: EXC_RP_0300_0350**\n   - Road Part: RP_0300_0350\n   - Resource: Excavator Medium\n   - Cut Volume: 0.0 m³\n   - Operating Hours: 0.0\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n8. **Task: EXC_RP_0350_0395p24**\n   - Road Part: RP_0350_0395p24\n   - Resource: Excavator Medium\n   - Cut Volume: 79.41 m³\n   - Operating Hours: 0.22\n   - Fuel: 1.89 L\n   - CO₂: 4.91 kg\n\nTotal CO₂ emissions: 634.85 kg  \nTotal fuel consumption: 244.17 L",
+  "structured_output": {
+    "raw_text": "Here is the breakdown of excavation fuel and CO₂ emissions per task:\n\n1. **Task: EXC_RP_0000_0050**\n   - Road Part: RP_0000_0050\n   - Resource: Excavator Medium\n   - Cut Volume: 5752.48 m³\n   - Operating Hours: 15.98\n   - Fuel: 136.69 L\n   - CO₂: 355.4 kg\n\n2. **Task: EXC_RP_0050_0100**\n   - Road Part: RP_0050_0100\n   - Resource: Excavator Medium\n   - Cut Volume: 3500.66 m³\n   - Operating Hours: 9.72\n   - Fuel: 83.18 L\n   - CO₂: 216.28 kg\n\n3. **Task: EXC_RP_0100_0150**\n   - Road Part: RP_0100_0150\n   - Resource: Excavator Medium\n   - Cut Volume: 869.59 m³\n   - Operating Hours: 2.42\n   - Fuel: 20.66 L\n   - CO₂: 53.72 kg\n\n4. **Task: EXC_RP_0150_0200**\n   - Road Part: RP_0150_0200\n   - Resource: Excavator Medium\n   - Cut Volume: 73.12 m³\n   - Operating Hours: 0.2\n   - Fuel: 1.74 L\n   - CO₂: 4.52 kg\n\n5. **Task: EXC_RP_0200_0250**\n   - Road Part: RP_0200_0250\n   - Resource: Excavator Medium\n   - Cut Volume: 0.54 m³\n   - Operating Hours: 0.0\n   - Fuel: 0.01 L\n   - CO₂: 0.03 kg\n\n6. **Task: EXC_RP_0250_0300**\n   - Road Part: RP_0250_0300\n   - Resource: Excavator Medium\n   - Cut Volume: 0.0 m³\n   - Operating Hours: 0.0\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n7. **Task: EXC_RP_0300_0350**\n   - Road Part: RP_0300_0350\n   - Resource: Excavator Medium\n   - Cut Volume: 0.0 m³\n   - Operating Hours: 0.0\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n8. **Task: EXC_RP_0350_0395p24**\n   - Road Part: RP_0350_0395p24\n   - Resource: Excavator Medium\n   - Cut Volume: 79.41 m³\n   - Operating Hours: 0.22\n   - Fuel: 1.89 L\n   - CO₂: 4.91 kg\n\nTotal CO₂ emissions: 634.85 kg  \nTotal fuel consumption: 244.17 L"
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show excavation fuel and CO₂ per task.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show excavation fuel and CO₂ per task.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'by_task'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0129,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.006456400005845353,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"by_task\"}"
+          }
+        ],
+        "input_tokens": 1684,
+        "output_tokens": 717,
+        "total_tokens": 2401,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_01876546ccd46fa6006afd14c5e2c887d0b3494cd5433f0994",
+          "resp_01876546ccd46fa6006afd14c7ab3c87d0985dd1d5238e69a2",
+          "resp_01876546ccd46fa6006afd14c8fcc087d0b0ea6c77fb9c5d7e"
+        ],
+        "request_ids": [
+          "req_4e4f5b79a7ef49a1b576d253e5b0f93c",
+          "req_ea16b459784e4815b23cf50edf0b1335",
+          "req_ddf572d5942942608d0cd8ae01eb47a4"
+        ],
+        "request_seconds": [
+          1.8075,
+          1.2919,
+          4.21
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0065,
+  "max_turns_reached": false,
+  "latency_s": 7.3292,
+  "non_db_s": 7.3227,
+  "ended": "2026-11-18T03:00:28+00:00"
+}

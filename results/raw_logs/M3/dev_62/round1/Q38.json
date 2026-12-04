@@ -1,0 +1,109 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q38",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:01:14+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "A 12% increase in the compaction load factor results in an additional 108.38 kg of CO₂ emissions and 41.68 liters of fuel consumption.",
+  "structured_output": {
+    "raw_text": "A 12% increase in the compaction load factor results in an additional 108.38 kg of CO₂ emissions and 41.68 liters of fuel consumption."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "12.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.013500900007784367,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "SensitivityAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "SensitivityAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "SensitivityAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"compaction\",\"param\":\"LF\",\"delta_pct\":12}"
+          }
+        ],
+        "input_tokens": 2066,
+        "output_tokens": 76,
+        "total_tokens": 2142,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_08415e993e8e58de006afd230a7ec887d0912ae7c1b6572890",
+          "resp_08415e993e8e58de006afd230bd6ec87d0b3226d6dc393f644",
+          "resp_08415e993e8e58de006afd230dae8c87d08da634ee1372c987"
+        ],
+        "request_ids": [
+          "req_9b00fb07f47e4d0fb076edb4d5445a79",
+          "req_404da7bc4f0c4520ad9be7f644da10ae",
+          "req_56249d98319d4654b2f3c243cce3a42f"
+        ],
+        "request_seconds": [
+          1.3599,
+          1.5719,
+          2.4392
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0135,
+  "max_turns_reached": false,
+  "latency_s": 5.4023,
+  "non_db_s": 5.3888,
+  "ended": "2026-11-18T04:01:19+00:00"
+}

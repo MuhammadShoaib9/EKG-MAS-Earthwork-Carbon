@@ -1,0 +1,94 @@
+{
+  "run_id": "215e2ca4",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q35",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:25:50+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Load Factor in Project Shahzad means actual working time divided by total operating time. It is a time-efficiency ratio, not payload divided by capacity. Under the implemented model, increasing Load Factor increases fuel use and CO2.\n\n{\n  \"type\": \"sensitivity\",\n  \"stage\": \"transport\",\n  \"parameter\": \"LF_Empty\",\n  \"change_pct\": -10.0,\n  \"delta_pct\": -10.0,\n  \"base_CO2_kg\": 5118.02,\n  \"new_CO2_kg\": 4830.63,\n  \"delta_CO2_kg\": -287.39,\n  \"impact_pct\": -5.62,\n  \"base_fuel_L\": 1968.47,\n  \"new_fuel_L\": 1857.93,\n  \"delta_fuel_L\": -110.54,\n  \"direction\": \"decrease\"\n}",
+  "structured_output": {
+    "type": "sensitivity",
+    "stage": "transport",
+    "parameter": "LF_Empty",
+    "change_pct": -10.0,
+    "delta_pct": -10.0,
+    "base_CO2_kg": 5118.02,
+    "new_CO2_kg": 4830.63,
+    "delta_CO2_kg": -287.39,
+    "impact_pct": -5.62,
+    "base_fuel_L": 1968.47,
+    "new_fuel_L": 1857.93,
+    "delta_fuel_L": -110.54,
+    "direction": "decrease"
+  },
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "run_sensitivity"
+  ],
+  "trace": {
+    "query": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+    "detected_intents": [
+      "sensitivity"
+    ],
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "run_sensitivity"
+    ],
+    "parameters": {
+      "stage": "transport",
+      "parameter": "LF_Empty",
+      "delta_pct": -10.0
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.009572099981596693,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0096,
+  "max_turns_reached": false,
+  "latency_s": 0.0199,
+  "non_db_s": 0.0103,
+  "ended": "2026-11-18T06:25:50+00:00"
+}

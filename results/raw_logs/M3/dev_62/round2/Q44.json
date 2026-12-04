@@ -1,0 +1,90 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q44",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:27:02+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The effect of changes in round-trip distance and loaded speed on transport CO₂ is not directly modeled in the available tools. Therefore, I can't provide specific numbers for this scenario.",
+  "structured_output": {
+    "raw_text": "The effect of changes in round-trip distance and loaded speed on transport CO₂ is not directly modeled in the available tools. Therefore, I can't provide specific numbers for this scenario."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously in",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [],
+        "input_tokens": 792,
+        "output_tokens": 50,
+        "total_tokens": 842,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_006f8b8dd79f8250006afd5346547887d09bec95439575da45",
+          "resp_006f8b8dd79f8250006afd5347cb2887d083de274fc0a95c1c"
+        ],
+        "request_ids": [
+          "req_7a839b15f129429e81c7b176129c3361",
+          "req_928a2d7439274ad491cd6c081b9b8769"
+        ],
+        "request_seconds": [
+          1.4633,
+          1.9683
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 3.4364,
+  "non_db_s": 3.4364,
+  "ended": "2026-11-18T07:27:05+00:00"
+}

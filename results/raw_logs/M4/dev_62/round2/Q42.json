@@ -1,0 +1,156 @@
+{
+  "run_id": "2ade2f16",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q42",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:31:15+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Improving the \"FuelRate_Lph\" parameter by 10% yields the greatest CO₂ saving in the compaction stage, with a reduction of 90.32 kg of CO₂.",
+  "structured_output": {
+    "raw_text": "Improving the \"FuelRate_Lph\" parameter by 10% yields the greatest CO₂ saving in the compaction stage, with a reduction of 90.32 kg of CO₂."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "favourable_sweep_payload",
+        "args": [
+          "'compaction'",
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.1261,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 24,
+    "cypher_seconds": 0.059574499988229945,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_favourable_sweep",
+            "arguments": "{\"stage\":\"compaction\",\"magnitude_pct\":10.0}"
+          }
+        ],
+        "input_tokens": 4186,
+        "output_tokens": 69,
+        "total_tokens": 4255,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_084966f926773bf8006afd544433f087d0a982e83af4d5e722",
+          "resp_084966f926773bf8006afd5445eda487d096466a8eb3c97fd4"
+        ],
+        "request_ids": [
+          "req_10465182f2214902a9573f66c1f30517",
+          "req_49941b810ce54c0eacb057da1cee8906"
+        ],
+        "request_seconds": [
+          1.601,
+          2.3549
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 24,
+  "cypher_s": 0.0596,
+  "max_turns_reached": false,
+  "latency_s": 4.0875,
+  "non_db_s": 4.0279,
+  "ended": "2026-11-18T07:31:20+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "cac7f272",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q29",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which roadpart has the lowest CO₂ across all stages, and how does it compare to the hotspot zone?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:39:38+00:00",
+  "error": "Max turns (10) exceeded",
+  "error_type": "MaxTurnsExceeded",
+  "answer_text": "",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {},
+  "fallback_llm_used": false,
+  "max_turns_reached": true,
+  "output_limit_reached": false,
+  "latency_s": 23.6747,
+  "ended": "2026-11-18T03:40:01+00:00"
+}

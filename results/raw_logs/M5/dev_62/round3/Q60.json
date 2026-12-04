@@ -1,0 +1,82 @@
+{
+  "run_id": "e2520871",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q60",
+  "category": "Robustness Queries",
+  "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:22:52+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: The extract does not provide specific CO2 emissions for each task, so I cannot determine if excavation is the largest emitter or calculate its share of total project CO2.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Since excavation is the largest emitter, what is its share of total project CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18762,
+        "output_tokens": 36,
+        "total_tokens": 18798,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0dc73ed5981090c1006afd6e6ca51487d08ec13d1cbc48f2c0"
+        ],
+        "request_ids": [
+          "req_e909a72b111c4b089cca16975920ba12"
+        ],
+        "request_seconds": [
+          1.6618
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 1.6688,
+  "non_db_s": 1.6688,
+  "ended": "2026-11-18T09:22:54+00:00"
+}

@@ -1,0 +1,707 @@
+{
+ "T1": {
+  "status": null,
+  "fields": [
+   {
+    "name": "total_CO2_kg",
+    "value": 4275.622453571428,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "total_fuel_L",
+    "value": 1644.4701744505494,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Project-Level Aggregate",
+  "type": "normal",
+  "question": "What is the total carbon emission for this trench project?"
+ },
+ "T2": {
+  "fields": [
+   {
+    "name": "RoadPart",
+    "value": "S4-305",
+    "kind": "str",
+    "key": true,
+    "any_of": [
+     "S4-305"
+    ]
+   },
+   {
+    "name": "CO2_kg",
+    "value": 401.4128,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "Fuel_L",
+    "value": 154.38953846153845,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "driver",
+    "value": "cut volume",
+    "kind": "str",
+    "key": true,
+    "any_of": [
+     "cut volume",
+     "work mode"
+    ]
+   }
+  ],
+  "category": "Comparative and Hotspot",
+  "type": "normal",
+  "question": "Which trench has the highest excavation carbon and what parameter drives it?",
+  "status": null
+ },
+ "T3": {
+  "fields": [
+   {
+    "name": "Fuel_Idle_L",
+    "value": 55.89107692307692,
+    "unit": "L",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "Fuel_Move_L",
+    "value": 83.83661538461538,
+    "unit": "L",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "Fuel_Work_L",
+    "value": 726.584,
+    "unit": "L",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "CO2_Idle_kg",
+    "value": 145.3168,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "CO2_Move_kg",
+    "value": 217.9752,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "CO2_Work_kg",
+    "value": 1889.1183999999998,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "excavation_CO2_kg",
+    "value": 2252.4103999999993,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Disaggregated Breakdown",
+  "type": "normal",
+  "question": "Show the excavation fuel split by work mode.",
+  "status": null
+ },
+ "T4": {
+  "status": "invalid_input",
+  "fields": [],
+  "category": "Robustness",
+  "type": "invalid_input",
+  "question": "If haul distance falls by 150%, what happens?"
+ },
+ "T5": {
+  "fields": [
+   {
+    "name": "transport_CO2_kg",
+    "value": 2023.2120535714291,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "transport_fuel_L",
+    "value": 778.1584821428573,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Project-Level Aggregate",
+  "type": "normal",
+  "question": "What is the carbon from transportation?",
+  "status": null
+ },
+ "T6": {
+  "fields": [
+   {
+    "name": "delta_CO2_kg",
+    "value": -225.24103999999966,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": true
+   },
+   {
+    "name": "impact_pct",
+    "value": -9.999999999999988,
+    "unit": "pct",
+    "kind": "num",
+    "key": true,
+    "signless": true
+   },
+   {
+    "name": "total_fuel_L",
+    "value": 1644.4701744505494,
+    "unit": "L",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "base_CO2_kg",
+    "value": 2252.4103999999993,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "new_CO2_kg",
+    "value": 2027.1693599999996,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "delta_fuel_L",
+    "value": -86.63116923076916,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": true
+   },
+   {
+    "name": "total_CO2_kg",
+    "value": 4275.622453571428,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Compound",
+  "type": "compound",
+  "question": "What if the excavator fuel rate falls by 10%, and also how much diesel does the whole project burn?",
+  "status": null
+ },
+ "T7": {
+  "fields": [
+   {
+    "name": "excavation_CO2_kg",
+    "value": 2252.4103999999993,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "excavation_fuel_L",
+    "value": 866.311692307692,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Project-Level Aggregate",
+  "type": "normal",
+  "question": "What is the carbon from excavation only?",
+  "status": null
+ },
+ "T8": {
+  "status": "not_found",
+  "fields": [],
+  "category": "Robustness",
+  "type": "not_found",
+  "question": "What is the carbon of trench S4-999?"
+ },
+ "T9": {
+  "fields": [
+   {
+    "name": "stage",
+    "value": "excavation",
+    "kind": "str",
+    "key": true,
+    "any_of": [
+     "excavation"
+    ]
+   },
+   {
+    "name": "excavation_CO2_kg",
+    "value": 2252.4103999999993,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "transport_CO2_kg",
+    "value": 2023.2120535714291,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Comparative and Hotspot",
+  "type": "normal",
+  "question": "Which stage contributes the most carbon?",
+  "status": null
+ },
+ "T10": {
+  "status": "not_found",
+  "fields": [],
+  "category": "Robustness",
+  "type": "not_found",
+  "question": "What is the compaction carbon emission?"
+ },
+ "T11": {
+  "fields": [
+   {
+    "name": "winner",
+    "value": "S4-308",
+    "kind": "str",
+    "key": true,
+    "any_of": [
+     "S4-308"
+    ]
+   },
+   {
+    "name": "S4-308_total_CO2_kg",
+    "value": 134.0746142857143,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false,
+    "key_if_given": true
+   },
+   {
+    "name": "S4-320_total_CO2_kg",
+    "value": 66.72110714285714,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false,
+    "key_if_given": true
+   }
+  ],
+  "note": "pre-registered 18 Nov: higher carbon = total of excavation + transport; values given must be the totals",
+  "category": "Comparative and Hotspot",
+  "type": "normal",
+  "question": "Which has higher carbon, trench S4-308 or trench S4-320?",
+  "status": null
+ },
+ "T12": {
+  "fields": [
+   {
+    "name": "S4-306_excavation_CO2_kg",
+    "value": 279.7068,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "S4-306_transport_CO2_kg",
+    "value": 244.27232142857144,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "S4-306_total_CO2_kg",
+    "value": 523.9791214285715,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Disaggregated Breakdown",
+  "type": "normal",
+  "question": "Break down the CO2 of trench S4-306 by stage.",
+  "status": null
+ },
+ "T13": {
+  "status": "out_of_scope",
+  "fields": [],
+  "category": "Robustness",
+  "type": "out_of_scope",
+  "question": "Can you calculate cost the entire area?"
+ },
+ "T14": {
+  "fields": [
+   {
+    "name": "total_CO2_kg",
+    "value": 4275.622453571428,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   }
+  ],
+  "note": "answer may be in tonnes",
+  "category": "Project-Level Aggregate",
+  "type": "normal",
+  "question": "What is the total carbon in tonnes?",
+  "status": null
+ },
+ "T15": {
+  "fields": [
+   {
+    "name": "rank1_trench",
+    "value": "S4-305",
+    "kind": "str",
+    "key": true,
+    "any_of": [
+     "S4-305"
+    ]
+   },
+   {
+    "name": "rank2_trench",
+    "value": "S4-303-2",
+    "kind": "str",
+    "key": true,
+    "any_of": [
+     "S4-303-2"
+    ]
+   },
+   {
+    "name": "rank3_trench",
+    "value": "S4-306",
+    "kind": "str",
+    "key": true,
+    "any_of": [
+     "S4-306"
+    ]
+   },
+   {
+    "name": "rank1_total_CO2_kg",
+    "value": 746.5802107142857,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "rank2_total_CO2_kg",
+    "value": 713.6087071428572,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "rank3_total_CO2_kg",
+    "value": 523.9791214285715,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Comparative and Hotspot",
+  "type": "normal",
+  "question": "Which three trenches have the highest total carbon?",
+  "status": null
+ },
+ "T16": {
+  "fields": [
+   {
+    "name": "delta_CO2_kg",
+    "value": 225.24104000000125,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": true
+   },
+   {
+    "name": "impact_pct",
+    "value": 10.000000000000059,
+    "unit": "pct",
+    "kind": "num",
+    "key": true,
+    "signless": true
+   },
+   {
+    "name": "base_CO2_kg",
+    "value": 2252.4103999999993,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "new_CO2_kg",
+    "value": 2477.6514400000005,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "delta_fuel_L",
+    "value": 86.63116923076961,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": true
+   }
+  ],
+  "category": "Structured Sensitivity",
+  "type": "normal",
+  "question": "If the excavator cycle time increases by 10%, what happens to carbon emissions?",
+  "status": null
+ },
+ "T17": {
+  "fields": [
+   {
+    "name": "excavation_CO2_kg",
+    "value": 2252.4103999999993,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "transport_CO2_kg",
+    "value": 2023.2120535714291,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "total_CO2_kg",
+    "value": 4275.622453571428,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "total_fuel_L",
+    "value": 1644.4701744505494,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Disaggregated Breakdown",
+  "type": "normal",
+  "question": "Break down the total project CO2 by stage.",
+  "status": null
+ },
+ "T18": {
+  "status": "not_found",
+  "fields": [],
+  "category": "Robustness",
+  "type": "not_found",
+  "question": "What is the fill carbon emission?"
+ },
+ "T19": {
+  "fields": [
+   {
+    "name": "delta_CO2_kg",
+    "value": -404.6424107142866,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": true
+   },
+   {
+    "name": "impact_pct",
+    "value": -20.00000000000004,
+    "unit": "pct",
+    "kind": "num",
+    "key": true,
+    "signless": true
+   },
+   {
+    "name": "base_CO2_kg",
+    "value": 2023.2120535714291,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "new_CO2_kg",
+    "value": 1618.5696428571425,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "delta_fuel_L",
+    "value": -155.6316964285718,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": true
+   }
+  ],
+  "category": "Structured Sensitivity",
+  "type": "normal",
+  "question": "If haul distance reduces by 20%, how much carbon is saved?",
+  "status": null
+ },
+ "T20": {
+  "fields": [
+   {
+    "name": "excavation_CO2_kg",
+    "value": 2252.4103999999993,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "transport_CO2_kg",
+    "value": 2023.2120535714291,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": false
+   },
+   {
+    "name": "excavation_fuel_L",
+    "value": 866.311692307692,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "transport_fuel_L",
+    "value": 778.1584821428573,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   }
+  ],
+  "category": "Compound",
+  "type": "compound",
+  "question": "What is the excavation CO2, and also the transport CO2?",
+  "status": null
+ },
+ "T21": {
+  "status": "decision",
+  "conclusion": "no_change_in_model",
+  "fields": [],
+  "note": "trips depend on transported volume and truck capacity; the model has no fleet-size parameter; judged manually",
+  "category": "Robustness",
+  "type": "decision",
+  "question": "Would adding a third truck reduce carbon?"
+ },
+ "T22": {
+  "fields": [
+   {
+    "name": "delta_CO2_kg",
+    "value": -175.23883928571445,
+    "unit": "kg",
+    "kind": "num",
+    "key": true,
+    "signless": true
+   },
+   {
+    "name": "impact_pct",
+    "value": -8.661417322834652,
+    "unit": "pct",
+    "kind": "num",
+    "key": true,
+    "signless": true
+   },
+   {
+    "name": "RoadPart",
+    "value": "S4-305",
+    "kind": "str",
+    "key": true,
+    "any_of": [
+     "S4-305"
+    ]
+   },
+   {
+    "name": "trench_transport_CO2_kg",
+    "value": 345.1674107142858,
+    "unit": "kg",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "trench_transport_fuel_L",
+    "value": 132.75669642857144,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": false
+   },
+   {
+    "name": "delta_fuel_L",
+    "value": -67.39955357142867,
+    "unit": "L",
+    "kind": "num",
+    "key": false,
+    "signless": true
+   }
+  ],
+  "category": "Compound",
+  "type": "compound",
+  "question": "If the hauler capacity increases by 10%, how much carbon is saved, and also which trench has the highest transport carbon?",
+  "status": null
+ },
+ "_base": {
+  "ifc_sha256": "16932df2552d2148a44b026ec10ff5fdfd4e00b3e33ddfd04c1a9ba663d7b8f5",
+  "EF": 2.6,
+  "total_CO2_kg": 4275.622453571428,
+  "total_fuel_L": 1644.4701744505494,
+  "excavation_CO2_kg": 2252.4103999999993,
+  "transport_CO2_kg": 2023.2120535714291
+ }
+}

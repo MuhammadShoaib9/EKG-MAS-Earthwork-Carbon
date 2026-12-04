@@ -1,0 +1,125 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q55",
+  "category": "Compound Queries",
+  "query": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance is cut by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:02:29+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total transport CO2 is 5.118 tonnes. \n\nRegarding the total compaction and excavation CO2, those are out of scope for the current model. \n\nAs for the transport CO2 change if the round-trip haul distance is cut by 10%, this specific scenario isn't directly modeled, but a reduction in haul distance would generally lead to a proportional decrease in transport CO2 emissions.",
+  "structured_output": {
+    "raw_text": "The total transport CO2 is 5.118 tonnes. \n\nRegarding the total compaction and excavation CO2, those are out of scope for the current model. \n\nAs for the transport CO2 change if the round-trip haul distance is cut by 10%, this specific scenario isn't directly modeled, but a reduction in haul distance would generally lead to a proportional decrease in transport CO2 emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance is cut by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_mode'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0268,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0268,
+        "depth": 1
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.030954699992435053,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_mode\"}"
+          }
+        ],
+        "input_tokens": 1445,
+        "output_tokens": 192,
+        "total_tokens": 1637,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0a8bdcac0101c97f006afd2355942487d0a4c663e4b26e576a",
+          "resp_0a8bdcac0101c97f006afd23571f1887d0b7694344ea9743b9",
+          "resp_0a8bdcac0101c97f006afd2358ce7c87d0a239127a90984e29"
+        ],
+        "request_ids": [
+          "req_764d36c5d5394364a0802b675aa805b6",
+          "req_65754e8b8ee94bf39f223e08b9550bb2",
+          "req_5d6740fb9cac4626979a09bbdf1de8cf"
+        ],
+        "request_seconds": [
+          1.5511,
+          1.6297,
+          2.1736
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.031,
+  "max_turns_reached": false,
+  "latency_s": 5.3902,
+  "non_db_s": 5.3592,
+  "ended": "2026-11-18T04:02:34+00:00"
+}

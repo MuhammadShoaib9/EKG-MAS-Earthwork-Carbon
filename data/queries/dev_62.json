@@ -1,0 +1,374 @@
+[
+  {
+    "qid": "Q1",
+    "category": "Project-Level Aggregate Queries",
+    "question": "What is the grand total CO₂ for the whole project?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q2",
+    "category": "Project-Level Aggregate Queries",
+    "question": "Give me the total CO₂ for the project and a subtotal for each stage.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q3",
+    "category": "Project-Level Aggregate Queries",
+    "question": "How many litres of diesel does the whole project burn?",
+    "type": "reworded"
+  },
+  {
+    "qid": "Q4",
+    "category": "Project-Level Aggregate Queries",
+    "question": "What is the total transport CO₂ for the project?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q5",
+    "category": "Project-Level Aggregate Queries",
+    "question": "What is the total compaction CO₂?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q6",
+    "category": "Project-Level Aggregate Queries",
+    "question": "What is the total excavation CO₂?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q7",
+    "category": "Project-Level Aggregate Queries",
+    "question": "What is the total fuel consumption for transport across the project?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q8",
+    "category": "Project-Level Aggregate Queries",
+    "question": "What is the total fuel consumption for excavation across the project?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q9",
+    "category": "Project-Level Aggregate Queries",
+    "question": "What percentage of total project CO₂ does transport account for?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q10",
+    "category": "Project-Level Aggregate Queries",
+    "question": "What is the combined CO₂ from compaction and excavation, and how does that compare to transport?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q11",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "Break transport CO₂ down by roadpart.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q12",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "Show transport fuel and CO₂ per task.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q13",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "Break compaction CO₂ down by roadpart.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q14",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "Show compaction fuel and CO₂ per task.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q15",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "Break excavation CO₂ down by roadpart.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q16",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "Show excavation fuel and CO₂ per task.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q17",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "For excavation, show fuel split into idle, move, and work modes.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q18",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q19",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "Show compaction fuel and CO₂ per task, separated by CUT and FILL tasks.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q20",
+    "category": "Disaggregated Breakdown Queries",
+    "question": "For each roadpart, show the CO₂ contribution from all three stages side by side.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q21",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Which roadpart is the biggest transport hotspot?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q22",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Compare borrow hauling vs internal hauling emissions.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q23",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Which roadpart has the highest compaction emissions?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q24",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Compare CUT compaction vs FILL compaction emissions.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q25",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Which roadpart has the highest excavation emissions, and what drives it?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q26",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Which stage burns the least diesel?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q27",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Which roadpart has the highest overall CO₂ across all three stages combined?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q28",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q29",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Which roadpart has the lowest CO₂ across all stages, and how does it compare to the hotspot zone?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q30",
+    "category": "Comparative and Hotspot Identification Queries",
+    "question": "Rank all roadparts from highest to lowest total CO₂ and identify which two zones together account for more than half the project emissions.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q31",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q32",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q33",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q34",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q35",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q36",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "A contractor proposes increasing compaction passes from the current value by 10%. How does that affect compaction CO₂?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q37",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "Assess the CO₂ benefit of improving compaction roller speed by 15%.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q38",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "How does a 12% increase in the compaction load factor translate into additional fuel and CO₂?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q39",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "Project the change in excavation CO₂ if the excavator fuel rate rises by 10% due to equipment ageing.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q40",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "If the excavation load factor is improved by 18% through better scheduling, how much CO₂ is avoided?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q41",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "Rank all transport parameters by their CO₂ impact at a uniform ±10% perturbation.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q42",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q43",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q44",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "Evaluate the combined effect on transport CO₂ if round-trip distance decreases by 10% and loaded speed simultaneously increases by 10%.",
+    "type": "normal"
+  },
+  {
+    "qid": "Q45",
+    "category": "Structured Sensitivity Analysis Queries",
+    "question": "Across all three stages, which parameter–stage combination produces the largest absolute CO₂ reduction for a 10% favourable change?",
+    "type": "normal"
+  },
+  {
+    "qid": "Q46",
+    "category": "Project-Level Aggregate Queries",
+    "type": "reworded",
+    "question": "How much carbon dioxide does hauling produce over the whole job?"
+  },
+  {
+    "qid": "Q47",
+    "category": "Project-Level Aggregate Queries",
+    "type": "normal",
+    "question": "How many litres of diesel do the compactors burn in total?"
+  },
+  {
+    "qid": "Q48",
+    "category": "Comparative and Hotspot Identification Queries",
+    "type": "reworded",
+    "question": "Which road section drives most of the hauling emissions?"
+  },
+  {
+    "qid": "Q49",
+    "category": "Comparative and Hotspot Identification Queries",
+    "type": "reworded",
+    "question": "Which roadpart has the highest compaction fuel?"
+  },
+  {
+    "qid": "Q50",
+    "category": "Compound Queries",
+    "type": "compound",
+    "question": "What is the total transport CO2, and also the total compaction CO2?"
+  },
+  {
+    "qid": "Q51",
+    "category": "Compound Queries",
+    "type": "compound",
+    "question": "What is the total excavation fuel for the project, and also how much would transport CO2 change if the round-trip haul distance is cut by 10%?"
+  },
+  {
+    "qid": "Q52",
+    "category": "Compound Queries",
+    "type": "compound",
+    "question": "Which roadpart has the highest compaction emissions, and also what happens to compaction CO2 if roller speed rises by 10%?"
+  },
+  {
+    "qid": "Q53",
+    "category": "Compound Queries",
+    "type": "compound",
+    "question": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project."
+  },
+  {
+    "qid": "Q54",
+    "category": "Compound Queries",
+    "type": "compound",
+    "question": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?"
+  },
+  {
+    "qid": "Q55",
+    "category": "Compound Queries",
+    "type": "compound",
+    "question": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance is cut by 10%?"
+  },
+  {
+    "qid": "Q56",
+    "category": "Robustness Queries",
+    "type": "out_of_scope",
+    "question": "How much CO2 comes from drilling and blasting?"
+  },
+  {
+    "qid": "Q57",
+    "category": "Robustness Queries",
+    "type": "not_found",
+    "question": "What is the total transport CO2 for RP_0400_0450?"
+  },
+  {
+    "qid": "Q58",
+    "category": "Robustness Queries",
+    "type": "invalid_input",
+    "question": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?"
+  },
+  {
+    "qid": "Q59",
+    "category": "Robustness Queries",
+    "type": "out_of_scope",
+    "question": "What is the embodied carbon of the asphalt layer?"
+  },
+  {
+    "qid": "Q60",
+    "category": "Robustness Queries",
+    "type": "premise_corrected",
+    "question": "Since excavation is the largest emitter, what is its share of total project CO2?"
+  },
+  {
+    "qid": "Q61",
+    "category": "Robustness Queries",
+    "type": "zero_value",
+    "question": "What is the excavation fuel consumption for RP_0250_0300?"
+  },
+  {
+    "qid": "Q62",
+    "category": "Robustness Queries",
+    "type": "not_found",
+    "question": "What is the total compaction fuel for RP_0450_0500?"
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q52",
+  "category": "Compound Queries",
+  "query": "Which roadpart has the highest compaction emissions, and also what happens to compaction CO2 if roller speed rises by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:07:46+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The road part with the highest compaction emissions is RP_0250_0300, with 242.65 kg of CO2.\n\nIf the roller speed increases by 10%, compaction CO2 emissions decrease by 9.09%, resulting in a reduction of 82.11 kg of CO2.",
+  "structured_output": {
+    "raw_text": "The road part with the highest compaction emissions is RP_0250_0300, with 242.65 kg of CO2.\n\nIf the roller speed increases by 10%, compaction CO2 emissions decrease by 9.09%, resulting in a reduction of 82.11 kg of CO2."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Which roadpart has the highest compaction emissions, and also what happens to compaction CO2 if roller speed rises by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Which roadpart has the highest compaction emissions, and also what happens to compaction CO2 if roller speed rises by 10",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "identify_hotspot_payload",
+        "args": [
+          "'compaction'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0398,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 10,
+    "cypher_seconds": 0.03705600000103004,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "identify_hotspot",
+            "arguments": "{\"stage\":\"compaction\"}"
+          },
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"compaction\",\"param\":\"Speed_kmh\",\"delta_pct\":10}"
+          }
+        ],
+        "input_tokens": 2923,
+        "output_tokens": 126,
+        "total_tokens": 3049,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0b3e619315680388006afd2492581c87d0bc2e0bdf362d1fe4",
+          "resp_0b3e619315680388006afd2494172487d08d1b312baa388b3a"
+        ],
+        "request_ids": [
+          "req_9281c49f46ac48ab9629c8cd0aff3629",
+          "req_8288d0ba2ae7442b905af235d4d93024"
+        ],
+        "request_seconds": [
+          1.6968,
+          2.5734
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 10,
+  "cypher_s": 0.0371,
+  "max_turns_reached": false,
+  "latency_s": 4.315,
+  "non_db_s": 4.2779,
+  "ended": "2026-11-18T04:07:50+00:00"
+}

@@ -1,0 +1,217 @@
+{
+  "run_id": "6fe14915",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q32",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:44:23+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The sensitivity analysis shows that a 12% increase in the loaded speed of the haulers results in a total CO₂ emission of 4004.44 kg. This is based on the adjusted speed from 8.0 m/s to 8.96 m/s for the Articulated Dump Truck.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "search_ifc_properties",
+    "get_entity_table",
+    "get_ifc_entity_properties",
+    "get_project_units",
+    "search_ifc_properties",
+    "calculate_transport_formula"
+  ],
+  "trace": {
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "search_ifc_properties",
+      "get_entity_table",
+      "get_ifc_entity_properties",
+      "get_project_units",
+      "search_ifc_properties",
+      "calculate_transport_formula"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": true
+    },
+    "parts": [
+      {
+        "text": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'SpeedLoaded_mps'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0091,
+        "depth": 0
+      },
+      {
+        "name": "get_entity_table",
+        "args": [
+          "'IfcTask'",
+          "'Pset_EarthworkTransportTask'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0029,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "21274",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "get_project_units",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'DieselEF_kgCO2_per_L'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0057,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_formula",
+        "args": [
+          "'[{\"volume_loose_m3\": 2466.595, \"round_trip_m\": 10000.0, \"capacity_m3\": 25.0, \"f",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 8,
+        "final_agent": "SensitivityAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "SensitivityAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "SensitivityAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"SpeedLoaded_mps\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "get_entity_table",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"pset_name\":\"Pset_EarthworkTransportTask\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":21274,\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "get_project_units",
+            "arguments": "{}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"DieselEF_kgCO2_per_L\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "SensitivityAgent",
+            "name": "calculate_transport_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"volume_loose_m3\\\": 2466.595, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 25.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.25, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 8.96, \\\"speed_empty_mps\\\": 12.0}, {\\\"volume_loose_m3\\\": 8144.607, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 25.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.25, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 8.96, \\\"speed_empty_mps\\\": 12.0}, {\\\"volume_loose_m3\\\": 9295.954, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 25.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.25, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 8.96, \\\"speed_empty_mps\\\": 12.0}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          }
+        ],
+        "input_tokens": 53477,
+        "output_tokens": 515,
+        "total_tokens": 53992,
+        "requests": 8,
+        "model_returned": null,
+        "response_ids": [
+          "resp_066f06495fa91348006afd6567958c87d08784f6e6fcc70e66",
+          "resp_066f06495fa91348006afd6569076087d0bfa7e95330015741",
+          "resp_066f06495fa91348006afd656a91f087d08f40a78a9d42b46c",
+          "resp_066f06495fa91348006afd656d39e887d0bf82a0b9bf7a9942",
+          "resp_066f06495fa91348006afd656efde887d0a8a1271f54430bb7",
+          "resp_066f06495fa91348006afd65708e1487d0bbe07229a13c1d7e",
+          "resp_066f06495fa91348006afd6573fba087d092ac500418cc62bc",
+          "resp_066f06495fa91348006afd6578b30487d0bcdf6e0bf5d766f5"
+        ],
+        "request_ids": [
+          "req_044fa6aca92a4544a1eaabc2e3fc275f",
+          "req_d7a8a15fbdee43f7b3d4afe41e44d1e4",
+          "req_0c12adbdaff44c72adabe4f00e850a2a",
+          "req_fb0163d689554f0eb306bec5ae5d90cb",
+          "req_fc43cbc7b0a747729028a55b387560cc",
+          "req_a03b8f3240c44b60b5b730e955e33d3c",
+          "req_95825822f598448e88b6496a88c583b1",
+          "req_09045ed3220c4a1b9ba2107560f31f6f"
+        ],
+        "request_seconds": [
+          1.4385,
+          1.5201,
+          2.6581,
+          1.7598,
+          1.5577,
+          3.3972,
+          4.7287,
+          3.1908
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 20.2863,
+  "non_db_s": 20.2863,
+  "ended": "2026-11-18T08:44:43+00:00"
+}

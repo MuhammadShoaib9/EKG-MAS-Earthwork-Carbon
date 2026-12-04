@@ -1,0 +1,137 @@
+{
+  "run_id": "35f40256",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q27",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which roadpart has the highest overall CO₂ across all three stages combined?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:03:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"hotspot\",\n  \"stage\": \"total\",\n  \"RoadPart\": \"RP_0250_0300\",\n  \"CO2_kg\": 2201.68,\n  \"Fuel_L\": 846.8,\n  \"hotspot_zone\": \"RP_0250_0300\",\n  \"hotspot_CO2_kg\": 2201.68,\n  \"hotspot_fuel_L\": 846.8,\n  \"hotspot_share_pct\": 33.1,\n  \"all_zones_ranked\": [\n    {\n      \"RoadPart\": \"RP_0250_0300\",\n      \"Fuel_L\": 846.8,\n      \"CO2_kg\": 2201.68\n    },\n    {\n      \"RoadPart\": \"RP_0300_0350\",\n      \"Fuel_L\": 742.07,\n      \"CO2_kg\": 1929.38\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"Fuel_L\": 389.31,\n      \"CO2_kg\": 1012.2\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"Fuel_L\": 228.83,\n      \"CO2_kg\": 594.97\n    },\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"Fuel_L\": 140.02,\n      \"CO2_kg\": 364.05\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"Fuel_L\": 89.45,\n      \"CO2_kg\": 232.58\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"Fuel_L\": 85.36,\n      \"CO2_kg\": 221.94\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"Fuel_L\": 38.18,\n      \"CO2_kg\": 99.26\n    }\n  ]\n}",
+  "structured_output": {
+    "type": "hotspot",
+    "stage": "total",
+    "RoadPart": "RP_0250_0300",
+    "CO2_kg": 2201.68,
+    "Fuel_L": 846.8,
+    "hotspot_zone": "RP_0250_0300",
+    "hotspot_CO2_kg": 2201.68,
+    "hotspot_fuel_L": 846.8,
+    "hotspot_share_pct": 33.1,
+    "all_zones_ranked": [
+      {
+        "RoadPart": "RP_0250_0300",
+        "Fuel_L": 846.8,
+        "CO2_kg": 2201.68
+      },
+      {
+        "RoadPart": "RP_0300_0350",
+        "Fuel_L": 742.07,
+        "CO2_kg": 1929.38
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "Fuel_L": 389.31,
+        "CO2_kg": 1012.2
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "Fuel_L": 228.83,
+        "CO2_kg": 594.97
+      },
+      {
+        "RoadPart": "RP_0000_0050",
+        "Fuel_L": 140.02,
+        "CO2_kg": 364.05
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "Fuel_L": 89.45,
+        "CO2_kg": 232.58
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "Fuel_L": 85.36,
+        "CO2_kg": 221.94
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "Fuel_L": 38.18,
+        "CO2_kg": 99.26
+      }
+    ]
+  },
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "identify_hotspot"
+  ],
+  "trace": {
+    "query": "Which roadpart has the highest overall CO₂ across all three stages combined?",
+    "detected_intents": [
+      "hotspot"
+    ],
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "identify_hotspot"
+    ],
+    "parameters": {
+      "stage": "total"
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which roadpart has the highest overall CO₂ across all three stages combined?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "roadpart_stage_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0348,
+        "depth": 1
+      },
+      {
+        "name": "identify_hotspot_payload",
+        "args": [
+          "'total'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0363,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.012906000047223642,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0129,
+  "max_turns_reached": false,
+  "latency_s": 0.0365,
+  "non_db_s": 0.0236,
+  "ended": "2026-11-18T08:03:55+00:00"
+}

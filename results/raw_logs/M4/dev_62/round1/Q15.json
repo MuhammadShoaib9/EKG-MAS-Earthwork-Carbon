@@ -1,0 +1,102 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q15",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Break excavation CO₂ down by roadpart.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:05:32+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here's the breakdown of excavation CO₂ emissions by road part:\n\n- **RP_0000_0050**: 355.4 kg CO₂\n- **RP_0050_0100**: 216.28 kg CO₂\n- **RP_0100_0150**: 53.72 kg CO₂\n- **RP_0150_0200**: 4.52 kg CO₂\n- **RP_0200_0250**: 0.03 kg CO₂\n- **RP_0250_0300**: 0.0 kg CO₂\n- **RP_0300_0350**: 0.0 kg CO₂\n- **RP_0350_0395p24**: 4.91 kg CO₂\n\nTotal CO₂ emissions from excavation: 634.85 kg.",
+  "structured_output": {
+    "raw_text": "Here's the breakdown of excavation CO₂ emissions by road part:\n\n- **RP_0000_0050**: 355.4 kg CO₂\n- **RP_0050_0100**: 216.28 kg CO₂\n- **RP_0100_0150**: 53.72 kg CO₂\n- **RP_0150_0200**: 4.52 kg CO₂\n- **RP_0200_0250**: 0.03 kg CO₂\n- **RP_0250_0300**: 0.0 kg CO₂\n- **RP_0300_0350**: 0.0 kg CO₂\n- **RP_0350_0395p24**: 4.91 kg CO₂\n\nTotal CO₂ emissions from excavation: 634.85 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Break excavation CO₂ down by roadpart.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Break excavation CO₂ down by roadpart.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'by_zone'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0146,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.0057662999897729605,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"by_zone\"}"
+          }
+        ],
+        "input_tokens": 2640,
+        "output_tokens": 201,
+        "total_tokens": 2841,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0df01152a49e30fd006afd240cc6c487d0b2f61c04e8d4093a",
+          "resp_0df01152a49e30fd006afd240e145c87d084c4249729268ca9"
+        ],
+        "request_ids": [
+          "req_06f3de4cf2d445d3bd596692bc023ff6",
+          "req_65b361c5c5c24335a8c029febb74ee03"
+        ],
+        "request_seconds": [
+          1.257,
+          2.274
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0058,
+  "max_turns_reached": false,
+  "latency_s": 3.5502,
+  "non_db_s": 3.5444,
+  "ended": "2026-11-18T04:05:36+00:00"
+}

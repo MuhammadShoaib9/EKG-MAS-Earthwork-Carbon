@@ -1,0 +1,125 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q12",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show transport fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:27:30+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here is the transport fuel and CO₂ breakdown per task:\n\n1. **RP_0000_0050**\n   - **Internal (Tractor Scraper)**\n     - Fuel: 0.7 L\n     - CO₂: 1.82 kg\n\n2. **RP_0050_0100**\n   - **Internal (Tractor Scraper)**\n     - Fuel: 0.43 L\n     - CO₂: 1.12 kg\n\n3. **RP_0100_0150**\n   - **Internal (Tractor Scraper)**\n     - Fuel: 4.37 L\n     - CO₂: 11.35 kg\n\n4. **RP_0150_0200**\n   - **Internal (Tractor Scraper)**\n     - Fuel: 47.18 L\n     - CO₂: 122.68 kg\n\n5. **RP_0200_0250**\n   - **Borrow (Articulated Dump Truck)**\n     - Fuel: 131.66 L\n     - CO₂: 342.3 kg\n   - **Internal (Tractor Scraper)**\n     - Fuel: 169.55 L\n     - CO₂: 440.82 kg\n\n6. **RP_0250_0300**\n   - **Borrow (Articulated Dump Truck)**\n     - Fuel: 753.47 L\n     - CO₂: 1959.03 kg\n\n7. **RP_0300_0350**\n   - **Borrow (Articulated Dump Truck)**\n     - Fuel: 660.3 L\n     - CO₂: 1716.78 kg\n\n8. **RP_0350_0395p24**\n   - **Borrow (Articulated Dump Truck)**\n     - Fuel: 200.52 L\n     - CO₂: 521.35 kg\n   - **Internal (Tractor Scraper)**\n     - Fuel: 0.29 L\n     - CO₂: 0.76 kg\n\nTotal CO₂ emissions: 5118.02 kg  \nTotal fuel consumption: 1968.47 L",
+  "structured_output": {
+    "raw_text": "Here is the transport fuel and CO₂ breakdown per task:\n\n1. **RP_0000_0050**\n   - **Internal (Tractor Scraper)**\n     - Fuel: 0.7 L\n     - CO₂: 1.82 kg\n\n2. **RP_0050_0100**\n   - **Internal (Tractor Scraper)**\n     - Fuel: 0.43 L\n     - CO₂: 1.12 kg\n\n3. **RP_0100_0150**\n   - **Internal (Tractor Scraper)**\n     - Fuel: 4.37 L\n     - CO₂: 11.35 kg\n\n4. **RP_0150_0200**\n   - **Internal (Tractor Scraper)**\n     - Fuel: 47.18 L\n     - CO₂: 122.68 kg\n\n5. **RP_0200_0250**\n   - **Borrow (Articulated Dump Truck)**\n     - Fuel: 131.66 L\n     - CO₂: 342.3 kg\n   - **Internal (Tractor Scraper)**\n     - Fuel: 169.55 L\n     - CO₂: 440.82 kg\n\n6. **RP_0250_0300**\n   - **Borrow (Articulated Dump Truck)**\n     - Fuel: 753.47 L\n     - CO₂: 1959.03 kg\n\n7. **RP_0300_0350**\n   - **Borrow (Articulated Dump Truck)**\n     - Fuel: 660.3 L\n     - CO₂: 1716.78 kg\n\n8. **RP_0350_0395p24**\n   - **Borrow (Articulated Dump Truck)**\n     - Fuel: 200.52 L\n     - CO₂: 521.35 kg\n   - **Internal (Tractor Scraper)**\n     - Fuel: 0.29 L\n     - CO₂: 0.76 kg\n\nTotal CO₂ emissions: 5118.02 kg  \nTotal fuel consumption: 1968.47 L"
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show transport fuel and CO₂ per task.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show transport fuel and CO₂ per task.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0034,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_task'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.015,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.010801600001286715,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_task\"}"
+          }
+        ],
+        "input_tokens": 3575,
+        "output_tokens": 496,
+        "total_tokens": 4071,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_01b7d242cd0ffce5006afd4552db7487d09fa533c458c05240",
+          "resp_01b7d242cd0ffce5006afd4554b6e087d0829d66547cfe1596",
+          "resp_01b7d242cd0ffce5006afd455692ac87d083d75f1054d870a8",
+          "resp_01b7d242cd0ffce5006afd4557f70887d084f9169dd93cf874"
+        ],
+        "request_ids": [
+          "req_a4da20ae3f154c938dd8e1dfebf7a6c8",
+          "req_a5117b04a06b44129040541dd6d6ab33",
+          "req_64ed91a26dad4e03926336b13fb0f495",
+          "req_880776ad51f94d7c8451a5eb20cf71a5"
+        ],
+        "request_seconds": [
+          1.8587,
+          1.8743,
+          1.3771,
+          3.3196
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0108,
+  "max_turns_reached": false,
+  "latency_s": 8.4588,
+  "non_db_s": 8.448,
+  "ended": "2026-11-18T06:27:39+00:00"
+}

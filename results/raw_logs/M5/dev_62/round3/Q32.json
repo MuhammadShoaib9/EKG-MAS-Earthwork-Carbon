@@ -1,0 +1,82 @@
+{
+  "run_id": "e2520871",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q32",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:17:46+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To determine the sensitivity of transport CO₂ to a 12% rise in loaded speed, we need to calculate the change in CO₂ emissions for transport tasks when the loaded speed increases by 12%. We'll use the transport equation provided and compare the base and new scenarios.\n\n### Base Scenario\n\nFor each transport task, calculate the CO₂ emissions using the given equation:\n\n1. **Calculate trips (N):**  \n   \\( N = \\text{ceil}(V_{\\text{loose}} / C) \\)\n\n2. **Calculate one-way distance (D):**  \n   \\( D = D_{\\text{roundtrip}} / 2 \\)\n\n3. **Calculate time loaded (t_loaded):**  \n   \\( t_{\\text{loaded}} = (D / v_{\\text{loaded}}) / 3600 \\)\n\n4. **Calculate time empty (t_empty):**  \n   \\( t_{\\text{empty}} = (D / v_{\\text{empty}}) / 3600 \\)\n\n5. **Calculate fuel (F):**  \n   \\( F = N \\times r \\times (LF_{\\text{loaded}} \\times t_{\\text{loaded}} + LF_{\\text{empty}} \\times t_{\\text{empty}}) \\)\n\n6. **Calculate CO₂ emissions (CO2):**  \n   \\( \\text{CO2} = F \\times \\text{DieselEF} \\)\n\n### New Scenario (12% Increase in Loaded Speed)\n\n1. **New loaded speed:**  \n   \\( v_{\\text{loaded,new}} = v_{\\text{loaded}} \\times 1.12 \\)\n\n2. **Recalculate time loaded (t_loaded,new):**  \n   \\( t_{\\text{loaded,new}} = (D / v_{\\text{loaded,new}}) / 3600 \\)\n\n3. **Recalculate fuel (F_new):**  \n   \\( F_{\\text{new}} = N \\times r \\times (LF_{\\text{loaded}} \\times t_{\\text{loaded,new}} + LF_{\\text{empty}} \\times t_{\\text{empty}}) \\)\n\n4. **Recalculate CO₂ emissions (CO2_new):**  \n   \\( \\text{CO2}_{\\text{new}} = F_{\\text{new}} \\times \\text{DieselEF} \\)\n\n### Calculate Percent Change\n\n\\[ \\text{Percent Change} = 100 \\times (\\text{CO2}_{\\text{new}} - \\text{CO2}) / \\text{CO2} \\]\n\n### Example Calculation for One Task\n\nLet's calculate for the task **TT_INTERNAL_RP_0350_0395p24**:\n\n- **Base Values:**\n  - \\( V_{\\text{loose}} = 99.264 \\, \\text{m}^3 \\)\n  - \\( C = 18.0 \\, \\text{m}^3 \\) (TractorScraper)\n  - \\( D_{\\text{roundtrip}} = 45.24 \\, \\text{m} \\)\n  - \\( v_{\\text{loaded}} = 4.0 \\, \\text{m/s} \\)\n  - \\( v_{\\text{empty}} = 8.0 \\, \\text{m/s} \\)\n  - \\( r = 40.0 \\, \\text{L/h} \\)\n  - \\( LF_{\\text{loaded}} = 0.4 \\)\n  - \\( LF_{\\text{empty}} = 0.75 \\)\n  - \\( \\text{DieselEF} = 2.6 \\, \\text{kgCO2/L} \\)\n\n- **Base Scenario:**\n  - \\( N = \\text{ceil}(99.264 / 18.0) = 6 \\)\n  - \\( D = 45.24 / 2 = 22.62 \\, \\text{m} \\)\n  - \\( t_{\\text{loaded}} = (22.62 / 4.0) / 3600 = 0.00157 \\, \\text{h} \\)\n  - \\( t_{\\text{empty}} = (22.62 / 8.0) / 3600 = 0.00079 \\, \\text{h} \\)\n  - \\( F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.3024 \\, \\text{L} \\)\n  - \\( \\text{CO2} = 0.3024 \\times 2.6 = 0.78624 \\, \\text{kgCO2} \\)\n\n- **New Scenario:**\n  - \\( v_{\\text{loaded,new}} = 4.0 \\times 1.12 = 4.48 \\, \\text{m/s} \\)\n  - \\( t_{\\text{loaded,new}} = (22.62 / 4.48) / 3600 = 0.00141 \\, \\text{h} \\)\n  - \\( F_{\\text{new}} = 6 \\times 40.0 \\times (0.4 \\times 0.00141 + 0.75 \\times 0.00079) = 0.29232 \\, \\text{L} \\)\n  - \\( \\text{CO2}_{\\text{new}} = 0.29232 \\times 2.6 = 0.760032 \\, \\text{kgCO2} \\)\n\n- **Percent Change:**\n  - \\( \\text{Percent Change} = 100 \\times (0.760032 - 0.78624) / 0.78624 = -3.33\\% \\)\n\nThe CO₂ emissions decrease by approximately 3.33% with a 12% increase in loaded speed for this task.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18761,
+        "output_tokens": 1246,
+        "total_tokens": 20007,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0e5bcd781ee2076c006afd6d3aa07887d09e762ffce16c0dcb"
+        ],
+        "request_ids": [
+          "req_f5230498aa2d4186bd1dced99e2000f3"
+        ],
+        "request_seconds": [
+          13.0277
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 13.0314,
+  "non_db_s": 13.0314,
+  "ended": "2026-11-18T09:17:59+00:00"
+}

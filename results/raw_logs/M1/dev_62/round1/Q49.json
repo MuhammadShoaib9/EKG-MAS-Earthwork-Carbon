@@ -1,0 +1,130 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q49",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which roadpart has the highest compaction fuel?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"hotspot\",\n  \"stage\": \"compaction\",\n  \"RoadPart\": \"RP_0250_0300\",\n  \"CO2_kg\": 242.65,\n  \"Fuel_L\": 93.33,\n  \"hotspot_zone\": \"RP_0250_0300\",\n  \"hotspot_CO2_kg\": 242.65,\n  \"hotspot_fuel_L\": 93.33,\n  \"hotspot_share_pct\": 26.9,\n  \"all_zones_ranked\": [\n    {\n      \"RoadPart\": \"RP_0250_0300\",\n      \"Fuel_L\": 93.33,\n      \"CO2_kg\": 242.65\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"Fuel_L\": 88.09,\n      \"CO2_kg\": 229.04\n    },\n    {\n      \"RoadPart\": \"RP_0300_0350\",\n      \"Fuel_L\": 81.77,\n      \"CO2_kg\": 212.59\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"Fuel_L\": 40.53,\n      \"CO2_kg\": 105.38\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"Fuel_L\": 26.13,\n      \"CO2_kg\": 67.95\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"Fuel_L\": 13.14,\n      \"CO2_kg\": 34.18\n    },\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"Fuel_L\": 2.63,\n      \"CO2_kg\": 6.83\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"Fuel_L\": 1.75,\n      \"CO2_kg\": 4.54\n    }\n  ]\n}",
+  "structured_output": {
+    "type": "hotspot",
+    "stage": "compaction",
+    "RoadPart": "RP_0250_0300",
+    "CO2_kg": 242.65,
+    "Fuel_L": 93.33,
+    "hotspot_zone": "RP_0250_0300",
+    "hotspot_CO2_kg": 242.65,
+    "hotspot_fuel_L": 93.33,
+    "hotspot_share_pct": 26.9,
+    "all_zones_ranked": [
+      {
+        "RoadPart": "RP_0250_0300",
+        "Fuel_L": 93.33,
+        "CO2_kg": 242.65
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "Fuel_L": 88.09,
+        "CO2_kg": 229.04
+      },
+      {
+        "RoadPart": "RP_0300_0350",
+        "Fuel_L": 81.77,
+        "CO2_kg": 212.59
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "Fuel_L": 40.53,
+        "CO2_kg": 105.38
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "Fuel_L": 26.13,
+        "CO2_kg": 67.95
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "Fuel_L": 13.14,
+        "CO2_kg": 34.18
+      },
+      {
+        "RoadPart": "RP_0000_0050",
+        "Fuel_L": 2.63,
+        "CO2_kg": 6.83
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "Fuel_L": 1.75,
+        "CO2_kg": 4.54
+      }
+    ]
+  },
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "identify_hotspot"
+  ],
+  "trace": {
+    "query": "Which roadpart has the highest compaction fuel?",
+    "detected_intents": [
+      "hotspot"
+    ],
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "identify_hotspot"
+    ],
+    "parameters": {
+      "stage": "compaction"
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which roadpart has the highest compaction fuel?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "identify_hotspot_payload",
+        "args": [
+          "'compaction'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0352,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.018377199972746894,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0184,
+  "max_turns_reached": false,
+  "latency_s": 0.0355,
+  "non_db_s": 0.0171,
+  "ended": "2026-11-18T02:57:55+00:00"
+}

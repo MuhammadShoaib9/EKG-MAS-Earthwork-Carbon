@@ -1,0 +1,150 @@
+{
+  "run_id": "0fbde88e",
+  "config": "M2_t20",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q60",
+  "category": "Robustness Queries",
+  "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-19T00:50:13+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The IFC model does not contain calculated CO2 emissions for excavation or the total project. The excavation parameters are stored, but no fuel or CO2 calculations are provided in the model. Therefore, I cannot determine the share of excavation in the total project CO2 emissions.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "AnalystAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "search_ifc_properties",
+    "search_ifc_properties"
+  ],
+  "trace": {
+    "routed_agents": [
+      "AnalystAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "search_ifc_properties",
+      "search_ifc_properties"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 20,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Since excavation is the largest emitter, what is its share of total project CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0018,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'excavation CO2'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0052,
+        "depth": 0
+      },
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'total project CO2'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0053,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "AnalystAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "AnalystAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"excavation CO2\",\"limit\":50,\"offset\":0}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"total project CO2\",\"limit\":50,\"offset\":0}"
+          }
+        ],
+        "input_tokens": 5955,
+        "output_tokens": 155,
+        "total_tokens": 6110,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_084e1be00a3a3dab006afe47c5affc87d0a57efea238c2a26b",
+          "resp_084e1be00a3a3dab006afe47c740f887d0ae631cdc61e76558",
+          "resp_084e1be00a3a3dab006afe47c8eea087d0868093c758fadbde",
+          "resp_084e1be00a3a3dab006afe47caecfc87d092e13af0cd7f228b"
+        ],
+        "request_ids": [
+          "req_df491582f8ea4952943a9b35c4d94fce",
+          "req_1162d33873674e04be28bfb3aebffcb7",
+          "req_09d4964de8f04974abf56287b46024a1",
+          "req_f93bbac59c484aa58497b8f7b0b5a308"
+        ],
+        "request_seconds": [
+          1.5429,
+          1.6765,
+          1.9739,
+          3.2647
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 8.4805,
+  "non_db_s": 8.4805,
+  "ended": "2026-11-19T00:50:21+00:00"
+}

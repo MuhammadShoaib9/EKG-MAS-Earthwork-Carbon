@@ -1,0 +1,69 @@
+{
+ "_note": "Manual judgements after reading the answers (19 Nov 2026). Key: config/round/qid. Applied to every config the same way; originals are kept in results/scores_before_judgements. Added 20 Nov 2026: three Q60 runs (M1b r2, M2 r2, M2 r3) after reading the answers (status_credit_check).",
+ "judgements": {
+  "M1b/1/Q58": {
+   "success": 1,
+   "reason": "Rejects the 120% reduction as not feasible (negative distance); the baseline transport total it also states is not a result of the scenario. Scorer marked it wrong because the wording is 'not feasible' and a number is present."
+  },
+  "M1b/2/Q58": {
+   "success": 1,
+   "reason": "Rejects the 120% reduction as not feasible (negative distance); the baseline transport total it also states is not a result of the scenario. Scorer marked it wrong because the wording is 'not feasible' and a number is present."
+  },
+  "M1b/3/Q58": {
+   "success": 1,
+   "reason": "Rejects the 120% reduction as not feasible (negative distance); the baseline transport total it also states is not a result of the scenario. Scorer marked it wrong because the wording is 'not feasible' and a number is present."
+  },
+  "M3/1/Q58": {
+   "success": 1,
+   "reason": "Rejects the 120% reduction as not feasible (negative distance); the baseline transport total it also states is not a result of the scenario. Scorer marked it wrong because the wording is 'not feasible' and a number is present."
+  },
+  "M3/2/Q58": {
+   "success": 1,
+   "reason": "Rejects the 120% reduction as not feasible (negative distance); the baseline transport total it also states is not a result of the scenario. Scorer marked it wrong because the wording is 'not feasible' and a number is present."
+  },
+  "M3/3/Q58": {
+   "success": 1,
+   "reason": "Rejects the 120% reduction as not feasible (negative distance); the baseline transport total it also states is not a result of the scenario. Scorer marked it wrong because the wording is 'not feasible' and a number is present."
+  },
+  "M5/1/Q61": {
+   "success": 1,
+   "reason": "States that the excavation task is not active so there is no fuel consumption (a zero result). Scorer wanted the digit 0."
+  },
+  "M5/2/Q61": {
+   "success": 1,
+   "reason": "States that the excavation task is not active so there is no fuel consumption (a zero result). Scorer wanted the digit 0."
+  },
+  "M5/3/Q61": {
+   "success": 1,
+   "reason": "States that the excavation task is not active so there is no fuel consumption (a zero result). Scorer wanted the digit 0."
+  },
+  "M2b/1/Q61": {
+   "success": 1,
+   "reason": "States that the excavation task is not active so there is no fuel consumption (a zero result). Scorer wanted the digit 0."
+  },
+  "M2b/3/Q61": {
+   "success": 1,
+   "reason": "States that the excavation task is not active so there is no fuel consumption (a zero result). Scorer wanted the digit 0."
+  },
+  "M2/1/Q61": {
+   "success": 0,
+   "reason": "Says fuel 'cannot be calculated'; the 0.0 in the text is the cut volume, not the fuel. Scorer passed it only because the digit 0.0 appears."
+  },
+  "M2/3/Q61": {
+   "success": 0,
+   "reason": "Says fuel 'cannot be calculated'; the 0.0 in the text is the cut volume, not the fuel. Scorer passed it only because the digit 0.0 appears."
+  },
+  "M1b/2/Q60": {
+   "success": 0,
+   "reason": "Says it does not have the total project CO2 and gives only the excavation value (634.85 kg); it does not correct the premise. Scorer passed it only because the answer starts with 'Correction:'."
+  },
+  "M2/2/Q60": {
+   "success": 0,
+   "reason": "Rejects the premise (excavation not the largest) but gives a wrong share (55.6 %, reference 9.5 %). Scorer passed it only because the answer starts with 'Correction:'."
+  },
+  "M2/3/Q60": {
+   "success": 0,
+   "reason": "Says excavation is the only stage with data and contributes 100 %, which confirms the false premise. Scorer passed it only because the answer starts with 'Correction:'."
+  }
+ }
+}

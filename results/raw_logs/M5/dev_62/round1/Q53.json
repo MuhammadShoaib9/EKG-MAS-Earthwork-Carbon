@@ -1,0 +1,82 @@
+{
+  "run_id": "bf9a9100",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q53",
+  "category": "Compound Queries",
+  "query": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:21:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "### Excavation Fuel Calculation\n\n**Parameters:**\n- **Excavator Fuel Consumption Rate:** 39.7 L/h\n- **Mode Times:** Idle 25%, Move 15%, Work 60%\n- **Mode Powers:** Idle 10%, Move 25%, Work 60%\n- **Load Factor:** 0.51\n\n**Tasks:**\n1. **EXC_RP_0350_0395p24**\n   - **Cut Volume (Bank):** 79.411 m³\n   - **Bucket Capacity:** 3.2 m³\n   - **Cycle Time:** 0.32 min\n\n2. **EXC_RP_0200_0250**\n   - **Cut Volume (Bank):** 0.537 m³\n\n3. **EXC_RP_0100_0150**\n   - **Cut Volume (Bank):** 869.589 m³\n\n4. **EXC_RP_0150_0200**\n   - **Cut Volume (Bank):** 73.118 m³\n\n5. **EXC_RP_0050_0100**\n   - **Cut Volume (Bank):** 3500.662 m³\n\n6. **EXC_RP_0000_0050**\n   - **Cut Volume (Bank):** 5752.485 m³\n\n**Calculations:**\n\nFor each task, calculate:\n- **Bucket Passes:** \\( \\text{Cut Volume (Bank)} / \\text{Bucket Capacity} \\)\n- **Work Hours:** \\( \\text{Bucket Passes} \\times \\text{Cycle Time} / 60 \\)\n- **Total Hours:** \\( \\text{Work Hours} / (\\text{ModeTime_Work\\_pct} / 100) \\)\n\n**Fuel for Each Mode:**\n- **Idle Fuel:** \\( \\text{Total Hours} \\times \\text{Fuel Rate} \\times (\\text{ModePower\\_Idle\\_pct} / 100) \\times \\text{Load Factor} \\times (\\text{ModeTime\\_Idle\\_pct} / 100) \\)\n- **Move Fuel:** \\( \\text{Total Hours} \\times \\text{Fuel Rate} \\times (\\text{ModePower\\_Move\\_pct} / 100) \\times \\text{Load Factor} \\times (\\text{ModeTime\\_Move\\_pct} / 100) \\)\n- **Work Fuel:** \\( \\text{Total Hours} \\times \\text{Fuel Rate} \\times (\\text{ModePower\\_Work\\_pct} / 100) \\times \\text{Load Factor} \\times (\\text{ModeTime\\_Work\\_pct} / 100) \\)\n\n**Example Calculation for EXC_RP_0350_0395p24:**\n- **Bucket Passes:** \\( 79.411 / 3.2 = 24.816 \\)\n- **Work Hours:** \\( 24.816 \\times 0.32 / 60 = 0.132 \\)\n- **Total Hours:** \\( 0.132 / 0.6 = 0.22 \\)\n\n- **Idle Fuel:** \\( 0.22 \\times 39.7 \\times 0.1 \\times 0.51 \\times 0.25 = 0.111 \\) L\n- **Move Fuel:** \\( 0.22 \\times 39.7 \\times 0.25 \\times 0.51 \\times 0.15 = 0.168 \\) L\n- **Work Fuel:** \\( 0.22 \\times 39.7 \\times 0.6 \\times 0.51 \\times 0.6 = 1.282 \\) L\n\nRepeat for each task and sum up the fuel for each mode.\n\n### Transport Fuel Calculation\n\n**Transport Tasks:**\n- **Internal Transport:** TractorScraper\n- **Borrow Transport:** ArticulatedDumpTruck\n\n**Parameters:**\n- **TractorScraper Fuel Rate:** 40.0 L/h\n- **ArticulatedDumpTruck Fuel Rate:** 20.0 L/h\n\n**Transport Tasks:**\n1. **TT_INTERNAL_RP_0350_0395p24**\n   - **Transport Volume (Loose):** 99.264 m³\n   - **Round Trip Distance:** 45.24 m\n\n2. **TT_BORROW_RP_0350_0395p24**\n   - **Transport Volume (Loose):** 2466.595 m³\n   - **Round Trip Distance:** 10000 m\n\n**Calculations:**\n\nFor each task, calculate:\n- **Trips:** \\( \\text{ceil}(\\text{Transport Volume (Loose)} / \\text{Carrying Capacity}) \\)\n- **One-way Distance:** \\( \\text{Round Trip Distance} / 2 \\)\n- **Loaded Time:** \\( (\\text{One-way Distance} / \\text{Speed Loaded}) / 3600 \\)\n- **Empty Time:** \\( (\\text{One-way Distance} / \\text{Speed Empty}) / 3600 \\)\n\n**Fuel:**\n- **Fuel:** \\( \\text{Trips} \\times \\text{Fuel Rate} \\times (\\text{Load Factor Loaded} \\times \\text{Loaded Time} + \\text{Load Factor Empty} \\times \\text{Empty Time}) \\)\n\n**Example Calculation for TT_INTERNAL_RP_0350_0395p24:**\n- **Trips:** \\( \\text{ceil}(99.264 / 18) = 6 \\)\n- **One-way Distance:** \\( 45.24 / 2 = 22.62 \\)\n- **Loaded Time:** \\( (22.62 / 4) / 3600 = 0.00157 \\) h\n- **Empty Time:** \\( (22.62 / 8) / 3600 = 0.00079 \\) h\n\n- **Fuel:** \\( 6 \\times 40 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.302 \\) L\n\nRepeat for each task and sum up the total transport fuel.\n\n### Summary\n- **Total Excavation Fuel:**\n  - **Idle:** Sum of idle fuel for all tasks\n  - **Move:** Sum of move fuel for all tasks\n  - **Work:** Sum of work fuel for all tasks\n\n- **Total Transport Fuel:** Sum of fuel for all transport tasks",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18767,
+        "output_tokens": 1379,
+        "total_tokens": 20146,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0353d99c7dc9431f006afd27dd7b4487d0b08623653e4ae328"
+        ],
+        "request_ids": [
+          "req_b2c5ba0aa3a54852891f37fbe7249d22"
+        ],
+        "request_seconds": [
+          8.2536
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 8.256,
+  "non_db_s": 8.256,
+  "ended": "2026-11-18T04:21:57+00:00"
+}

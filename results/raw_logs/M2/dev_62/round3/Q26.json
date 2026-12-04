@@ -1,0 +1,225 @@
+{
+  "run_id": "2216df8c",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q26",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which stage burns the least diesel?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:19:35+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The stage that burns the least diesel is the **Excavation** stage, with a total of 244.17 liters.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "ifc_inventory_summary",
+    "get_entity_table",
+    "get_entity_table",
+    "calculate_transport_formula",
+    "calculate_excavation_formula",
+    "calculate_compaction_formula",
+    "combine_stage_totals"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "ifc_inventory_summary",
+      "get_entity_table",
+      "get_entity_table",
+      "calculate_transport_formula",
+      "calculate_excavation_formula",
+      "calculate_compaction_formula",
+      "combine_stage_totals"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Which stage burns the least diesel?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "ifc_inventory_summary",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0017,
+        "depth": 0
+      },
+      {
+        "name": "get_entity_table",
+        "args": [
+          "'IfcTask'",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0035,
+        "depth": 0
+      },
+      {
+        "name": "get_entity_table",
+        "args": [
+          "'IfcConstructionEquipmentResource'",
+          "''",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0033,
+        "depth": 0
+      },
+      {
+        "name": "calculate_compaction_formula",
+        "args": [
+          "'[{\"treated_volume_m3\": 95.653, \"passes\": 6, \"load_factor\": 0.495, \"width_m\": 2.",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_formula",
+        "args": [
+          "'[{\"cut_volume_bank_m3\": 79.411, \"load_factor\": 0.51, \"bucket_capacity_m3\": 3.2,",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_formula",
+        "args": [
+          "'[{\"volume_loose_m3\": 99.264, \"round_trip_m\": 45.24, \"capacity_m3\": 18.0, \"fuel_",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      },
+      {
+        "name": "combine_stage_totals",
+        "args": [
+          "'[{\"stage\": \"Transport\", \"total_fuel_L\": 1968.47, \"total_CO2_kg\": 5118.02}, {\"st"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 6,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "ifc_inventory_summary",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_entity_table",
+            "arguments": "{\"ifc_type\":\"IfcTask\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_entity_table",
+            "arguments": "{\"ifc_type\":\"IfcConstructionEquipmentResource\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"volume_loose_m3\\\": 99.264, \\\"round_trip_m\\\": 45.24, \\\"capacity_m3\\\": 18.0, \\\"fuel_rate_L_per_h\\\": 40.0, \\\"load_factor_loaded\\\": 0.4, \\\"load_factor_empty\\\": 0.75, \\\"speed_loaded_mps\\\": 4.0, \\\"speed_empty_mps\\\": 8.0}, {\\\"volume_loose_m3\\\": 7127.544, \\\"round_trip_m\\\": 397.766, \\\"capacity_m3\\\": 18.0, \\\"fuel_rate_L_per_h\\\": 40.0, \\\"load_factor_loaded\\\": 0.4, \\\"load_factor_empty\\\": 0.75, \\\"speed_loaded_mps\\\": 4.0, \\\"speed_empty_mps\\\": 8.0}, {\\\"volume_loose_m3\\\": 1268.229, \\\"round_trip_m\\\": 57.146, \\\"capacity_m3\\\": 18.0, \\\"fuel_rate_L_per_h\\\": 40.0, \\\"load_factor_loaded\\\": 0.4, \\\"load_factor_empty\\\": 0.75, \\\"speed_loaded_mps\\\": 4.0, \\\"speed_empty_mps\\\": 8.0}, {\\\"volume_loose_m3\\\": 3996.24, \\\"round_trip_m\\\": 196.57, \\\"capacity_m3\\\": 18.0, \\\"fuel_rate_L_per_h\\\": 40.0, \\\"load_factor_loaded\\\": 0.4, \\\"load_factor_empty\\\": 0.75, \\\"speed_loaded_mps\\\": 4.0, \\\"speed_empty_mps\\\": 8.0}, {\\\"volume_loose_m3\\\": 132.851, \\\"round_trip_m\\\": 50.0, \\\"capacity_m3\\\": 18.0, \\\"fuel_rate_L_per_h\\\": 40.0, \\\"load_factor_loaded\\\": 0.4, \\\"load_factor_empty\\\": 0.75, \\\"speed_loaded_mps\\\": 4.0, \\\"speed_empty_mps\\\": 8.0}, {\\\"volume_loose_m3\\\": 220.624, \\\"round_trip_m\\\": 50.0, \\\"capacity_m3\\\": 18.0, \\\"fuel_rate_L_per_h\\\": 40.0, \\\"load_factor_loaded\\\": 0.4, \\\"load_factor_empty\\\": 0.75, \\\"speed_loaded_mps\\\": 4.0, \\\"speed_empty_mps\\\": 8.0}, {\\\"volume_loose_m3\\\": 2466.595, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 25.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.25, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 8.0, \\\"speed_empty_mps\\\": 12.0}, {\\\"volume_loose_m3\\\": 1606.12, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 25.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.25, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 8.0, \\\"speed_empty_mps\\\": 12.0}, {\\\"volume_loose_m3\\\": 8144.607, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 25.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.25, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 8.0, \\\"speed_empty_mps\\\": 12.0}, {\\\"volume_loose_m3\\\": 9295.954, \\\"round_trip_m\\\": 10000.0, \\\"capacity_m3\\\": 25.0, \\\"fuel_rate_L_per_h\\\": 20.0, \\\"load_factor_loaded\\\": 0.25, \\\"load_factor_empty\\\": 0.5, \\\"speed_loaded_mps\\\": 8.0, \\\"speed_empty_mps\\\": 12.0}]\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_excavation_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"cut_volume_bank_m3\\\": 79.411, \\\"load_factor\\\": 0.51, \\\"bucket_capacity_m3\\\": 3.2, \\\"cycle_time_min\\\": 0.32, \\\"fuel_rate_L_per_h\\\": 39.7, \\\"time_idle_pct\\\": 25.0, \\\"time_move_pct\\\": 15.0, \\\"time_work_pct\\\": 60.0, \\\"power_idle_pct\\\": 10.0, \\\"power_move_pct\\\": 25.0, \\\"power_work_pct\\\": 60.0}, {\\\"cut_volume_bank_m3\\\": 0.537, \\\"load_factor\\\": 0.51, \\\"bucket_capacity_m3\\\": 3.2, \\\"cycle_time_min\\\": 0.32, \\\"fuel_rate_L_per_h\\\": 39.7, \\\"time_idle_pct\\\": 25.0, \\\"time_move_pct\\\": 15.0, \\\"time_work_pct\\\": 60.0, \\\"power_idle_pct\\\": 10.0, \\\"power_move_pct\\\": 25.0, \\\"power_work_pct\\\": 60.0}, {\\\"cut_volume_bank_m3\\\": 869.589, \\\"load_factor\\\": 0.51, \\\"bucket_capacity_m3\\\": 3.2, \\\"cycle_time_min\\\": 0.32, \\\"fuel_rate_L_per_h\\\": 39.7, \\\"time_idle_pct\\\": 25.0, \\\"time_move_pct\\\": 15.0, \\\"time_work_pct\\\": 60.0, \\\"power_idle_pct\\\": 10.0, \\\"power_move_pct\\\": 25.0, \\\"power_work_pct\\\": 60.0}, {\\\"cut_volume_bank_m3\\\": 73.118, \\\"load_factor\\\": 0.51, \\\"bucket_capacity_m3\\\": 3.2, \\\"cycle_time_min\\\": 0.32, \\\"fuel_rate_L_per_h\\\": 39.7, \\\"time_idle_pct\\\": 25.0, \\\"time_move_pct\\\": 15.0, \\\"time_work_pct\\\": 60.0, \\\"power_idle_pct\\\": 10.0, \\\"power_move_pct\\\": 25.0, \\\"power_work_pct\\\": 60.0}, {\\\"cut_volume_bank_m3\\\": 3500.662, \\\"load_factor\\\": 0.51, \\\"bucket_capacity_m3\\\": 3.2, \\\"cycle_time_min\\\": 0.32, \\\"fuel_rate_L_per_h\\\": 39.7, \\\"time_idle_pct\\\": 25.0, \\\"time_move_pct\\\": 15.0, \\\"time_work_pct\\\": 60.0, \\\"power_idle_pct\\\": 10.0, \\\"power_move_pct\\\": 25.0, \\\"power_work_pct\\\": 60.0}, {\\\"cut_volume_bank_m3\\\": 5752.485, \\\"load_factor\\\": 0.51, \\\"bucket_capacity_m3\\\": 3.2, \\\"cycle_time_min\\\": 0.32, \\\"fuel_rate_L_per_h\\\": 39.7, \\\"time_idle_pct\\\": 25.0, \\\"time_move_pct\\\": 15.0, \\\"time_work_pct\\\": 60.0, \\\"power_idle_pct\\\": 10.0, \\\"power_move_pct\\\": 25.0, \\\"power_work_pct\\\": 60.0}]\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_compaction_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"treated_volume_m3\\\": 95.653, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 6693.087, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 47.50305, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 1847.418, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 6288.238, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 913.125, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 2877.293, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 158.849, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}, {\\\"treated_volume_m3\\\": 52.5, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 1.68, \\\"speed_kmh\\\": 12.0, \\\"thickness_mm\\\": 150.0, \\\"fuel_rate_L_per_h\\\": 8.0}, {\\\"treated_volume_m3\\\": 5864.117, \\\"passes\\\": 6, \\\"load_factor\\\": 0.495, \\\"width_m\\\": 2.13, \\\"speed_kmh\\\": 10.0, \\\"thickness_mm\\\": 100.0, \\\"fuel_rate_L_per_h\\\": 10.0}]\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "combine_stage_totals",
+            "arguments": "{\"stage_totals_json\":\"[{\\\"stage\\\": \\\"Transport\\\", \\\"total_fuel_L\\\": 1968.47, \\\"total_CO2_kg\\\": 5118.02}, {\\\"stage\\\": \\\"Excavation\\\", \\\"total_fuel_L\\\": 244.17, \\\"total_CO2_kg\\\": 634.85}, {\\\"stage\\\": \\\"Compaction\\\", \\\"total_fuel_L\\\": 347.37, \\\"total_CO2_kg\\\": 903.16} ]\"}"
+          }
+        ],
+        "input_tokens": 78317,
+        "output_tokens": 2867,
+        "total_tokens": 81184,
+        "requests": 6,
+        "model_returned": null,
+        "response_ids": [
+          "resp_01e53aa053f2c34c006afd5f97c7b887d0a047d6b2ce12d188",
+          "resp_01e53aa053f2c34c006afd5f9ad02887d0b648434baf4a181b",
+          "resp_01e53aa053f2c34c006afd5f9ccfb887d09e59c7660dc90709",
+          "resp_01e53aa053f2c34c006afd5f9e9d8887d0879ce3013c3f66b8",
+          "resp_01e53aa053f2c34c006afd5fb6875c87d09d1a11bd01e4523e",
+          "resp_01e53aa053f2c34c006afd5fbb4c9087d096879e974f1ccade"
+        ],
+        "request_ids": [
+          "req_e9935b56bbdc4371b95edcf8689145dc",
+          "req_b5a1c7091a11443eb9c49c20863ca0c9",
+          "req_4fe02fc06c364f8ebdb6b3afaa379e33",
+          "req_f35566a6b2b74e1e9285e7a270d12a02",
+          "req_d5d7a874012f412d97d0be97028db514",
+          "req_c92a010d22824001a10b5f4298bd232e"
+        ],
+        "request_seconds": [
+          3.022,
+          1.9972,
+          1.7687,
+          23.9236,
+          4.7767,
+          1.8655
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 37.3802,
+  "non_db_s": 37.3802,
+  "ended": "2026-11-18T08:20:12+00:00"
+}

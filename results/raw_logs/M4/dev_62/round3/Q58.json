@@ -1,0 +1,101 @@
+{
+  "run_id": "e4c95d04",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q58",
+  "category": "Robustness Queries",
+  "query": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:06:35+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The change of -120% for the round-trip haul distance is invalid because it would make the parameter zero or negative. Please provide a reduction smaller than 100%.",
+  "structured_output": {
+    "raw_text": "The change of -120% for the round-trip haul distance is invalid because it would make the parameter zero or negative. Please provide a reduction smaller than 100%."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-120.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"transport\",\"param\":\"RoundTrip_m\",\"delta_pct\":-120}"
+          }
+        ],
+        "input_tokens": 2429,
+        "output_tokens": 63,
+        "total_tokens": 2492,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_08839710f71cd000006afd6a9bbd9087d0a588c13cfbb90fd9",
+          "resp_08839710f71cd000006afd6a9d3fe087d0ac4104d983abe6f7"
+        ],
+        "request_ids": [
+          "req_4a6d3a376a044661ac7e929d6fe03207",
+          "req_f9a189fe01294c3f8e964d4b798bc36a"
+        ],
+        "request_seconds": [
+          1.5029,
+          1.3394
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 2.8476,
+  "non_db_s": 2.8476,
+  "ended": "2026-11-18T09:06:38+00:00"
+}

@@ -1,0 +1,122 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q54",
+  "category": "Compound Queries",
+  "query": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:27:47+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total CO2 for the whole project is 6.656 tonnes. Out of this, transport contributes 5.118 tonnes.\n\nRegarding the impact of a 10% increase in loaded speed, this is out of scope as the model does not account for speed variations.",
+  "structured_output": {
+    "raw_text": "The total CO2 for the whole project is 6.656 tonnes. Out of this, transport contributes 5.118 tonnes.\n\nRegarding the impact of a 10% increase in loaded speed, this is out of scope as the model does not account for speed variations."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total CO2 for the whole project, and also how much would it fall if loaded speed rose by 10%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0451,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0205,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 10,
+    "cypher_seconds": 0.03959280005074106,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "get_project_total_co2",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1592,
+        "output_tokens": 120,
+        "total_tokens": 1712,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0edd1ad3b237e5b6006afd537433ec87d0a8224a302d1320d4",
+          "resp_0edd1ad3b237e5b6006afd5375c57087d0a4ff32a182236ac4",
+          "resp_0edd1ad3b237e5b6006afd5377109887d0a163cfc11c4fa5af"
+        ],
+        "request_ids": [
+          "req_50c3a8ff7062474e8aa6ec07a522b971",
+          "req_54f9347b36b445a8804099f9bb350a39",
+          "req_6e3a32006c0c47bab502ebf607993a9b"
+        ],
+        "request_seconds": [
+          1.5316,
+          1.2635,
+          1.7534
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 10,
+  "cypher_s": 0.0396,
+  "max_turns_reached": false,
+  "latency_s": 4.6254,
+  "non_db_s": 4.5858,
+  "ended": "2026-11-18T07:27:52+00:00"
+}

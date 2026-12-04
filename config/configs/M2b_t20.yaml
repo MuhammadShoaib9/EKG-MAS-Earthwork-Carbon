@@ -1,0 +1,10 @@
+# M2b = M2 + data dictionary (how the IFC stores its data) in the instructions.
+name: M2b_t20
+backend: m2_v2
+data: ifc_file
+data_dictionary: "on"
+router: "off"
+splitter: "off"
+architecture: supervisor
+agents: supervisor + 5 specialists (same generic tools)
+max_turns: 20   # sensitivity check only: same as M2b but a 20-turn limit (main results use 10)

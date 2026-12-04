@@ -1,0 +1,275 @@
+{
+  "run_id": "215e2ca4",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q12",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show transport fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:25:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"task_breakdown\",\n  \"stage\": \"transport\",\n  \"total_CO2_kg\": 5118.02,\n  \"total_fuel_L\": 1968.47,\n  \"tasks\": [\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"TaskName\": \"TT_BORROW_RP_0000_0050\",\n      \"TaskType\": \"Borrow\",\n      \"Resource\": \"HAULER_ArticulatedDumpTruck\",\n      \"VolBank_m3\": 0.0,\n      \"VolLoose_m3\": 0.0,\n      \"RoundTrip_m\": 10000.0,\n      \"Trips\": 0,\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    },\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"TaskName\": \"TT_INTERNAL_RP_0000_0050\",\n      \"TaskType\": \"Internal\",\n      \"Resource\": \"HAULER_TractorScraper\",\n      \"VolBank_m3\": 176.5,\n      \"VolLoose_m3\": 220.62,\n      \"RoundTrip_m\": 50.0,\n      \"Trips\": 13,\n      \"Fuel_L\": 0.7,\n      \"CO2_kg\": 1.82\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"TaskName\": \"TT_BORROW_RP_0050_0100\",\n      \"TaskType\": \"Borrow\",\n      \"Resource\": \"HAULER_ArticulatedDumpTruck\",\n      \"VolBank_m3\": 0.0,\n      \"VolLoose_m3\": 0.0,\n      \"RoundTrip_m\": 10000.0,\n      \"Trips\": 0,\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"TaskName\": \"TT_INTERNAL_RP_0050_0100\",\n      \"TaskType\": \"Internal\",\n      \"Resource\": \"HAULER_TractorScraper\",\n      \"VolBank_m3\": 106.28,\n      \"VolLoose_m3\": 132.85,\n      \"RoundTrip_m\": 50.0,\n      \"Trips\": 8,\n      \"Fuel_L\": 0.43,\n      \"CO2_kg\": 1.12\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"TaskName\": \"TT_BORROW_RP_0100_0150\",\n      \"TaskType\": \"Borrow\",\n      \"Resource\": \"HAULER_ArticulatedDumpTruck\",\n      \"VolBank_m3\": 0.0,\n      \"VolLoose_m3\": 0.0,\n      \"RoundTrip_m\": 10000.0,\n      \"Trips\": 0,\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"TaskName\": \"TT_INTERNAL_RP_0100_0150\",\n      \"TaskType\": \"Internal\",\n      \"Resource\": \"HAULER_TractorScraper\",\n      \"VolBank_m3\": 1014.58,\n      \"VolLoose_m3\": 1268.23,\n      \"RoundTrip_m\": 57.15,\n      \"Trips\": 71,\n      \"Fuel_L\": 4.37,\n      \"CO2_kg\": 11.35\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"TaskName\": \"TT_BORROW_RP_0150_0200\",\n      \"TaskType\": \"Borrow\",\n      \"Resource\": \"HAULER_ArticulatedDumpTruck\",\n      \"VolBank_m3\": 0.0,\n      \"VolLoose_m3\": 0.0,\n      \"RoundTrip_m\": 10000.0,\n      \"Trips\": 0,\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"TaskName\": \"TT_INTERNAL_RP_0150_0200\",\n      \"TaskType\": \"Internal\",\n      \"Resource\": \"HAULER_TractorScraper\",\n      \"VolBank_m3\": 3196.99,\n      \"VolLoose_m3\": 3996.24,\n      \"RoundTrip_m\": 196.57,\n      \"Trips\": 223,\n      \"Fuel_L\": 47.18,\n      \"CO2_kg\": 122.68\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"TaskName\": \"TT_BORROW_RP_0200_0250\",\n      \"TaskType\": \"Borrow\",\n      \"Resource\": \"HAULER_ArticulatedDumpTruck\",\n      \"VolBank_m3\": 1284.9,\n      \"VolLoose_m3\": 1606.12,\n      \"RoundTrip_m\": 10000.0,\n      \"Trips\": 65,\n      \"Fuel_L\": 131.66,\n      \"CO2_kg\": 342.3\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"TaskName\": \"TT_INTERNAL_RP_0200_0250\",\n      \"TaskType\": \"Internal\",\n      \"Resource\": \"HAULER_TractorScraper\",\n      \"VolBank_m3\": 5702.04,\n      \"VolLoose_m3\": 7127.54,\n      \"RoundTrip_m\": 397.77,\n      \"Trips\": 396,\n      \"Fuel_L\": 169.55,\n      \"CO2_kg\": 440.82\n    },\n    {\n      \"RoadPart\": \"RP_0250_0300\",\n      \"TaskName\": \"TT_BORROW_RP_0250_0300\",\n      \"TaskType\": \"Borrow\",\n      \"Resource\": \"HAULER_ArticulatedDumpTruck\",\n      \"VolBank_m3\": 7436.76,\n      \"VolLoose_m3\": 9295.95,\n      \"RoundTrip_m\": 10000.0,\n      \"Trips\": 372,\n      \"Fuel_L\": 753.47,\n      \"CO2_kg\": 1959.03\n    },\n    {\n      \"RoadPart\": \"RP_0250_0300\",\n      \"TaskName\": \"TT_INTERNAL_RP_0250_0300\",\n      \"TaskType\": \"Internal\",\n      \"Resource\": \"HAULER_TractorScraper\",\n      \"VolBank_m3\": 0.0,\n      \"VolLoose_m3\": 0.0,\n      \"RoundTrip_m\": 0.0,\n      \"Trips\": 0,\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    },\n    {\n      \"RoadPart\": \"RP_0300_0350\",\n      \"TaskName\": \"TT_BORROW_RP_0300_0350\",\n      \"TaskType\": \"Borrow\",\n      \"Resource\": \"HAULER_ArticulatedDumpTruck\",\n      \"VolBank_m3\": 6515.69,\n      \"VolLoose_m3\": 8144.61,\n      \"RoundTrip_m\": 10000.0,\n      \"Trips\": 326,\n      \"Fuel_L\": 660.3,\n      \"CO2_kg\": 1716.78\n    },\n    {\n      \"RoadPart\": \"RP_0300_0350\",\n      \"TaskName\": \"TT_INTERNAL_RP_0300_0350\",\n      \"TaskType\": \"Internal\",\n      \"Resource\": \"HAULER_TractorScraper\",\n      \"VolBank_m3\": 0.0,\n      \"VolLoose_m3\": 0.0,\n      \"RoundTrip_m\": 0.0,\n      \"Trips\": 0,\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"TaskName\": \"TT_BORROW_RP_0350_0395p24\",\n      \"TaskType\": \"Borrow\",\n      \"Resource\": \"HAULER_ArticulatedDumpTruck\",\n      \"VolBank_m3\": 1973.28,\n      \"VolLoose_m3\": 2466.59,\n      \"RoundTrip_m\": 10000.0,\n      \"Trips\": 99,\n      \"Fuel_L\": 200.52,\n      \"CO2_kg\": 521.35\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"TaskName\": \"TT_INTERNAL_RP_0350_0395p24\",\n      \"TaskType\": \"Internal\",\n      \"Resource\": \"HAULER_TractorScraper\",\n      \"VolBank_m3\": 79.41,\n      \"VolLoose_m3\": 99.26,\n      \"RoundTrip_m\": 45.24,\n      \"Trips\": 6,\n      \"Fuel_L\": 0.29,\n      \"CO2_kg\": 0.76\n    }\n  ]\n}",
+  "structured_output": {
+    "type": "task_breakdown",
+    "stage": "transport",
+    "total_CO2_kg": 5118.02,
+    "total_fuel_L": 1968.47,
+    "tasks": [
+      {
+        "RoadPart": "RP_0000_0050",
+        "TaskName": "TT_BORROW_RP_0000_0050",
+        "TaskType": "Borrow",
+        "Resource": "HAULER_ArticulatedDumpTruck",
+        "VolBank_m3": 0.0,
+        "VolLoose_m3": 0.0,
+        "RoundTrip_m": 10000.0,
+        "Trips": 0,
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      },
+      {
+        "RoadPart": "RP_0000_0050",
+        "TaskName": "TT_INTERNAL_RP_0000_0050",
+        "TaskType": "Internal",
+        "Resource": "HAULER_TractorScraper",
+        "VolBank_m3": 176.5,
+        "VolLoose_m3": 220.62,
+        "RoundTrip_m": 50.0,
+        "Trips": 13,
+        "Fuel_L": 0.7,
+        "CO2_kg": 1.82
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "TaskName": "TT_BORROW_RP_0050_0100",
+        "TaskType": "Borrow",
+        "Resource": "HAULER_ArticulatedDumpTruck",
+        "VolBank_m3": 0.0,
+        "VolLoose_m3": 0.0,
+        "RoundTrip_m": 10000.0,
+        "Trips": 0,
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "TaskName": "TT_INTERNAL_RP_0050_0100",
+        "TaskType": "Internal",
+        "Resource": "HAULER_TractorScraper",
+        "VolBank_m3": 106.28,
+        "VolLoose_m3": 132.85,
+        "RoundTrip_m": 50.0,
+        "Trips": 8,
+        "Fuel_L": 0.43,
+        "CO2_kg": 1.12
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "TaskName": "TT_BORROW_RP_0100_0150",
+        "TaskType": "Borrow",
+        "Resource": "HAULER_ArticulatedDumpTruck",
+        "VolBank_m3": 0.0,
+        "VolLoose_m3": 0.0,
+        "RoundTrip_m": 10000.0,
+        "Trips": 0,
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "TaskName": "TT_INTERNAL_RP_0100_0150",
+        "TaskType": "Internal",
+        "Resource": "HAULER_TractorScraper",
+        "VolBank_m3": 1014.58,
+        "VolLoose_m3": 1268.23,
+        "RoundTrip_m": 57.15,
+        "Trips": 71,
+        "Fuel_L": 4.37,
+        "CO2_kg": 11.35
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "TaskName": "TT_BORROW_RP_0150_0200",
+        "TaskType": "Borrow",
+        "Resource": "HAULER_ArticulatedDumpTruck",
+        "VolBank_m3": 0.0,
+        "VolLoose_m3": 0.0,
+        "RoundTrip_m": 10000.0,
+        "Trips": 0,
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "TaskName": "TT_INTERNAL_RP_0150_0200",
+        "TaskType": "Internal",
+        "Resource": "HAULER_TractorScraper",
+        "VolBank_m3": 3196.99,
+        "VolLoose_m3": 3996.24,
+        "RoundTrip_m": 196.57,
+        "Trips": 223,
+        "Fuel_L": 47.18,
+        "CO2_kg": 122.68
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "TaskName": "TT_BORROW_RP_0200_0250",
+        "TaskType": "Borrow",
+        "Resource": "HAULER_ArticulatedDumpTruck",
+        "VolBank_m3": 1284.9,
+        "VolLoose_m3": 1606.12,
+        "RoundTrip_m": 10000.0,
+        "Trips": 65,
+        "Fuel_L": 131.66,
+        "CO2_kg": 342.3
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "TaskName": "TT_INTERNAL_RP_0200_0250",
+        "TaskType": "Internal",
+        "Resource": "HAULER_TractorScraper",
+        "VolBank_m3": 5702.04,
+        "VolLoose_m3": 7127.54,
+        "RoundTrip_m": 397.77,
+        "Trips": 396,
+        "Fuel_L": 169.55,
+        "CO2_kg": 440.82
+      },
+      {
+        "RoadPart": "RP_0250_0300",
+        "TaskName": "TT_BORROW_RP_0250_0300",
+        "TaskType": "Borrow",
+        "Resource": "HAULER_ArticulatedDumpTruck",
+        "VolBank_m3": 7436.76,
+        "VolLoose_m3": 9295.95,
+        "RoundTrip_m": 10000.0,
+        "Trips": 372,
+        "Fuel_L": 753.47,
+        "CO2_kg": 1959.03
+      },
+      {
+        "RoadPart": "RP_0250_0300",
+        "TaskName": "TT_INTERNAL_RP_0250_0300",
+        "TaskType": "Internal",
+        "Resource": "HAULER_TractorScraper",
+        "VolBank_m3": 0.0,
+        "VolLoose_m3": 0.0,
+        "RoundTrip_m": 0.0,
+        "Trips": 0,
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      },
+      {
+        "RoadPart": "RP_0300_0350",
+        "TaskName": "TT_BORROW_RP_0300_0350",
+        "TaskType": "Borrow",
+        "Resource": "HAULER_ArticulatedDumpTruck",
+        "VolBank_m3": 6515.69,
+        "VolLoose_m3": 8144.61,
+        "RoundTrip_m": 10000.0,
+        "Trips": 326,
+        "Fuel_L": 660.3,
+        "CO2_kg": 1716.78
+      },
+      {
+        "RoadPart": "RP_0300_0350",
+        "TaskName": "TT_INTERNAL_RP_0300_0350",
+        "TaskType": "Internal",
+        "Resource": "HAULER_TractorScraper",
+        "VolBank_m3": 0.0,
+        "VolLoose_m3": 0.0,
+        "RoundTrip_m": 0.0,
+        "Trips": 0,
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "TaskName": "TT_BORROW_RP_0350_0395p24",
+        "TaskType": "Borrow",
+        "Resource": "HAULER_ArticulatedDumpTruck",
+        "VolBank_m3": 1973.28,
+        "VolLoose_m3": 2466.59,
+        "RoundTrip_m": 10000.0,
+        "Trips": 99,
+        "Fuel_L": 200.52,
+        "CO2_kg": 521.35
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "TaskName": "TT_INTERNAL_RP_0350_0395p24",
+        "TaskType": "Internal",
+        "Resource": "HAULER_TractorScraper",
+        "VolBank_m3": 79.41,
+        "VolLoose_m3": 99.26,
+        "RoundTrip_m": 45.24,
+        "Trips": 6,
+        "Fuel_L": 0.29,
+        "CO2_kg": 0.76
+      }
+    ]
+  },
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "calculate_transport_co2"
+  ],
+  "trace": {
+    "query": "Show transport fuel and CO₂ per task.",
+    "detected_intents": [
+      "transport"
+    ],
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "calculate_transport_co2"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show transport fuel and CO₂ per task.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_task'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0133,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.0068521000212058425,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0069,
+  "max_turns_reached": false,
+  "latency_s": 0.0135,
+  "non_db_s": 0.0066,
+  "ended": "2026-11-18T06:25:49+00:00"
+}

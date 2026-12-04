@@ -1,0 +1,125 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q9",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What percentage of total project CO₂ does transport account for?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:27:06+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The transport stage accounts for 5.118 tonnes of CO₂. To determine the percentage of total project CO₂ that this represents, I would need the total project CO₂ emissions. If you have that information, I can help calculate the percentage.",
+  "structured_output": {
+    "raw_text": "The transport stage accounts for 5.118 tonnes of CO₂. To determine the percentage of total project CO₂ that this represents, I would need the total project CO₂ emissions. If you have that information, I can help calculate the percentage."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What percentage of total project CO₂ does transport account for?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "What percentage of total project CO₂ does transport account for?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0042,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0195,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.01681319999624975,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1850,
+        "output_tokens": 96,
+        "total_tokens": 1946,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_01bf718eba1240a3006afd453a4f3487d0b2e7609cf03d4307",
+          "resp_01bf718eba1240a3006afd453c991c87d0842bc71600a9a2a4",
+          "resp_01bf718eba1240a3006afd453f674487d0b5fd02434d43e6be",
+          "resp_01bf718eba1240a3006afd4541b25c87d0a03539b812fe6fcf"
+        ],
+        "request_ids": [
+          "req_b81ac1c6ae2d4ec8b8b20cf704702299",
+          "req_08084b5f8c624803899992bc9c7b8444",
+          "req_7d9c8f70d97f4e11be1be531246b09df",
+          "req_71d47f2c02954712bb4c75110c3cf82f"
+        ],
+        "request_seconds": [
+          2.3094,
+          2.7979,
+          2.2572,
+          2.1158
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0168,
+  "max_turns_reached": false,
+  "latency_s": 9.5157,
+  "non_db_s": 9.4989,
+  "ended": "2026-11-18T06:27:15+00:00"
+}

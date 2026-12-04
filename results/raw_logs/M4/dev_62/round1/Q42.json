@@ -1,0 +1,156 @@
+{
+  "run_id": "7c342ee1",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q42",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:07:11+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The single compaction parameter that, when improved by 10%, yields the greatest CO₂ saving is the **Fuel Rate (Lph)**. This change results in a CO₂ reduction of approximately 90.32 kg.",
+  "structured_output": {
+    "raw_text": "The single compaction parameter that, when improved by 10%, yields the greatest CO₂ saving is the **Fuel Rate (Lph)**. This change results in a CO₂ reduction of approximately 90.32 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "favourable_sweep_payload",
+        "args": [
+          "'compaction'",
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.112,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 24,
+    "cypher_seconds": 0.06330819989671,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_favourable_sweep",
+            "arguments": "{\"stage\":\"compaction\",\"magnitude_pct\":10.0}"
+          }
+        ],
+        "input_tokens": 4186,
+        "output_tokens": 75,
+        "total_tokens": 4261,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_016c0914979916f7006afd247000f887d0a6ec7b2fbbae0f84",
+          "resp_016c0914979916f7006afd2471c1e887d0803c16aaa2b7f332"
+        ],
+        "request_ids": [
+          "req_7223218d2c524fda843057582d7988d4",
+          "req_dda6f4532aef473ab684259f56dde53b"
+        ],
+        "request_seconds": [
+          1.769,
+          1.7026
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 24,
+  "cypher_s": 0.0633,
+  "max_turns_reached": false,
+  "latency_s": 3.5892,
+  "non_db_s": 3.5259,
+  "ended": "2026-11-18T04:07:15+00:00"
+}

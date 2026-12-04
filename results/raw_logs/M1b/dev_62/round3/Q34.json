@@ -1,0 +1,125 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q34",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:07:51+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The current CO₂ impact of transport is 5.118 tonnes. To quantify the impact of raising the transport loaded load factor by 20%, we would need to adjust the model parameters and recalculate. This specific adjustment is out of scope for the current model.",
+  "structured_output": {
+    "raw_text": "The current CO₂ impact of transport is 5.118 tonnes. To quantify the impact of raising the transport loaded load factor by 20%, we would need to adjust the model parameters and recalculate. This specific adjustment is out of scope for the current model."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0043,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0099,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.009585700026946142,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1870,
+        "output_tokens": 99,
+        "total_tokens": 1969,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0302ba549d8aa7f2006afd5cd7b18887d095606b470fc60dc5",
+          "resp_0302ba549d8aa7f2006afd5cd8e96487d0b4d1a268f006e320",
+          "resp_0302ba549d8aa7f2006afd5cda376887d0b4d1508cd0a60d02",
+          "resp_0302ba549d8aa7f2006afd5cdbc0c487d0a8dd650247af4eda"
+        ],
+        "request_ids": [
+          "req_40e15f091978414a958783429039faec",
+          "req_690ab1dce09f4c93af6a12db7a5968e9",
+          "req_cd17ebb2d882410aa6df987129f769df",
+          "req_f6dd6406a0bb46d88150b9624682a4cc"
+        ],
+        "request_seconds": [
+          1.2096,
+          1.2732,
+          1.5357,
+          1.841
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0096,
+  "max_turns_reached": false,
+  "latency_s": 5.884,
+  "non_db_s": 5.8744,
+  "ended": "2026-11-18T08:07:57+00:00"
+}

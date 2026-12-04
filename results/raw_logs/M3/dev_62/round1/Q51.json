@@ -1,0 +1,137 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q51",
+  "category": "Compound Queries",
+  "query": "What is the total excavation fuel for the project, and also how much would transport CO2 change if the round-trip haul distance is cut by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:02:09+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total excavation fuel for the project is 244.17 liters.\n\nRegarding the transport CO2, if the round-trip haul distance is cut by 10%, the transport CO2 emissions would decrease proportionally. Currently, the transport CO2 emissions are 5118.02 kg. A 10% reduction in distance would result in a 10% reduction in CO2 emissions, leading to a decrease of approximately 511.80 kg, resulting in new transport CO2 emissions of about 4606.22 kg.",
+  "structured_output": {
+    "raw_text": "The total excavation fuel for the project is 244.17 liters.\n\nRegarding the transport CO2, if the round-trip haul distance is cut by 10%, the transport CO2 emissions would decrease proportionally. Currently, the transport CO2 emissions are 5118.02 kg. A 10% reduction in distance would result in a 10% reduction in CO2 emissions, leading to a decrease of approximately 511.80 kg, resulting in new transport CO2 emissions of about 4606.22 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total excavation fuel for the project, and also how much would transport CO2 change if the round-trip haul distance is cut by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total excavation fuel for the project, and also how much would transport CO2 change if the round-trip haul d",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0277,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_mode'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0236,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0238,
+        "depth": 1
+      }
+    ],
+    "cypher_calls": 13,
+    "cypher_seconds": 0.0395931999955792,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "get_project_total_co2",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_mode\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1695,
+        "output_tokens": 203,
+        "total_tokens": 1898,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0189ad25a268ff77006afd2341d8fc87d08e7f75ce6a272bb3",
+          "resp_0189ad25a268ff77006afd2343b32c87d09349d47b813b9498",
+          "resp_0189ad25a268ff77006afd2345629087d0b566877e87a9b0cb"
+        ],
+        "request_ids": [
+          "req_dd6fef2e11994d66a316c99175e2add0",
+          "req_ae1370757fb449dc9348c6832c24e23c",
+          "req_2c5d7d48a5964a04855dd2add014eccd"
+        ],
+        "request_seconds": [
+          1.4431,
+          2.0188,
+          1.8791
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 13,
+  "cypher_s": 0.0396,
+  "max_turns_reached": false,
+  "latency_s": 5.4033,
+  "non_db_s": 5.3637,
+  "ended": "2026-11-18T04:02:14+00:00"
+}

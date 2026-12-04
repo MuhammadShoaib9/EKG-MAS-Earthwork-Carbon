@@ -1,0 +1,110 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q31",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:07:35+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The current total CO₂ emissions from transport are 5.118 tonnes. If the round-trip haul distance is reduced by 15%, the CO₂ emissions would also decrease by approximately 15%, assuming all other factors remain constant.\n\nReduction in CO₂ = 5.118 tonnes * 0.15 = 0.7677 tonnes\n\nEstimated new total CO₂ emissions = 5.118 tonnes - 0.7677 tonnes = 4.3503 tonnes\n\nSo, the reduction in transport CO₂ would be approximately 0.7677 tonnes.",
+  "structured_output": {
+    "raw_text": "The current total CO₂ emissions from transport are 5.118 tonnes. If the round-trip haul distance is reduced by 15%, the CO₂ emissions would also decrease by approximately 15%, assuming all other factors remain constant.\n\nReduction in CO₂ = 5.118 tonnes * 0.15 = 0.7677 tonnes\n\nEstimated new total CO₂ emissions = 5.118 tonnes - 0.7677 tonnes = 4.3503 tonnes\n\nSo, the reduction in transport CO₂ would be approximately 0.7677 tonnes."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0109,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.006484499957878143,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1049,
+        "output_tokens": 147,
+        "total_tokens": 1196,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_04a52284f09f4150006afd5cc7793887d0abbf100870c62649",
+          "resp_04a52284f09f4150006afd5cc95b2487d09cd5496a057a5f59",
+          "resp_04a52284f09f4150006afd5ccadc6087d09d414b750b8444c7"
+        ],
+        "request_ids": [
+          "req_fc2028d90e43473e994d28675d0b21a5",
+          "req_925473fd6ae348e691bd6797c17aff84",
+          "req_ea16743dfafc4af1ae18c608f5667a98"
+        ],
+        "request_seconds": [
+          1.8778,
+          1.4916,
+          2.5792
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0065,
+  "max_turns_reached": false,
+  "latency_s": 5.9671,
+  "non_db_s": 5.9606,
+  "ended": "2026-11-18T08:07:41+00:00"
+}

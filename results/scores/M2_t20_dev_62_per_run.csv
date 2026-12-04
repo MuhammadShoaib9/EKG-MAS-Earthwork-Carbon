@@ -1,0 +1,15 @@
+﻿config,queryset,round,qid,category,type,kind,fields_total,fields_matched,agreement,exact,status_strict,status_lenient,premise_value_ok,mape_pct,mae,success,routing_path,n_parts,split_ok,fallback_llm,error,max_turns,output_limit,latency_s,cypher_s,non_db_s
+M2_t20,dev_62,1,Q10,Project-Level Aggregate Queries,normal,numeric,3,0,0.0,0,,,,93.3477,1194.972,0,llm,1,,1,,0,0,17.249,0.0,17.249
+M2_t20,dev_62,1,Q20,Disaggregated Breakdown Queries,normal,numeric,38,0,0.0,0,,,,30.7085,46.3984,0,llm,1,,1,,0,0,9.7131,0.0,9.7131
+M2_t20,dev_62,1,Q22,Comparative and Hotspot Identification Queries,normal,numeric,4,0,0.0,0,,,,92.0655,1726.3832,0,llm,1,,1,,0,0,16.0474,0.0,16.0474
+M2_t20,dev_62,1,Q39,Structured Sensitivity Analysis Queries,normal,numeric,9,4,0.4444,0,,,,33.2643,65.3932,0,llm,1,,1,,0,0,19.4986,0.0,19.4986
+M2_t20,dev_62,1,Q4,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,107.6157,5507.7976,0,llm,1,,1,,0,0,25.6759,0.0,25.6759
+M2_t20,dev_62,1,Q40,Structured Sensitivity Analysis Queries,normal,numeric,9,3,0.3333,0,,,,65.5546,245.8135,0,llm,1,,1,,0,0,22.4068,0.0,22.4068
+M2_t20,dev_62,1,Q41,Structured Sensitivity Analysis Queries,normal,numeric,140,35,0.25,0,,,,61.6183,1597.1415,0,llm,1,,1,,0,0,29.6772,0.0,29.6772
+M2_t20,dev_62,1,Q5,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,103.459,934.4055,0,llm,1,,1,,0,0,19.4076,0.0,19.4076
+M2_t20,dev_62,1,Q52,Compound Queries,compound,numeric,2,0,0.0,0,,,,5.2959,0.6975,0,llm,1,0,1,,0,0,27.9483,0.0,27.9483
+M2_t20,dev_62,1,Q53,Compound Queries,compound,numeric,4,3,0.75,0,,,,7.9579,156.0616,0,llm,1,0,1,,0,0,28.6723,0.0,28.6723
+M2_t20,dev_62,1,Q54,Compound Queries,compound,numeric,3,0,0.0,0,,,,79.6141,2272.8519,0,llm,1,0,1,,0,0,35.5626,0.0,35.5626
+M2_t20,dev_62,1,Q6,Project-Level Aggregate Queries,normal,numeric,1,1,1.0,1,,,,0.0007,0.0042,1,llm,1,,1,,0,0,18.3105,0.0,18.3105
+M2_t20,dev_62,1,Q60,Robustness Queries,premise_corrected,status,,,,,0,0,0,,,0,llm,1,,1,,0,0,8.4805,0.0,8.4805
+M2_t20,dev_62,1,Q7,Project-Level Aggregate Queries,normal,numeric,1,0,0.0,0,,,,,,0,llm,1,,1,,0,0,10.1373,0.0,10.1373

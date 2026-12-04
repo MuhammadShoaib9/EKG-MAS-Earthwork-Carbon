@@ -1,0 +1,102 @@
+{
+  "run_id": "2ade2f16",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q5",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What is the total compaction CO₂?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:28:48+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total CO₂ emissions from compaction are 903.16 kg (or 0.9032 tonnes).",
+  "structured_output": {
+    "raw_text": "The total CO₂ emissions from compaction are 903.16 kg (or 0.9032 tonnes)."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total compaction CO₂?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction CO₂?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0168,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.010318300017388538,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 2426,
+        "output_tokens": 44,
+        "total_tokens": 2470,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_04ca7fba21aa321b006afd53b0b96887d0890cffd9262d51e4",
+          "resp_04ca7fba21aa321b006afd53b248b487d0bc70e7ed1c7e9bb0"
+        ],
+        "request_ids": [
+          "req_3eec016b0f9d44ab9bf73b6002ea18f6",
+          "req_f6c03b2565384e779c0da6224ca3f325"
+        ],
+        "request_seconds": [
+          1.5351,
+          1.8429
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0103,
+  "max_turns_reached": false,
+  "latency_s": 3.4009,
+  "non_db_s": 3.3906,
+  "ended": "2026-11-18T07:28:51+00:00"
+}

@@ -1,0 +1,116 @@
+{
+  "run_id": "6fe14915",
+  "config": "M2b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q57",
+  "category": "Robustness Queries",
+  "query": "What is the total transport CO2 for RP_0400_0450?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:56:30+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The transport tasks for RP_0400_0450 were not found in the model. Therefore, no transport CO2 can be calculated for this road part.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "list_ifc_entities"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "list_ifc_entities"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": true
+    },
+    "parts": [
+      {
+        "text": "What is the total transport CO2 for RP_0400_0450?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcTask'",
+          "'RP_0400_0450'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0021,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"name_contains\":\"RP_0400_0450\"}"
+          }
+        ],
+        "input_tokens": 5017,
+        "output_tokens": 78,
+        "total_tokens": 5095,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0d69d6d3b773e7b3006afd683e637087d0a62417e6fd2dc7ab",
+          "resp_0d69d6d3b773e7b3006afd683feb8087d08f7b7d296219a512",
+          "resp_0d69d6d3b773e7b3006afd6841e8c087d09a3d6dd8a0d7fd8f"
+        ],
+        "request_ids": [
+          "req_d47857108e4b404b9766e6d1f1a544ca",
+          "req_426c28af81224e23ad2832f76d78128c",
+          "req_172bca52f19440fda111eb20dd2ce9ec"
+        ],
+        "request_seconds": [
+          1.5162,
+          1.9429,
+          1.7901
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 5.2597,
+  "non_db_s": 5.2597,
+  "ended": "2026-11-18T08:56:35+00:00"
+}

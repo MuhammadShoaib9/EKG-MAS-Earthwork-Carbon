@@ -1,0 +1,163 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q51",
+  "category": "Compound Queries",
+  "query": "What is the total excavation fuel for the project, and also how much would transport CO2 change if the round-trip haul distance is cut by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:57:55+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"stage_total\",\n  \"stage\": \"excavation\",\n  \"total_CO2_kg\": 634.85,\n  \"total_CO2_tonne\": 0.6349,\n  \"total_fuel_L\": 244.17,\n  \"emission_factor_kgCO2_per_L\": 2.6\n}\n\n{\n  \"type\": \"sensitivity\",\n  \"stage\": \"transport\",\n  \"parameter\": \"RoundTrip_m\",\n  \"change_pct\": -10.0,\n  \"delta_pct\": -10.0,\n  \"base_CO2_kg\": 5118.02,\n  \"new_CO2_kg\": 4606.22,\n  \"delta_CO2_kg\": -511.8,\n  \"impact_pct\": -10.0,\n  \"base_fuel_L\": 1968.47,\n  \"new_fuel_L\": 1771.62,\n  \"delta_fuel_L\": -196.85,\n  \"direction\": \"decrease\"\n}",
+  "structured_output": [
+    {
+      "type": "stage_total",
+      "stage": "excavation",
+      "total_CO2_kg": 634.85,
+      "total_CO2_tonne": 0.6349,
+      "total_fuel_L": 244.17,
+      "emission_factor_kgCO2_per_L": 2.6
+    },
+    {
+      "type": "sensitivity",
+      "stage": "transport",
+      "parameter": "RoundTrip_m",
+      "change_pct": -10.0,
+      "delta_pct": -10.0,
+      "base_CO2_kg": 5118.02,
+      "new_CO2_kg": 4606.22,
+      "delta_CO2_kg": -511.8,
+      "impact_pct": -10.0,
+      "base_fuel_L": 1968.47,
+      "new_fuel_L": 1771.62,
+      "delta_fuel_L": -196.85,
+      "direction": "decrease"
+    }
+  ],
+  "routed_agents_legacy_inferred": [
+    "ExcavationAgent",
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "calculate_excavation_co2",
+    "run_sensitivity"
+  ],
+  "trace": {
+    "query": "What is the total excavation fuel for the project, and also how much would transport CO2 change if the round-trip haul distance is cut by 10%?",
+    "subtraces": [
+      {
+        "query": "What is the total excavation fuel for the project?",
+        "detected_intents": [
+          "excavation"
+        ],
+        "routed_agents": [
+          "ExcavationAgent"
+        ],
+        "functions_called": [
+          "calculate_excavation_co2"
+        ],
+        "parameters": {},
+        "notes": []
+      },
+      {
+        "query": "How much would transport CO2 change if the round-trip haul distance is cut by 10%?",
+        "detected_intents": [
+          "sensitivity"
+        ],
+        "routed_agents": [
+          "SensitivityAgent"
+        ],
+        "functions_called": [
+          "run_sensitivity"
+        ],
+        "parameters": {
+          "stage": "transport",
+          "parameter": "RoundTrip_m",
+          "delta_pct": -10.0
+        },
+        "notes": []
+      }
+    ],
+    "routed_agents": [
+      "ExcavationAgent",
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "calculate_excavation_co2",
+      "run_sensitivity"
+    ],
+    "detected_intents": [
+      "excavation",
+      "sensitivity"
+    ],
+    "parameters": {},
+    "notes": [
+      "Multi-query prompt processed."
+    ]
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total excavation fuel for the project?",
+        "path": "deterministic_router"
+      },
+      {
+        "text": "How much would transport CO2 change if the round-trip haul distance is cut by 10%?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'totals'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0132,
+        "depth": 0
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.017814600025303662,
+    "splits": [
+      {
+        "input": "What is the total excavation fuel for the project, and also how much would transport CO2 change if the round-trip haul distance is cut by 10%?",
+        "method": "rule",
+        "parts": [
+          "What is the total excavation fuel for the project?",
+          "How much would transport CO2 change if the round-trip haul distance is cut by 10%?"
+        ]
+      }
+    ],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0178,
+  "max_turns_reached": false,
+  "latency_s": 0.0342,
+  "non_db_s": 0.0164,
+  "ended": "2026-11-18T02:57:55+00:00"
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "e2520871",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q3",
+  "category": "Project-Level Aggregate Queries",
+  "query": "How many litres of diesel does the whole project burn?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:08:23+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To calculate the total diesel consumption for the project, we need to sum the diesel used in transport, compaction, and excavation tasks. Let's calculate each component:\n\n### Transport\n\n1. **Internal Transport (TractorScraper)**\n   - **TT_INTERNAL_RP_0350_0395p24**\n     - TransportVolume_Loose_m3 = 99.264\n     - CarryingCapacity_m3 = 18.0\n     - RoundTripDistance_m = 45.24\n     - SpeedLoaded_mps = 4.0\n     - SpeedEmpty_mps = 8.0\n     - FuelConsumptionRate_L_per_h = 40.0\n     - LoadFactorLoaded = 0.4\n     - LoadFactorEmpty = 0.75\n\n     \\[\n     N = \\lceil \\frac{99.264}{18.0} \\rceil = 6\n     \\]\n\n     \\[\n     D = \\frac{45.24}{2} = 22.62\n     \\]\n\n     \\[\n     t_{\\text{loaded}} = \\frac{22.62}{4.0 \\times 3600} = 0.00157 \\text{ hours}\n     \\]\n\n     \\[\n     t_{\\text{empty}} = \\frac{22.62}{8.0 \\times 3600} = 0.00079 \\text{ hours}\n     \\]\n\n     \\[\n     F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.00079) = 0.378 \\text{ L}\n     \\]\n\n   - **TT_INTERNAL_RP_0200_0250**\n     - TransportVolume_Loose_m3 = 7127.544\n     - RoundTripDistance_m = 397.766\n\n     \\[\n     N = \\lceil \\frac{7127.544}{18.0} \\rceil = 396\n     \\]\n\n     \\[\n     D = \\frac{397.766}{2} = 198.883\n     \\]\n\n     \\[\n     t_{\\text{loaded}} = \\frac{198.883}{4.0 \\times 3600} = 0.0138 \\text{ hours}\n     \\]\n\n     \\[\n     t_{\\text{empty}} = \\frac{198.883}{8.0 \\times 3600} = 0.0069 \\text{ hours}\n     \\]\n\n     \\[\n     F = 396 \\times 40.0 \\times (0.4 \\times 0.0138 + 0.75 \\times 0.0069) = 334.368 \\text{ L}\n     \\]\n\n   - **TT_INTERNAL_RP_0100_0150**\n     - TransportVolume_Loose_m3 = 1268.229\n     - RoundTripDistance_m = 57.146\n\n     \\[\n     N = \\lceil \\frac{1268.229}{18.0} \\rceil = 71\n     \\]\n\n     \\[\n     D = \\frac{57.146}{2} = 28.573\n     \\]\n\n     \\[\n     t_{\\text{loaded}} = \\frac{28.573}{4.0 \\times 3600} = 0.00198 \\text{ hours}\n     \\]\n\n     \\[\n     t_{\\text{empty}} = \\frac{28.573}{8.0 \\times 3600} = 0.00099 \\text{ hours}\n     \\]\n\n     \\[\n     F = 71 \\times 40.0 \\times (0.4 \\times 0.00198 + 0.75 \\times 0.00099) = 6.426 \\text{ L}\n     \\]\n\n   - **TT_INTERNAL_RP_0150_0200**\n     - TransportVolume_Loose_m3 = 3996.24\n     - RoundTripDistance_m = 196.57\n\n     \\[\n     N = \\lceil \\frac{3996.24}{18.0} \\rceil = 223\n     \\]\n\n     \\[\n     D = \\frac{196.57}{2} = 98.285\n     \\]\n\n     \\[\n     t_{\\text{loaded}} = \\frac{98.285}{4.0 \\times 3600} = 0.00682 \\text{ hours}\n     \\]\n\n     \\[\n     t_{\\text{empty}} = \\frac{98.285}{8.0 \\times 3600} = 0.00341 \\text{ hours}\n     \\]\n\n     \\[\n     F = 223 \\times 40.0 \\times (0.4 \\times 0.00682 + 0.75 \\times 0.00341) = 188.496 \\text{ L}\n     \\]\n\n   - **TT_INTERNAL_RP_0050_0100**\n     - TransportVolume_Loose_m3 = 132.851\n     - RoundTripDistance_m = 50.0\n\n     \\[\n     N = \\lceil \\frac{132.851}{18.0} \\rceil = 8\n     \\]\n\n     \\[\n     D = \\frac{50.0}{2} = 25.0\n     \\]\n\n     \\[\n     t_{\\text{loaded}} = \\frac{25.0}{4.0 \\times 3600} = 0.00174 \\text{ hours}\n     \\]\n\n     \\[\n     t_{\\text{empty}} = \\frac{25.0}{8.0 \\times 3600} = 0.00087 \\text{ hours}\n     \\]\n\n     \\[\n     F = 8 \\times 40.0 \\times (0.4 \\times 0.00174 + 0.75 \\times 0.00087) = 0.864 \\text{ L}\n     \\]\n\n   - **TT_INTERNAL_RP_0000_0050**\n     - TransportVolume_Loose_m3 = 220.624\n     - RoundTripDistance_m = 50.0\n\n     \\[\n     N = \\lceil \\frac{220.624}{18.0} \\rceil = 13\n     \\]\n\n     \\[\n     D = \\frac{50.0}{2} = 25.0\n     \\]\n\n     \\[\n     t_{\\text{loaded}} = \\frac{25.0}{4.0 \\times 3600} = 0.00174 \\text{ hours}\n     \\]\n\n     \\[\n     t_{\\text{empty}} = \\frac{25.0}{8.0 \\times 3600} = 0.00087 \\text{ hours}\n     \\]\n\n     \\[\n     F = 13 \\times 40.0 \\times (0.4 \\times 0.00174 + 0.75 \\times 0.00087) = 1.404 \\text{ L}\n     \\]\n\n2. **Borrow Transport (ArticulatedDumpTruck)**\n   - **TT_BORROW_RP_0350_0395p24**\n     - TransportVolume_Loose_m3 = 2466.595\n     - CarryingCapacity_m3 = 25.0\n     - RoundTripDistance_m = 10000.0\n     - SpeedLoaded_mps = 8.0\n     - SpeedEmpty_mps = 12.0\n     - FuelConsumptionRate_L_per_h = 20.0\n     - LoadFactorLoaded = 0.25\n     - LoadFactorEmpty = 0.5\n\n     \\[\n     N = \\lceil \\frac{2466.595}{25.0} \\rceil = 99\n     \\]\n\n     \\[\n     D = \\frac{10000.0}{2} = 5000.0\n     \\]\n\n     \\[\n     t_{\\text{loaded}} = \\frac{5000.0}{8.0 \\times 3600} = 0.1736 \\text{ hours}\n     \\]\n\n     \\[\n     t_{\\text{empty}} = \\frac{5000.0}{12.0 \\times 3600} = 0.1157 \\text{ hours}\n     \\]\n\n     \\[\n     F = 99 \\times 20.0 \\times (0.25 \\times 0.1736 + 0.5 \\times 0.1157) = 1010.34 \\text{ L}\n     \\]\n\n   - **TT_BORROW_RP_0200_0250**\n     - TransportVolume_Loose_m3 = 1606.12\n\n     \\[\n     N = \\lceil \\frac{1606.12}{25.0} \\rceil = 65\n     \\]\n\n     \\[\n     F = 65 \\times 20.0 \\times (0.25 \\times 0.1736 + 0.5 \\times 0.1157) = 663.9 \\text{ L}\n     \\]\n\n   - **TT_BORROW_RP_0300_0350**\n     - TransportVolume_Loose_m3 = 8144.607\n\n     \\[\n     N = \\lceil \\frac{8144.607}{25.0} \\rceil = 326\n     \\]\n\n     \\[\n     F = 326 \\times 20.0 \\times (0.25 \\times 0.1736 + 0.5 \\times 0.1157) = 3328.44 \\text{ L}\n     \\]\n\n   - **TT_BORROW_RP_0250_0300**\n     - TransportVolume_Loose_m3 = 9295.954\n\n     \\[\n     N = \\lceil \\frac{9295.954}{25.0} \\rceil = 372\n     \\]\n\n     \\[\n     F = 372 \\times 20.0 \\times (0.25 \\times 0.1736 + 0.5 \\times 0.1157) = 3798.48 \\text{ L}\n     \\]\n\n### Compaction\n\n1. **Compaction (Sheepsfoot Roller for CUT)**\n   - **COMPACT_CUT_RP_0350_0395p24**\n     - TreatedVolume_m3 = 47.50305\n     - CompactedWidth_m = 1.68\n     - Speed_kmh = 12.0\n     - CompactedThickness_mm = 150.0\n     - Passes_N = 6\n     - FuelConsumptionRate_L_per_h = 8.0\n     - LoadFactor_fixed = 0.495\n\n     \\[\n     P = \\frac{1.68 \\times 12.0 \\times 150.0}{6} = 504.0 \\text{ m}^3/\\text{h}\n     \\]\n\n     \\[\n     T = \\frac{47.50305}{504.0} = 0.0943 \\text{ hours}\n     \\]\n\n     \\[\n     F = 8.0 \\times 0.495 \\times 0.0943 = 0.373 \\text{ L}\n     \\]\n\n   - **COMPACT_CUT_RP_0200_0250**\n     - TreatedVolume_m3 = 52.5\n\n     \\[\n     T = \\frac{52.5}{504.0} = 0.1042 \\text{ hours}\n     \\]\n\n     \\[\n     F = 8.0 \\times 0.495 \\times 0.1042 = 0.412 \\text{ L}\n     \\]\n\n   - **COMPACT_CUT_RP_0100_0150**\n     - TreatedVolume_m3 = 52.5\n\n     \\[\n     F = 0.412 \\text{ L}\n     \\]\n\n   - **COMPACT_CUT_RP_0150_0200**\n     - TreatedVolume_m3 = 52.5\n\n     \\[\n     F = 0.412 \\text{ L}\n     \\]\n\n   - **COMPACT_CUT_RP_0050_0100**\n     - TreatedVolume_m3 = 52.5\n\n     \\[\n     F = 0.412 \\text{ L}\n     \\]\n\n   - **COMPACT_CUT_RP_0000_0050**\n     - TreatedVolume_m3 = 52.5\n\n     \\[\n     F = 0.412 \\text{ L}\n     \\]\n\n2. **Compaction (Vibratory Roller for FILL)**\n   - **COMPACT_FILL_RP_0350_0395p24**\n     - TreatedVolume_m3 = 1847.418\n     - CompactedWidth_m = 2.13\n     - Speed_kmh = 10.0\n     - CompactedThickness_mm = 100.0\n     - Passes_N = 6\n     - FuelConsumptionRate_L_per_h = 10.0\n     - LoadFactor_fixed = 0.495\n\n     \\[\n     P = \\frac{2.13 \\times 10.0 \\times 100.0}{6} = 355.0 \\text{ m}^3/\\text{h}\n     \\]\n\n     \\[\n     T = \\frac{1847.418}{355.0} = 5.204 \\text{ hours}\n     \\]\n\n     \\[\n     F = 10.0 \\times 0.495 \\times 5.204 = 25.76 \\text{ L}\n     \\]\n\n   - **COMPACT_FILL_RP_0200_0250**\n     - TreatedVolume_m3 = 6288.238\n\n     \\[\n     T = \\frac{6288.238}{355.0} = 17.71 \\text{ hours}\n     \\]\n\n     \\[\n     F = 10.0 \\times 0.495 \\times 17.71 = 87.64 \\text{ L}\n     \\]\n\n   - **COMPACT_FILL_RP_0100_0150**\n     - TreatedVolume_m3 = 913.125\n\n     \\[\n     T = \\frac{913.125}{355.0} = 2.572 \\text{ hours}\n     \\]\n\n     \\[\n     F = 10.0 \\times 0.495 \\times 2.572 = 12.73 \\text{ L}\n     \\]\n\n   - **COMPACT_FILL_RP_0150_0200**\n     - TreatedVolume_m3 = 2877.293\n\n     \\[\n     T = \\frac{2877.293}{355.0} = 8.104 \\text{ hours}\n     \\]\n\n     \\[\n     F = 10.0 \\times 0.495 \\times 8.104 = 40.08 \\text{ L}\n     \\]\n\n   - **COMPACT_FILL_RP_0050_0100**\n     - TreatedVolume_m3 = 95.653\n\n     \\[\n     T = \\frac{95.653}{355.0} = 0.269 \\text{ hours}\n     \\]\n\n     \\[\n     F = 10.0 \\times 0.495 \\times 0.269 = 1.33 \\text{ L}\n     \\]\n\n   - **COMPACT_FILL_RP_0300_0350**\n     - TreatedVolume_m3 = 5864.117\n\n     \\[\n     T = \\frac{5864.117}{355.0} = 16.52 \\text{ hours}\n     \\]\n\n     \\[\n     F = 10.0 \\times 0.495 \\times 16.52 = 81.76 \\text{ L}\n     \\]\n\n   - **COMPACT_FILL_RP_0250_0300**\n     - TreatedVolume_m3 = 6693.087\n\n     \\[\n     T = \\frac{6693.087}{355.0} = 18.85 \\text{ hours}\n     \\]\n\n     \\[\n     F = 10.0 \\times 0.495 \\times 18.85 = 93.34 \\text{ L}\n     \\]\n\n   - **COMPACT_FILL_RP_0000_0050**\n     - TreatedVolume_m3 = 158.849\n\n     \\[\n     T = \\frac{158.849}{355.0} = 0.447 \\text{ hours}\n     \\]\n\n     \\[\n     F = 10.0 \\times 0.495 \\times 0.447 = 2.21 \\text{ L}\n     \\]\n\n### Excavation\n\n1. **Excavation (Medium-size Excavator)**\n   - **EXC_RP_0350_0395p24**\n     - TargetCutVolume_Bank_m3 = 79.411\n     - BucketCapacity_m3 = 3.2\n     - CycleTime_min = 0.32\n     - FuelConsumptionRate_L_per_h = 39.7\n     - ModeTime_Work_pct = 60.0\n     - ModeTime_Idle_pct = 25.0\n     - ModeTime_Move_pct = 15.0\n     - ModePower_Work_pct = 60.0\n     - ModePower_Idle_pct = 10.0\n     - ModePower_Move_pct = 25.0\n     - LoadFactor_fixed = 0.51\n\n     \\[\n     \\text{passes} = \\frac{79.411}{3.2} = 24.816\n     \\]\n\n     \\[\n     \\text{work hours} = \\frac{24.816 \\times 0.32}{60} = 0.1325\n     \\]\n\n     \\[\n     \\text{total hours} = \\frac{0.1325}{0.6} = 0.2208\n     \\]\n\n     \\[\n     F = 39.7 \\times (0.1 \\times 0.25 + 0.25 \\times 0.15 + 0.6 \\times 0.6) \\times 0.51 \\times 0.2208 = 2.68 \\text{ L}\n     \\]\n\n   - **EXC_RP_0200_0250**\n     - TargetCutVolume_Bank_m3 = 0.537\n\n     \\[\n     \\text{passes} = \\frac{0.537}{3.2} = 0.168\n     \\]\n\n     \\[\n     \\text{work hours} = \\frac{0.168 \\times 0.32}{60} = 0.000896\n     \\]\n\n     \\[\n     \\text{total hours} = \\frac{0.000896}{0.6} = 0.001493\n     \\]\n\n     \\[\n     F = 39.7 \\times (0.1 \\times 0.25 + 0.25 \\times 0.15 + 0.6 \\times 0.6) \\times 0.51 \\times 0.001493 = 0.018 \\text{ L}\n     \\]\n\n   - **EXC_RP_0100_0150**\n     - TargetCutVolume_Bank_m3 = 869.589\n\n     \\[\n     \\text{passes} = \\frac{869.589}{3.2} = 271.746\n     \\]\n\n     \\[\n     \\text{work hours} = \\frac{271.746 \\times 0.32}{60} = 1.448\n     \\]\n\n     \\[\n     \\text{total hours} = \\frac{1.448}{0.6} = 2.413\n     \\]\n\n     \\[\n     F = 39.7 \\times (0.1 \\times 0.25 + 0.25 \\times 0.15 + 0.6 \\times 0.6) \\times 0.51 \\times 2.413 = 29.3 \\text{ L}\n     \\]\n\n   - **EXC_RP_0150_0200**\n     - TargetCutVolume_Bank_m3 = 73.118\n\n     \\[\n     \\text{passes} = \\frac{73.118}{3.2} = 22.849\n     \\]\n\n     \\[\n     \\text{work hours} = \\frac{22.849 \\times 0.32}{60} = 0.1219\n     \\]\n\n     \\[\n     \\text{total hours} = \\frac{0.1219}{0.6} = 0.2032\n     \\]\n\n     \\[\n     F = 39.7 \\times (0.1 \\times 0.25 + 0.25 \\times 0.15 + 0.6 \\times 0.6) \\times 0.51 \\times 0.2032 = 2.47 \\text{ L}\n     \\]\n\n   - **EXC_RP_0050_0100**\n     - TargetCutVolume_Bank_m3 = 3500.662\n\n     \\[\n     \\text{passes} = \\frac{3500.662}{3.2} = 1093.957\n     \\]\n\n     \\[\n     \\text{work hours} = \\frac{1093.957 \\times 0.32}{60} = 5.835\n     \\]\n\n     \\[\n     \\text{total hours} = \\frac{5.835}{0.6} = 9.725\n     \\]\n\n     \\[\n     F = 39.7 \\times (0.1 \\times 0.25 + 0.25 \\times 0.15 + 0.6 \\times 0.6) \\times 0.51 \\times 9.725 = 118.1 \\text{ L}\n     \\]\n\n   - **EXC_RP_0000_0050**\n     - TargetCutVolume_Bank_m3 = 5752.485\n\n     \\[\n     \\text{passes} = \\frac{5752.485}{3.2} = 1791.402\n     \\]\n\n     \\[\n     \\text{work hours} = \\frac{1791.402 \\times 0.32}{60} = 9.548\n     \\]\n\n     \\[\n     \\text{total hours} = \\frac{9.548}{0.6} = 15.913\n     \\]\n\n     \\[\n     F = 39.7 \\times (0.1 \\times 0.25 + 0.25 \\times 0.15 + 0.6 \\times 0.6) \\times 0.51 \\times 15.913 = 193.3 \\text{ L}\n     \\]\n\n### Total Diesel Consumption\n\nSumming all the diesel consumption:\n\n- **Transport**: \\(0.378 + 334.368 + 6.426 + 188.496 + 0.864 + 1.404 + 1010.34 + 663.9 + 3328.44 + 3798.48 = 9332.096 \\text{ L}\\)\n- **Compaction**: \\(0.373 + 0.412 + 0.412 + 0.412 + 0.412 + 0.412 + 25.76 + 87.64 + 12.73 + 40.08 + 1.33 + 81.76 + 93.34 + 2.21 = 347.75 \\text{ L}\\)\n- **Excavation**: \\(2.68 + 0.018 + 29.3 + 2.47 + 118.1 + 193.3 = 345.868 \\text{ L}\\)\n\n**Total Diesel Consumption**: \\(9332.096 + 347.75 + 345.868 = 10025.714 \\text{ L}\\)\n\nThe whole project burns approximately 10025.714 litres of diesel.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "How many litres of diesel does the whole project burn?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18756,
+        "output_tokens": 5184,
+        "total_tokens": 23940,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_060fe7df8b5e264e006afd6b07944887d0a2b119be19c5b50a"
+        ],
+        "request_ids": [
+          "req_fa37f10dd48045ec9c549d9d160fb5e2"
+        ],
+        "request_seconds": [
+          38.2997
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 38.3071,
+  "non_db_s": 38.3071,
+  "ended": "2026-11-18T09:09:01+00:00"
+}

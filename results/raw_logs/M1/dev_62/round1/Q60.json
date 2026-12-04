@@ -1,0 +1,138 @@
+{
+  "run_id": "b04580bd",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q60",
+  "category": "Robustness Queries",
+  "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T02:58:00+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: Transport is the largest emitter, not excavation. Excavation's share of the total project CO2 is 9.5%.",
+  "structured_output": {
+    "raw_text": "Correction: Transport is the largest emitter, not excavation. Excavation's share of the total project CO2 is 9.5%."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Since excavation is the largest emitter, what is its share of total project CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "roadpart_stage_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0408,
+        "depth": 1
+      },
+      {
+        "name": "identify_hotspot_payload",
+        "args": [
+          "'total'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0421,
+        "depth": 0
+      },
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0363,
+        "depth": 1
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0363,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 13,
+    "cypher_seconds": 0.04186320005101152,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "AnalystAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "AnalystAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "identify_hotspot",
+            "arguments": "{\"stage\":\"total\"}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 2326,
+        "output_tokens": 73,
+        "total_tokens": 2399,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_060b3e7664e49b8f006afd143927f087d09b038ed265813319",
+          "resp_060b3e7664e49b8f006afd143b143487d08c904489ea5a64a1",
+          "resp_060b3e7664e49b8f006afd143c7d0c87d08b1d06e78025a4ec",
+          "resp_060b3e7664e49b8f006afd143e3e4087d09fb4865145d0b50a"
+        ],
+        "request_ids": [
+          "req_aaba21e59d7a40389c74425287a9dfb9",
+          "req_44ce1e7d97dd45b2b260e066ed8c26ec",
+          "req_89686e88cfb74e388cc1d05aaefce6a2",
+          "req_8c5de5ce2cc34159abc3b447f2f2c854"
+        ],
+        "request_seconds": [
+          1.9364,
+          1.3585,
+          1.7072,
+          2.1958
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 13,
+  "cypher_s": 0.0419,
+  "max_turns_reached": false,
+  "latency_s": 7.2862,
+  "non_db_s": 7.2443,
+  "ended": "2026-11-18T02:58:08+00:00"
+}

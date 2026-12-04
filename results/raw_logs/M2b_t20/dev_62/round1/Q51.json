@@ -1,0 +1,23 @@
+{
+  "run_id": "01b16b3e",
+  "config": "M2b_t20",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q51",
+  "category": "Compound Queries",
+  "query": "What is the total excavation fuel for the project, and also how much would transport CO2 change if the round-trip haul distance is cut by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-19T01:03:59+00:00",
+  "error": "Max turns (20) exceeded",
+  "error_type": "MaxTurnsExceeded",
+  "answer_text": "",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {},
+  "fallback_llm_used": false,
+  "max_turns_reached": true,
+  "output_limit_reached": false,
+  "latency_s": 44.9076,
+  "ended": "2026-11-19T01:04:44+00:00"
+}

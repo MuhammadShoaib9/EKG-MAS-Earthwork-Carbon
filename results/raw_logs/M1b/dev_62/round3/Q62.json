@@ -1,0 +1,110 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q62",
+  "category": "Robustness Queries",
+  "query": "What is the total compaction fuel for RP_0450_0500?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:11:14+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The road part RP_0450_0500 is not in the model. Therefore, I cannot provide the total compaction fuel for it.",
+  "structured_output": {
+    "raw_text": "The road part RP_0450_0500 is not in the model. Therefore, I cannot provide the total compaction fuel for it."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total compaction fuel for RP_0450_0500?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction fuel for RP_0450_0500?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'totals'",
+          "'RP_0450_0500'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0178,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 5,
+    "cypher_seconds": 0.012604200019268319,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"totals\",\"road_part\":\"RP_0450_0500\"}"
+          }
+        ],
+        "input_tokens": 1038,
+        "output_tokens": 75,
+        "total_tokens": 1113,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_010330accfaf3755006afd5da2550c87d0b9493d2bc36af6e8",
+          "resp_010330accfaf3755006afd5da3cf4487d0abaf698446e8cfe9",
+          "resp_010330accfaf3755006afd5da57c6887d0ad616fe53e364973"
+        ],
+        "request_ids": [
+          "req_1947acfcb7c240e89447b066b23b0bcf",
+          "req_db84c5aab0384b52a88ba6acd3627f4a",
+          "req_9d63aff2024844b29ed2d6eff8fa6e25"
+        ],
+        "request_seconds": [
+          1.4907,
+          1.6393,
+          2.1807
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 5,
+  "cypher_s": 0.0126,
+  "max_turns_reached": false,
+  "latency_s": 5.3361,
+  "non_db_s": 5.3235,
+  "ended": "2026-11-18T08:11:19+00:00"
+}

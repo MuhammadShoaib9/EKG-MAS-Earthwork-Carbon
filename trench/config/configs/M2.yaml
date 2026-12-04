@@ -1,0 +1,9 @@
+# M2 = no graph. IFC file read directly with generic IFC tools; formula tools take values the agent supplies.
+name: M2
+backend: m2_v2
+data: ifc_file
+data_dictionary: "off"
+router: "off"
+splitter: "off"
+architecture: supervisor
+agents: supervisor + 5 specialists (same generic tools)

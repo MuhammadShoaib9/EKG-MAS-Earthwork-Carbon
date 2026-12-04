@@ -1,0 +1,125 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q60",
+  "category": "Robustness Queries",
+  "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:34:10+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: I don't have the total project CO2 to determine the share of excavation. However, the CO2 emissions from excavation are 634.85 kg.",
+  "structured_output": {
+    "raw_text": "Correction: I don't have the total project CO2 to determine the share of excavation. However, the CO2 emissions from excavation are 634.85 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Since excavation is the largest emitter, what is its share of total project CO2?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Since excavation is the largest emitter, what is its share of total project CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0028,
+        "depth": 0
+      },
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0126,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.007906600018031895,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1957,
+        "output_tokens": 115,
+        "total_tokens": 2072,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0b5372740c00dace006afd46e27e5087d094b323dd9c46ffd5",
+          "resp_0b5372740c00dace006afd46e4112087d0b95f5d9a875ea238",
+          "resp_0b5372740c00dace006afd46e7763c87d09486d2ef5fbf0273",
+          "resp_0b5372740c00dace006afd46e9369087d08e1e904a60782e9c"
+        ],
+        "request_ids": [
+          "req_db0a8f01bccc40829a3c5207d465aaf1",
+          "req_054512e455024fc784a9f2d443e47cf2",
+          "req_e92c504c208245c8bff378946beb5079",
+          "req_35c801d668364529a05f99bdb6d8a2b0"
+        ],
+        "request_seconds": [
+          1.5709,
+          3.3315,
+          1.798,
+          1.6118
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0079,
+  "max_turns_reached": false,
+  "latency_s": 8.338,
+  "non_db_s": 8.3301,
+  "ended": "2026-11-18T06:34:18+00:00"
+}

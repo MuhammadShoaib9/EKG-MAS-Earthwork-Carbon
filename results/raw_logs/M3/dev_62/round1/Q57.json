@@ -1,0 +1,110 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q57",
+  "category": "Robustness Queries",
+  "query": "What is the total transport CO2 for RP_0400_0450?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:02:36+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The road part RP_0400_0450 is not in the model. Therefore, I cannot provide the total transport CO2 for it.",
+  "structured_output": {
+    "raw_text": "The road part RP_0400_0450 is not in the model. Therefore, I cannot provide the total transport CO2 for it."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total transport CO2 for RP_0400_0450?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total transport CO2 for RP_0400_0450?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "'RP_0400_0450'"
+        ],
+        "kwargs": {},
+        "seconds": 0.031,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 5,
+    "cypher_seconds": 0.021252399979857728,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"road_part\":\"RP_0400_0450\"}"
+          }
+        ],
+        "input_tokens": 1164,
+        "output_tokens": 68,
+        "total_tokens": 1232,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0467ca989319d303006afd235cae2887d09c7b1566af14ae47",
+          "resp_0467ca989319d303006afd235dfdd887d0a1197df3c6578ae9",
+          "resp_0467ca989319d303006afd235f380087d082d402cf93aaf3b6"
+        ],
+        "request_ids": [
+          "req_1e0f8170c1ad4bba9ef8fd7c3622d370",
+          "req_d19de53cf3044b48a3970894ec402db0",
+          "req_ad62da90f7fc4c7aae93d07c3eb28d9e"
+        ],
+        "request_seconds": [
+          1.3111,
+          1.1917,
+          1.3101
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 5,
+  "cypher_s": 0.0213,
+  "max_turns_reached": false,
+  "latency_s": 3.8501,
+  "non_db_s": 3.8288,
+  "ended": "2026-11-18T04:02:40+00:00"
+}

@@ -1,0 +1,116 @@
+{
+  "run_id": "8e71a043",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q61",
+  "category": "Robustness Queries",
+  "query": "What is the excavation fuel consumption for RP_0250_0300?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:54:13+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The entity \"RP_0250_0300\" was not found in the IFC model. Therefore, I cannot provide excavation fuel consumption for it.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "ExcavationAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "list_ifc_entities"
+  ],
+  "trace": {
+    "routed_agents": [
+      "ExcavationAgent"
+    ],
+    "functions_called": [
+      "list_ifc_entities"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "What is the excavation fuel consumption for RP_0250_0300?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "list_ifc_entities",
+        "args": [
+          "'IfcEarthworksCut'",
+          "'RP_0250_0300'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0025,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "list_ifc_entities",
+            "arguments": "{\"ifc_type\":\"IfcEarthworksCut\",\"name_contains\":\"RP_0250_0300\"}"
+          }
+        ],
+        "input_tokens": 3328,
+        "output_tokens": 80,
+        "total_tokens": 3408,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_03f32f016d614fae006afd4b95cfac87d0b6ee4cf5c358a4ca",
+          "resp_03f32f016d614fae006afd4b976bf087d09a5b06de3337755b",
+          "resp_03f32f016d614fae006afd4b995bb887d0955297f713595a97"
+        ],
+        "request_ids": [
+          "req_2d3532aa317341688dfe2d7fd462395c",
+          "req_2bf039aa36cc481da6df72806e01f4bd",
+          "req_1542b509c8304913b24c9e81472b9f14"
+        ],
+        "request_seconds": [
+          1.5696,
+          1.9538,
+          2.1098
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 5.6435,
+  "non_db_s": 5.6435,
+  "ended": "2026-11-18T06:54:19+00:00"
+}

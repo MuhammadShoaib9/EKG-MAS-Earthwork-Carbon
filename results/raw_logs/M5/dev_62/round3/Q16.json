@@ -1,0 +1,82 @@
+{
+  "run_id": "e2520871",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q16",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show excavation fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:12:37+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To calculate the excavation fuel and CO₂ per task, we will use the given equations and data from the IFC model extract.\n\n### Excavation Fuel Calculation\n\n**Equation:**\n\\[ \\text{Fuel } F = \\sum \\left( r \\times \\left(\\frac{\\text{ModePower\\_mode\\_pct}}{100}\\right) \\times LF \\times \\text{total hours} \\times \\left(\\frac{\\text{ModeTime\\_mode\\_pct}}{100}\\right) \\right) \\]\n\n**Parameters:**\n- \\( r = 39.7 \\, \\text{L/h} \\) (Fuel consumption rate for EXCAVATOR_Medium)\n- \\( \\text{ModeTime\\_Idle\\_pct} = 25.0 \\)\n- \\( \\text{ModeTime\\_Move\\_pct} = 15.0 \\)\n- \\( \\text{ModeTime\\_Work\\_pct} = 60.0 \\)\n- \\( \\text{ModePower\\_Idle\\_pct} = 10.0 \\)\n- \\( \\text{ModePower\\_Move\\_pct} = 25.0 \\)\n- \\( \\text{ModePower\\_Work\\_pct} = 60.0 \\)\n- \\( LF = 0.51 \\) (Load factor fixed)\n\n**Tasks:**\n\n1. **EXC_RP_0350_0395p24**\n   - \\( \\text{CutVolume\\_Bank\\_m3} = 79.411 \\)\n   - \\( \\text{BucketCapacity\\_m3} = 3.2 \\)\n   - \\( \\text{CycleTime\\_min} = 0.32 \\)\n\n   **Calculation:**\n   - Bucket passes = \\( \\frac{79.411}{3.2} = 24.816 \\)\n   - Work hours = \\( \\frac{24.816 \\times 0.32}{60} = 0.1323 \\)\n   - Total hours = \\( \\frac{0.1323}{0.6} = 0.2205 \\)\n\n   **Fuel:**\n   \\[\n   F = 39.7 \\times \\left(0.1 \\times 0.51 \\times 0.2205 \\times 0.25 + 0.25 \\times 0.51 \\times 0.2205 \\times 0.15 + 0.6 \\times 0.51 \\times 0.2205 \\times 0.6\\right)\n   \\]\n   \\[\n   F = 39.7 \\times (0.0028 + 0.0042 + 0.0405) = 39.7 \\times 0.0475 = 1.884 L\n   \\]\n\n2. **EXC_RP_0200_0250**\n   - \\( \\text{CutVolume\\_Bank\\_m3} = 0.537 \\)\n\n   **Calculation:**\n   - Bucket passes = \\( \\frac{0.537}{3.2} = 0.168 \\)\n   - Work hours = \\( \\frac{0.168 \\times 0.32}{60} = 0.000896 \\)\n   - Total hours = \\( \\frac{0.000896}{0.6} = 0.001493 \\)\n\n   **Fuel:**\n   \\[\n   F = 39.7 \\times (0.1 \\times 0.51 \\times 0.001493 \\times 0.25 + 0.25 \\times 0.51 \\times 0.001493 \\times 0.15 + 0.6 \\times 0.51 \\times 0.001493 \\times 0.6)\n   \\]\n   \\[\n   F = 39.7 \\times (0.000019 + 0.000029 + 0.000364) = 39.7 \\times 0.000412 = 0.0164 L\n   \\]\n\n3. **EXC_RP_0100_0150**\n   - \\( \\text{CutVolume\\_Bank\\_m3} = 869.589 \\)\n\n   **Calculation:**\n   - Bucket passes = \\( \\frac{869.589}{3.2} = 271.746 \\)\n   - Work hours = \\( \\frac{271.746 \\times 0.32}{60} = 1.448 \\)\n   - Total hours = \\( \\frac{1.448}{0.6} = 2.413 \\)\n\n   **Fuel:**\n   \\[\n   F = 39.7 \\times (0.1 \\times 0.51 \\times 2.413 \\times 0.25 + 0.25 \\times 0.51 \\times 2.413 \\times 0.15 + 0.6 \\times 0.51 \\times 2.413 \\times 0.6)\n   \\]\n   \\[\n   F = 39.7 \\times (0.0308 + 0.0462 + 0.401) = 39.7 \\times 0.478 = 18.98 L\n   \\]\n\n4. **EXC_RP_0150_0200**\n   - \\( \\text{CutVolume\\_Bank\\_m3} = 73.118 \\)\n\n   **Calculation:**\n   - Bucket passes = \\( \\frac{73.118}{3.2} = 22.849 \\)\n   - Work hours = \\( \\frac{22.849 \\times 0.32}{60} = 0.1219 \\)\n   - Total hours = \\( \\frac{0.1219}{0.6} = 0.2032 \\)\n\n   **Fuel:**\n   \\[\n   F = 39.7 \\times (0.1 \\times 0.51 \\times 0.2032 \\times 0.25 + 0.25 \\times 0.51 \\times 0.2032 \\times 0.15 + 0.6 \\times 0.51 \\times 0.2032 \\times 0.6)\n   \\]\n   \\[\n   F = 39.7 \\times (0.0026 + 0.0039 + 0.037) = 39.7 \\times 0.0435 = 1.73 L\n   \\]\n\n5. **EXC_RP_0050_0100**\n   - \\( \\text{CutVolume\\_Bank\\_m3} = 3500.662 \\)\n\n   **Calculation:**\n   - Bucket passes = \\( \\frac{3500.662}{3.2} = 1093.957 \\)\n   - Work hours = \\( \\frac{1093.957 \\times 0.32}{60} = 5.835 \\)\n   - Total hours = \\( \\frac{5.835}{0.6} = 9.725 \\)\n\n   **Fuel:**\n   \\[\n   F = 39.7 \\times (0.1 \\times 0.51 \\times 9.725 \\times 0.25 + 0.25 \\times 0.51 \\times 9.725 \\times 0.15 + 0.6 \\times 0.51 \\times 9.725 \\times 0.6)\n   \\]\n   \\[\n   F = 39.7 \\times (0.124 + 0.186 + 1.61) = 39.7 \\times 1.92 = 76.22 L\n   \\]\n\n6. **EXC_RP_0000_0050**\n   - \\( \\text{CutVolume\\_Bank\\_m3} = 5752.485 \\)\n\n   **Calculation:**\n   - Bucket passes = \\( \\frac{5752.485}{3.2} = 1797.652 \\)\n   - Work hours = \\( \\frac{1797.652 \\times 0.32}{60} = 9.588 \\)\n   - Total hours = \\( \\frac{9.588}{0.6} = 15.98 \\)\n\n   **Fuel:**\n   \\[\n   F = 39.7 \\times (0.1 \\times 0.51 \\times 15.98 \\times 0.25 + 0.25 \\times 0.51 \\times 15.98 \\times 0.15 + 0.6 \\times 0.51 \\times 15.98 \\times 0.6)\n   \\]\n   \\[\n   F = 39.7 \\times (0.203 + 0.305 + 2.64) = 39.7 \\times 3.148 = 124.98 L\n   \\]\n\n### CO₂ Calculation\n\n**Equation:**\n\\[ \\text{CO2 (kg)} = \\text{Fuel (L)} \\times \\text{Diesel emission factor (kgCO2/L)} \\]\n\n**Diesel Emission Factor:**\n- \\( 2.6 \\, \\text{kgCO2/L} \\)\n\n**CO₂ per Task:**\n\n1. **EXC_RP_0350_0395p24:** \\( 1.884 \\times 2.6 = 4.898 \\, \\text{kgCO2} \\)\n2. **EXC_RP_0200_0250:** \\( 0.0164 \\times 2.6 = 0.0426 \\, \\text{kgCO2} \\)\n3. **EXC_RP_0100_0150:** \\( 18.98 \\times 2.6 = 49.348 \\, \\text{kgCO2} \\)\n4. **EXC_RP_0150_0200:** \\( 1.73 \\times 2.6 = 4.498 \\, \\text{kgCO2} \\)\n5. **EXC_RP_0050_0100:** \\( 76.22 \\times 2.6 = 198.172 \\, \\text{kgCO2} \\)\n6. **EXC_RP_0000_0050:** \\( 124.98 \\times 2.6 = 324.948 \\, \\text{kgCO2} \\)\n\nThese are the fuel and CO₂ emissions for each excavation task.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Show excavation fuel and CO₂ per task.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18754,
+        "output_tokens": 2245,
+        "total_tokens": 20999,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0d5b86abf5f44c9b006afd6c06140c87d08b0d28a3b0ce3953"
+        ],
+        "request_ids": [
+          "req_b5b8d135eb894abdbd8c11f013ffa9a7"
+        ],
+        "request_seconds": [
+          18.9025
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 18.9042,
+  "non_db_s": 18.9042,
+  "ended": "2026-11-18T09:12:56+00:00"
+}

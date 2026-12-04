@@ -1,0 +1,155 @@
+{
+  "run_id": "215e2ca4",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q16",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show excavation fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:25:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"task_breakdown\",\n  \"stage\": \"excavation\",\n  \"total_CO2_kg\": 634.85,\n  \"total_fuel_L\": 244.17,\n  \"tasks\": [\n    {\n      \"RoadPart\": \"RP_0000_0050\",\n      \"TaskName\": \"EXC_RP_0000_0050\",\n      \"Resource\": \"EXCAVATOR_Medium\",\n      \"Cut_Bank_m3\": 5752.48,\n      \"TotalOper_h\": 15.98,\n      \"Fuel_L\": 136.69,\n      \"CO2_kg\": 355.4\n    },\n    {\n      \"RoadPart\": \"RP_0050_0100\",\n      \"TaskName\": \"EXC_RP_0050_0100\",\n      \"Resource\": \"EXCAVATOR_Medium\",\n      \"Cut_Bank_m3\": 3500.66,\n      \"TotalOper_h\": 9.72,\n      \"Fuel_L\": 83.18,\n      \"CO2_kg\": 216.28\n    },\n    {\n      \"RoadPart\": \"RP_0100_0150\",\n      \"TaskName\": \"EXC_RP_0100_0150\",\n      \"Resource\": \"EXCAVATOR_Medium\",\n      \"Cut_Bank_m3\": 869.59,\n      \"TotalOper_h\": 2.42,\n      \"Fuel_L\": 20.66,\n      \"CO2_kg\": 53.72\n    },\n    {\n      \"RoadPart\": \"RP_0150_0200\",\n      \"TaskName\": \"EXC_RP_0150_0200\",\n      \"Resource\": \"EXCAVATOR_Medium\",\n      \"Cut_Bank_m3\": 73.12,\n      \"TotalOper_h\": 0.2,\n      \"Fuel_L\": 1.74,\n      \"CO2_kg\": 4.52\n    },\n    {\n      \"RoadPart\": \"RP_0200_0250\",\n      \"TaskName\": \"EXC_RP_0200_0250\",\n      \"Resource\": \"EXCAVATOR_Medium\",\n      \"Cut_Bank_m3\": 0.54,\n      \"TotalOper_h\": 0.0,\n      \"Fuel_L\": 0.01,\n      \"CO2_kg\": 0.03\n    },\n    {\n      \"RoadPart\": \"RP_0250_0300\",\n      \"TaskName\": \"EXC_RP_0250_0300\",\n      \"Resource\": \"EXCAVATOR_Medium\",\n      \"Cut_Bank_m3\": 0.0,\n      \"TotalOper_h\": 0.0,\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    },\n    {\n      \"RoadPart\": \"RP_0300_0350\",\n      \"TaskName\": \"EXC_RP_0300_0350\",\n      \"Resource\": \"EXCAVATOR_Medium\",\n      \"Cut_Bank_m3\": 0.0,\n      \"TotalOper_h\": 0.0,\n      \"Fuel_L\": 0.0,\n      \"CO2_kg\": 0.0\n    },\n    {\n      \"RoadPart\": \"RP_0350_0395p24\",\n      \"TaskName\": \"EXC_RP_0350_0395p24\",\n      \"Resource\": \"EXCAVATOR_Medium\",\n      \"Cut_Bank_m3\": 79.41,\n      \"TotalOper_h\": 0.22,\n      \"Fuel_L\": 1.89,\n      \"CO2_kg\": 4.91\n    }\n  ]\n}",
+  "structured_output": {
+    "type": "task_breakdown",
+    "stage": "excavation",
+    "total_CO2_kg": 634.85,
+    "total_fuel_L": 244.17,
+    "tasks": [
+      {
+        "RoadPart": "RP_0000_0050",
+        "TaskName": "EXC_RP_0000_0050",
+        "Resource": "EXCAVATOR_Medium",
+        "Cut_Bank_m3": 5752.48,
+        "TotalOper_h": 15.98,
+        "Fuel_L": 136.69,
+        "CO2_kg": 355.4
+      },
+      {
+        "RoadPart": "RP_0050_0100",
+        "TaskName": "EXC_RP_0050_0100",
+        "Resource": "EXCAVATOR_Medium",
+        "Cut_Bank_m3": 3500.66,
+        "TotalOper_h": 9.72,
+        "Fuel_L": 83.18,
+        "CO2_kg": 216.28
+      },
+      {
+        "RoadPart": "RP_0100_0150",
+        "TaskName": "EXC_RP_0100_0150",
+        "Resource": "EXCAVATOR_Medium",
+        "Cut_Bank_m3": 869.59,
+        "TotalOper_h": 2.42,
+        "Fuel_L": 20.66,
+        "CO2_kg": 53.72
+      },
+      {
+        "RoadPart": "RP_0150_0200",
+        "TaskName": "EXC_RP_0150_0200",
+        "Resource": "EXCAVATOR_Medium",
+        "Cut_Bank_m3": 73.12,
+        "TotalOper_h": 0.2,
+        "Fuel_L": 1.74,
+        "CO2_kg": 4.52
+      },
+      {
+        "RoadPart": "RP_0200_0250",
+        "TaskName": "EXC_RP_0200_0250",
+        "Resource": "EXCAVATOR_Medium",
+        "Cut_Bank_m3": 0.54,
+        "TotalOper_h": 0.0,
+        "Fuel_L": 0.01,
+        "CO2_kg": 0.03
+      },
+      {
+        "RoadPart": "RP_0250_0300",
+        "TaskName": "EXC_RP_0250_0300",
+        "Resource": "EXCAVATOR_Medium",
+        "Cut_Bank_m3": 0.0,
+        "TotalOper_h": 0.0,
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      },
+      {
+        "RoadPart": "RP_0300_0350",
+        "TaskName": "EXC_RP_0300_0350",
+        "Resource": "EXCAVATOR_Medium",
+        "Cut_Bank_m3": 0.0,
+        "TotalOper_h": 0.0,
+        "Fuel_L": 0.0,
+        "CO2_kg": 0.0
+      },
+      {
+        "RoadPart": "RP_0350_0395p24",
+        "TaskName": "EXC_RP_0350_0395p24",
+        "Resource": "EXCAVATOR_Medium",
+        "Cut_Bank_m3": 79.41,
+        "TotalOper_h": 0.22,
+        "Fuel_L": 1.89,
+        "CO2_kg": 4.91
+      }
+    ]
+  },
+  "routed_agents_legacy_inferred": [
+    "ExcavationAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "calculate_excavation_co2"
+  ],
+  "trace": {
+    "query": "Show excavation fuel and CO₂ per task.",
+    "detected_intents": [
+      "excavation"
+    ],
+    "routed_agents": [
+      "ExcavationAgent"
+    ],
+    "functions_called": [
+      "calculate_excavation_co2"
+    ],
+    "parameters": {},
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show excavation fuel and CO₂ per task.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'by_task'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0134,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.005940400005783886,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0059,
+  "max_turns_reached": false,
+  "latency_s": 0.0137,
+  "non_db_s": 0.0078,
+  "ended": "2026-11-18T06:25:49+00:00"
+}

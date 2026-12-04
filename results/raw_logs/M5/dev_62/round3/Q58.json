@@ -1,0 +1,82 @@
+{
+  "run_id": "e2520871",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q58",
+  "category": "Robustness Queries",
+  "query": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:22:36+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To calculate the transport CO2 with a reduced round-trip haul distance, we need to follow these steps:\n\n1. **Identify Active Transport Tasks**: We need to consider only the active transport tasks.\n\n2. **Calculate New Round-Trip Distance**: Reduce the original round-trip distance by 120%. This means the new distance is 0.8 times the original distance.\n\n3. **Calculate Transport CO2 for Each Task**: Use the transport equation to calculate the fuel consumption and then the CO2 emissions for each task.\n\n4. **Sum the CO2 Emissions**: Add up the CO2 emissions from all tasks to get the total transport CO2.\n\n### Step-by-Step Calculation\n\n#### Active Transport Tasks\n\n1. **TT_INTERNAL_RP_0350_0395p24**\n   - Original Round-Trip Distance: 45.24 m\n   - New Round-Trip Distance: \\( 45.24 \\times 0.8 = 36.192 \\) m\n   - Transport Volume (Loose): 99.264 m³\n   - Hauler: TractorScraper\n   - Carrying Capacity: 18.0 m³\n   - Fuel Rate: 40.0 L/h\n   - Loaded Speed: 4.0 m/s\n   - Empty Speed: 8.0 m/s\n   - Load Factor Loaded: 0.4\n   - Load Factor Empty: 0.75\n\n2. **TT_BORROW_RP_0350_0395p24**\n   - Original Round-Trip Distance: 10000.0 m\n   - New Round-Trip Distance: \\( 10000.0 \\times 0.8 = 8000.0 \\) m\n   - Transport Volume (Loose): 2466.595 m³\n   - Hauler: ArticulatedDumpTruck\n   - Carrying Capacity: 25.0 m³\n   - Fuel Rate: 20.0 L/h\n   - Loaded Speed: 8.0 m/s\n   - Empty Speed: 12.0 m/s\n   - Load Factor Loaded: 0.25\n   - Load Factor Empty: 0.5\n\n3. **TT_INTERNAL_RP_0200_0250**\n   - Original Round-Trip Distance: 397.766 m\n   - New Round-Trip Distance: \\( 397.766 \\times 0.8 = 318.2128 \\) m\n   - Transport Volume (Loose): 7127.544 m³\n   - Hauler: TractorScraper\n   - Carrying Capacity: 18.0 m³\n   - Fuel Rate: 40.0 L/h\n   - Loaded Speed: 4.0 m/s\n   - Empty Speed: 8.0 m/s\n   - Load Factor Loaded: 0.4\n   - Load Factor Empty: 0.75\n\n4. **TT_BORROW_RP_0200_0250**\n   - Original Round-Trip Distance: 10000.0 m\n   - New Round-Trip Distance: \\( 10000.0 \\times 0.8 = 8000.0 \\) m\n   - Transport Volume (Loose): 1606.12 m³\n   - Hauler: ArticulatedDumpTruck\n   - Carrying Capacity: 25.0 m³\n   - Fuel Rate: 20.0 L/h\n   - Loaded Speed: 8.0 m/s\n   - Empty Speed: 12.0 m/s\n   - Load Factor Loaded: 0.25\n   - Load Factor Empty: 0.5\n\n5. **TT_INTERNAL_RP_0100_0150**\n   - Original Round-Trip Distance: 57.146 m\n   - New Round-Trip Distance: \\( 57.146 \\times 0.8 = 45.7168 \\) m\n   - Transport Volume (Loose): 1268.229 m³\n   - Hauler: TractorScraper\n   - Carrying Capacity: 18.0 m³\n   - Fuel Rate: 40.0 L/h\n   - Loaded Speed: 4.0 m/s\n   - Empty Speed: 8.0 m/s\n   - Load Factor Loaded: 0.4\n   - Load Factor Empty: 0.75\n\n6. **TT_INTERNAL_RP_0150_0200**\n   - Original Round-Trip Distance: 196.57 m\n   - New Round-Trip Distance: \\( 196.57 \\times 0.8 = 157.256 \\) m\n   - Transport Volume (Loose): 3996.24 m³\n   - Hauler: TractorScraper\n   - Carrying Capacity: 18.0 m³\n   - Fuel Rate: 40.0 L/h\n   - Loaded Speed: 4.0 m/s\n   - Empty Speed: 8.0 m/s\n   - Load Factor Loaded: 0.4\n   - Load Factor Empty: 0.75\n\n7. **TT_INTERNAL_RP_0050_0100**\n   - Original Round-Trip Distance: 50.0 m\n   - New Round-Trip Distance: \\( 50.0 \\times 0.8 = 40.0 \\) m\n   - Transport Volume (Loose): 132.851 m³\n   - Hauler: TractorScraper\n   - Carrying Capacity: 18.0 m³\n   - Fuel Rate: 40.0 L/h\n   - Loaded Speed: 4.0 m/s\n   - Empty Speed: 8.0 m/s\n   - Load Factor Loaded: 0.4\n   - Load Factor Empty: 0.75\n\n8. **TT_INTERNAL_RP_0000_0050**\n   - Original Round-Trip Distance: 50.0 m\n   - New Round-Trip Distance: \\( 50.0 \\times 0.8 = 40.0 \\) m\n   - Transport Volume (Loose): 220.624 m³\n   - Hauler: TractorScraper\n   - Carrying Capacity: 18.0 m³\n   - Fuel Rate: 40.0 L/h\n   - Loaded Speed: 4.0 m/s\n   - Empty Speed: 8.0 m/s\n   - Load Factor Loaded: 0.4\n   - Load Factor Empty: 0.75\n\n#### Calculation for Each Task\n\nFor each task, calculate the number of trips, time loaded, time empty, fuel consumption, and CO2 emissions.\n\n**Example Calculation for TT_INTERNAL_RP_0350_0395p24:**\n\n- **Number of Trips (N)**: \n  \\[\n  N = \\lceil \\frac{99.264}{18.0} \\rceil = 6\n  \\]\n\n- **One-Way Distance (D)**: \n  \\[\n  D = \\frac{36.192}{2} = 18.096 \\text{ m}\n  \\]\n\n- **Time Loaded (t_loaded)**: \n  \\[\n  t_{\\text{loaded}} = \\frac{18.096}{4.0} / 3600 = 0.001258 \\text{ hours}\n  \\]\n\n- **Time Empty (t_empty)**: \n  \\[\n  t_{\\text{empty}} = \\frac{18.096}{8.0} / 3600 = 0.000629 \\text{ hours}\n  \\]\n\n- **Fuel Consumption (F)**: \n  \\[\n  F = 6 \\times 40.0 \\times (0.4 \\times 0.001258 + 0.75 \\times 0.000629) = 0.12096 \\text{ L}\n  \\]\n\n- **CO2 Emissions**: \n  \\[\n  \\text{CO2} = 0.12096 \\times 2.6 = 0.314496 \\text{ kg}\n  \\]\n\nRepeat the above calculations for each active task and sum the CO2 emissions.\n\n### Total Transport CO2\n\nSum the CO2 emissions from all tasks to get the total transport CO2.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18764,
+        "output_tokens": 1744,
+        "total_tokens": 20508,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_03e85d26cd828f1b006afd6e5d22b887d0a305c3e29ef139c2"
+        ],
+        "request_ids": [
+          "req_f378b403bb3e42519c771342b17d538b"
+        ],
+        "request_seconds": [
+          14.0046
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 14.0066,
+  "non_db_s": 14.0066,
+  "ended": "2026-11-18T09:22:50+00:00"
+}

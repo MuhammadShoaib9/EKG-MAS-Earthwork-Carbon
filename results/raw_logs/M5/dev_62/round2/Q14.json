@@ -1,0 +1,82 @@
+{
+  "run_id": "43caa9e6",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q14",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show compaction fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:37:17+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To calculate the compaction fuel and CO₂ per task, we need to follow these steps for each task:\n\n1. **Calculate Productivity (P):**\n   \\[\n   P = \\frac{\\text{width}_m \\times \\text{speed}_{km/h} \\times \\text{thickness}_{mm}}{\\text{passes}}\n   \\]\n\n2. **Calculate Time (T):**\n   \\[\n   T = \\frac{\\text{treated volume}}{P}\n   \\]\n\n3. **Calculate Fuel (F):**\n   \\[\n   F = r \\times LF \\times T\n   \\]\n\n4. **Calculate CO₂:**\n   \\[\n   \\text{CO₂ (kg)} = \\text{fuel (L)} \\times \\text{diesel emission factor (kgCO₂/L)}\n   \\]\n\n### Compaction Tasks\n\n#### COMPACT_CUT_RP_0350_0395p24\n- **Compactor:** Sheepsfoot\n- **Treated Volume:** 47.50305 m³\n- **Width:** 1.68 m\n- **Speed:** 12 km/h\n- **Thickness:** 150 mm\n- **Passes:** 6\n- **Fuel Rate (r):** 8 L/h\n- **Load Factor (LF):** 0.495\n- **Diesel Emission Factor:** 2.6 kgCO₂/L\n\n**Productivity (P):**\n\\[\nP = \\frac{1.68 \\times 12 \\times 150}{6} = 504 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{47.50305}{504} = 0.0943 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 8 \\times 0.495 \\times 0.0943 = 0.373 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 0.373 \\times 2.6 = 0.97 \\, \\text{kg}\n\\]\n\n#### COMPACT_FILL_RP_0350_0395p24\n- **Compactor:** Vibratory\n- **Treated Volume:** 1847.418 m³\n- **Width:** 2.13 m\n- **Speed:** 10 km/h\n- **Thickness:** 100 mm\n- **Passes:** 6\n- **Fuel Rate (r):** 10 L/h\n- **Load Factor (LF):** 0.495\n\n**Productivity (P):**\n\\[\nP = \\frac{2.13 \\times 10 \\times 100}{6} = 355 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{1847.418}{355} = 5.204 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 10 \\times 0.495 \\times 5.204 = 25.76 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 25.76 \\times 2.6 = 66.98 \\, \\text{kg}\n\\]\n\n#### COMPACT_CUT_RP_0200_0250\n- **Compactor:** Sheepsfoot\n- **Treated Volume:** 52.5 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{1.68 \\times 12 \\times 150}{6} = 504 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{52.5}{504} = 0.1042 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 8 \\times 0.495 \\times 0.1042 = 0.412 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 0.412 \\times 2.6 = 1.07 \\, \\text{kg}\n\\]\n\n#### COMPACT_FILL_RP_0200_0250\n- **Compactor:** Vibratory\n- **Treated Volume:** 6288.238 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{2.13 \\times 10 \\times 100}{6} = 355 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{6288.238}{355} = 17.71 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 10 \\times 0.495 \\times 17.71 = 87.64 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 87.64 \\times 2.6 = 227.86 \\, \\text{kg}\n\\]\n\n#### COMPACT_CUT_RP_0100_0150\n- **Compactor:** Sheepsfoot\n- **Treated Volume:** 52.5 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{1.68 \\times 12 \\times 150}{6} = 504 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{52.5}{504} = 0.1042 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 8 \\times 0.495 \\times 0.1042 = 0.412 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 0.412 \\times 2.6 = 1.07 \\, \\text{kg}\n\\]\n\n#### COMPACT_FILL_RP_0100_0150\n- **Compactor:** Vibratory\n- **Treated Volume:** 913.125 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{2.13 \\times 10 \\times 100}{6} = 355 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{913.125}{355} = 2.572 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 10 \\times 0.495 \\times 2.572 = 12.73 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 12.73 \\times 2.6 = 33.10 \\, \\text{kg}\n\\]\n\n#### COMPACT_CUT_RP_0150_0200\n- **Compactor:** Sheepsfoot\n- **Treated Volume:** 52.5 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{1.68 \\times 12 \\times 150}{6} = 504 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{52.5}{504} = 0.1042 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 8 \\times 0.495 \\times 0.1042 = 0.412 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 0.412 \\times 2.6 = 1.07 \\, \\text{kg}\n\\]\n\n#### COMPACT_FILL_RP_0150_0200\n- **Compactor:** Vibratory\n- **Treated Volume:** 2877.293 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{2.13 \\times 10 \\times 100}{6} = 355 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{2877.293}{355} = 8.105 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 10 \\times 0.495 \\times 8.105 = 40.08 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 40.08 \\times 2.6 = 104.21 \\, \\text{kg}\n\\]\n\n#### COMPACT_CUT_RP_0050_0100\n- **Compactor:** Sheepsfoot\n- **Treated Volume:** 52.5 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{1.68 \\times 12 \\times 150}{6} = 504 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{52.5}{504} = 0.1042 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 8 \\times 0.495 \\times 0.1042 = 0.412 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 0.412 \\times 2.6 = 1.07 \\, \\text{kg}\n\\]\n\n#### COMPACT_FILL_RP_0050_0100\n- **Compactor:** Vibratory\n- **Treated Volume:** 95.653 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{2.13 \\times 10 \\times 100}{6} = 355 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{95.653}{355} = 0.269 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 10 \\times 0.495 \\times 0.269 = 1.33 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 1.33 \\times 2.6 = 3.46 \\, \\text{kg}\n\\]\n\n#### COMPACT_FILL_RP_0300_0350\n- **Compactor:** Vibratory\n- **Treated Volume:** 5864.117 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{2.13 \\times 10 \\times 100}{6} = 355 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{5864.117}{355} = 16.52 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 10 \\times 0.495 \\times 16.52 = 81.76 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 81.76 \\times 2.6 = 212.58 \\, \\text{kg}\n\\]\n\n#### COMPACT_FILL_RP_0250_0300\n- **Compactor:** Vibratory\n- **Treated Volume:** 6693.087 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{2.13 \\times 10 \\times 100}{6} = 355 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{6693.087}{355} = 18.85 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 10 \\times 0.495 \\times 18.85 = 93.31 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 93.31 \\times 2.6 = 242.61 \\, \\text{kg}\n\\]\n\n#### COMPACT_CUT_RP_0000_0050\n- **Compactor:** Sheepsfoot\n- **Treated Volume:** 52.5 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{1.68 \\times 12 \\times 150}{6} = 504 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{52.5}{504} = 0.1042 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 8 \\times 0.495 \\times 0.1042 = 0.412 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 0.412 \\times 2.6 = 1.07 \\, \\text{kg}\n\\]\n\n#### COMPACT_FILL_RP_0000_0050\n- **Compactor:** Vibratory\n- **Treated Volume:** 158.849 m³\n\n**Productivity (P):**\n\\[\nP = \\frac{2.13 \\times 10 \\times 100}{6} = 355 \\, \\text{m}^3/\\text{h}\n\\]\n\n**Time (T):**\n\\[\nT = \\frac{158.849}{355} = 0.447 \\, \\text{h}\n\\]\n\n**Fuel (F):**\n\\[\nF = 10 \\times 0.495 \\times 0.447 = 2.21 \\, \\text{L}\n\\]\n\n**CO₂:**\n\\[\n\\text{CO₂} = 2.21 \\times 2.6 = 5.75 \\, \\text{kg}\n\\]\n\nThese calculations provide the fuel and CO₂ emissions for each compaction task.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Show compaction fuel and CO₂ per task.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18755,
+        "output_tokens": 3034,
+        "total_tokens": 21789,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_03067769aa6b35e1006afd55adf0cc87d0a17435dcc8b54925"
+        ],
+        "request_ids": [
+          "req_479abbad2eae4b198ccda676d1abf44c"
+        ],
+        "request_seconds": [
+          19.3219
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 19.3253,
+  "non_db_s": 19.3253,
+  "ended": "2026-11-18T07:37:36+00:00"
+}

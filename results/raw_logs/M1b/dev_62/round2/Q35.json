@@ -1,0 +1,90 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q35",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:30:47+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The effect of reducing the empty load factor for haulers by 10% on transport emissions is out of scope for the current model. The tools available do not provide functionality to simulate changes in load factors or their direct impact on emissions.",
+  "structured_output": {
+    "raw_text": "The effect of reducing the empty load factor for haulers by 10% on transport emissions is out of scope for the current model. The tools available do not provide functionality to simulate changes in load factors or their direct impact on emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "If the empty load factor for haulers is reduced by 10%, what is the effect on transport emissions?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [],
+        "input_tokens": 643,
+        "output_tokens": 62,
+        "total_tokens": 705,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_03f71bb78f12b1c5006afd46179ba887d0bc2afbd2e92321d0",
+          "resp_03f71bb78f12b1c5006afd461a038c87d0b7d1bfb239942317"
+        ],
+        "request_ids": [
+          "req_2dcade6fb4d24f0c959fd8e615fb23d4",
+          "req_ad15dd18c27d49a28152df9d2dbe49ee"
+        ],
+        "request_seconds": [
+          2.442,
+          1.8215
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 4.2684,
+  "non_db_s": 4.2684,
+  "ended": "2026-11-18T06:30:51+00:00"
+}

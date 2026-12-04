@@ -1,0 +1,8 @@
+pandas
+openpyxl
+neo4j
+nest_asyncio
+openai-agents
+pyyaml
+python-dotenv
+ifcopenshell

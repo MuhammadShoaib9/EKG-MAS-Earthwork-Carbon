@@ -1,0 +1,193 @@
+{
+  "run_id": "8e71a043",
+  "config": "M2",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q31",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:44:39+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The calculation returned zero CO₂ reduction due to missing data for capacity, fuel rate, load factors, and speeds. Without these values, the transport formula cannot compute the CO₂ emissions.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "TransportAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "search_ifc_properties",
+    "get_ifc_entity_properties",
+    "get_entity_table",
+    "get_project_units",
+    "calculate_transport_formula"
+  ],
+  "trace": {
+    "routed_agents": [
+      "TransportAgent"
+    ],
+    "functions_called": [
+      "search_ifc_properties",
+      "get_ifc_entity_properties",
+      "get_entity_table",
+      "get_project_units",
+      "calculate_transport_formula"
+    ],
+    "notes": [
+      "LLM supervisor path (no router in this configuration)."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "supervisor",
+      "data": "ifc_file",
+      "data_dictionary": false
+    },
+    "parts": [
+      {
+        "text": "Estimate the reduction in transport CO₂ if the round-trip haul distance is cut by 15%.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "search_ifc_properties",
+        "args": [
+          "'round_trip'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0056,
+        "depth": 0
+      },
+      {
+        "name": "get_ifc_entity_properties",
+        "args": [
+          "20532",
+          "''",
+          "200",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0003,
+        "depth": 0
+      },
+      {
+        "name": "get_entity_table",
+        "args": [
+          "'IfcTask'",
+          "'Pset_EarthworkTransportTask'",
+          "50",
+          "0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0034,
+        "depth": 0
+      },
+      {
+        "name": "get_project_units",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0002,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_formula",
+        "args": [
+          "'[{\"volume_loose_m3\":2466.595,\"round_trip_m\":8500.0,\"capacity_m3\":null,\"fuel_rat",
+          "2.6"
+        ],
+        "kwargs": {},
+        "seconds": 0.0001,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 6,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "search_ifc_properties",
+            "arguments": "{\"query\":\"round_trip\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_ifc_entity_properties",
+            "arguments": "{\"entity_id\":20532}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_entity_table",
+            "arguments": "{\"ifc_type\":\"IfcTask\",\"pset_name\":\"Pset_EarthworkTransportTask\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "get_project_units",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_formula",
+            "arguments": "{\"rows_json\":\"[{\\\"volume_loose_m3\\\":2466.595,\\\"round_trip_m\\\":8500.0,\\\"capacity_m3\\\":null,\\\"fuel_rate_L_per_h\\\":null,\\\"load_factor_loaded\\\":null,\\\"load_factor_empty\\\":null,\\\"speed_loaded_mps\\\":null,\\\"speed_empty_mps\\\":null},{\\\"volume_loose_m3\\\":1606.12,\\\"round_trip_m\\\":8500.0,\\\"capacity_m3\\\":null,\\\"fuel_rate_L_per_h\\\":null,\\\"load_factor_loaded\\\":null,\\\"load_factor_empty\\\":null,\\\"speed_loaded_mps\\\":null,\\\"speed_empty_mps\\\":null},{\\\"volume_loose_m3\\\":8144.607,\\\"round_trip_m\\\":8500.0,\\\"capacity_m3\\\":null,\\\"fuel_rate_L_per_h\\\":null,\\\"load_factor_loaded\\\":null,\\\"load_factor_empty\\\":null,\\\"speed_loaded_mps\\\":null,\\\"speed_empty_mps\\\":null},{\\\"volume_loose_m3\\\":9295.954,\\\"round_trip_m\\\":8500.0,\\\"capacity_m3\\\":null,\\\"fuel_rate_L_per_h\\\":null,\\\"load_factor_loaded\\\":null,\\\"load_factor_empty\\\":null,\\\"speed_loaded_mps\\\":null,\\\"speed_empty_mps\\\":null}]\",\"emission_factor_kgCO2_per_L\":2.6}"
+          }
+        ],
+        "input_tokens": 35709,
+        "output_tokens": 425,
+        "total_tokens": 36134,
+        "requests": 6,
+        "model_returned": null,
+        "response_ids": [
+          "resp_030836f766ca3a47006afd4957a72887d0b885970ee801e5ab",
+          "resp_030836f766ca3a47006afd4959479c87d0a086b515c797e7bf",
+          "resp_030836f766ca3a47006afd495be17487d08d1fbb4dc6c4ef57",
+          "resp_030836f766ca3a47006afd495d6fec87d093bbd03e1d877681",
+          "resp_030836f766ca3a47006afd4960822487d0851fa669f8093b01",
+          "resp_030836f766ca3a47006afd4963780887d0b27dd3118f2466d0"
+        ],
+        "request_ids": [
+          "req_102027c6fab94aecb5b7e7b110255132",
+          "req_64e1405192c64e52827c7e5b00edc531",
+          "req_8168dc9662254da9a665fddbf9104f67",
+          "req_18bbb1cf96194088bd5899bfb6bbb751",
+          "req_466090091dd94c3e926f767a1aaaa241",
+          "req_d551d2607f9d4a79afeed911a65f82cd"
+        ],
+        "request_seconds": [
+          1.6039,
+          2.5966,
+          1.5465,
+          3.0623,
+          2.9769,
+          1.6583
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 13.4704,
+  "non_db_s": 13.4704,
+  "ended": "2026-11-18T06:44:52+00:00"
+}

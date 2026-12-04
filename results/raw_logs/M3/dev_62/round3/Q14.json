@@ -1,0 +1,110 @@
+{
+  "run_id": "b7b30e3d",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q14",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show compaction fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:58:45+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here is the breakdown of compaction fuel and CO₂ emissions per task:\n\n1. **RP_0000_0050**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 2.21 L fuel, 5.76 kg CO₂\n\n2. **RP_0050_0100**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 1.33 L fuel, 3.47 kg CO₂\n\n3. **RP_0100_0150**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 12.73 L fuel, 33.1 kg CO₂\n\n4. **RP_0150_0200**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 40.12 L fuel, 104.31 kg CO₂\n\n5. **RP_0200_0250**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 87.68 L fuel, 227.97 kg CO₂\n\n6. **RP_0250_0300**\n   - **COMPACT_FILL**: 93.33 L fuel, 242.65 kg CO₂\n\n7. **RP_0300_0350**\n   - **COMPACT_FILL**: 81.77 L fuel, 212.59 kg CO₂\n\n8. **RP_0350_0395p24**\n   - **COMPACT_CUT**: 0.37 L fuel, 0.97 kg CO₂\n   - **COMPACT_FILL**: 25.76 L fuel, 66.98 kg CO₂\n\nTotal CO₂ emissions: 903.16 kg  \nTotal fuel consumption: 347.37 L",
+  "structured_output": {
+    "raw_text": "Here is the breakdown of compaction fuel and CO₂ emissions per task:\n\n1. **RP_0000_0050**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 2.21 L fuel, 5.76 kg CO₂\n\n2. **RP_0050_0100**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 1.33 L fuel, 3.47 kg CO₂\n\n3. **RP_0100_0150**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 12.73 L fuel, 33.1 kg CO₂\n\n4. **RP_0150_0200**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 40.12 L fuel, 104.31 kg CO₂\n\n5. **RP_0200_0250**\n   - **COMPACT_CUT**: 0.41 L fuel, 1.07 kg CO₂\n   - **COMPACT_FILL**: 87.68 L fuel, 227.97 kg CO₂\n\n6. **RP_0250_0300**\n   - **COMPACT_FILL**: 93.33 L fuel, 242.65 kg CO₂\n\n7. **RP_0300_0350**\n   - **COMPACT_FILL**: 81.77 L fuel, 212.59 kg CO₂\n\n8. **RP_0350_0395p24**\n   - **COMPACT_CUT**: 0.37 L fuel, 0.97 kg CO₂\n   - **COMPACT_FILL**: 25.76 L fuel, 66.98 kg CO₂\n\nTotal CO₂ emissions: 903.16 kg  \nTotal fuel consumption: 347.37 L"
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show compaction fuel and CO₂ per task.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show compaction fuel and CO₂ per task.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'by_task'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0102,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.0044463000376708806,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"by_task\"}"
+          }
+        ],
+        "input_tokens": 2658,
+        "output_tokens": 488,
+        "total_tokens": 3146,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0a74b8a379244b56006afd68c5698487d0af08fb19caf80aa4",
+          "resp_0a74b8a379244b56006afd68c6e0d887d09020603b164b5b0f",
+          "resp_0a74b8a379244b56006afd68c82f1887d0920bce4ed1237feb"
+        ],
+        "request_ids": [
+          "req_c46f22907b0f4c309f45be07e54aab2f",
+          "req_a9d3dc2fa8784ffb9b612dbb650b798b",
+          "req_0772f2b8754d4055a4f1bd0f3da63f3f"
+        ],
+        "request_seconds": [
+          1.4672,
+          1.2957,
+          4.8209
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0044,
+  "max_turns_reached": false,
+  "latency_s": 7.6016,
+  "non_db_s": 7.5972,
+  "ended": "2026-11-18T08:58:52+00:00"
+}

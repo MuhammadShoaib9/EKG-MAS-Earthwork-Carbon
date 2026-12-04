@@ -1,0 +1,102 @@
+{
+  "run_id": "e4c95d04",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q62",
+  "category": "Robustness Queries",
+  "query": "What is the total compaction fuel for RP_0450_0500?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:06:46+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The road part \"RP_0450_0500\" is not in the model. Therefore, I cannot provide the total compaction fuel for it.",
+  "structured_output": {
+    "raw_text": "The road part \"RP_0450_0500\" is not in the model. Therefore, I cannot provide the total compaction fuel for it."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total compaction fuel for RP_0450_0500?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction fuel for RP_0450_0500?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'totals'",
+          "'RP_0450_0500'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0199,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 5,
+    "cypher_seconds": 0.011983900069026276,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"road_part\":\"RP_0450_0500\"}"
+          }
+        ],
+        "input_tokens": 2423,
+        "output_tokens": 58,
+        "total_tokens": 2481,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0beedd7c02a2aa74006afd6aa696e487d093fb6774eaab9914",
+          "resp_0beedd7c02a2aa74006afd6aa8938c87d0bd1d91cc6f6506fb"
+        ],
+        "request_ids": [
+          "req_8b7ee8d3699a4daa84a0979bbc4454c5",
+          "req_47dd1816f6274dda8db018ef6ee9836e"
+        ],
+        "request_seconds": [
+          1.9777,
+          1.4648
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 5,
+  "cypher_s": 0.012,
+  "max_turns_reached": false,
+  "latency_s": 3.4665,
+  "non_db_s": 3.4545,
+  "ended": "2026-11-18T09:06:49+00:00"
+}

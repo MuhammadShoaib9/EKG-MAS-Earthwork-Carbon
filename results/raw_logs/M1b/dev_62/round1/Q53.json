@@ -1,0 +1,198 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q53",
+  "category": "Compound Queries",
+  "query": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:04:24+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here's the excavation fuel split by mode:\n\n- **Idle Mode:**\n  - Fuel: 14.45 L\n  - CO2: 37.57 kg\n\n- **Move Mode:**\n  - Fuel: 21.67 L\n  - CO2: 56.35 kg\n\n- **Work Mode:**\n  - Fuel: 208.05 L\n  - CO2: 540.94 kg\n\nTotal CO2 emissions are 634.85 kg, with a total fuel consumption of 244.17 L.\n\nThe total transport fuel for the project is 1968.47 liters, resulting in 5.118 tonnes of CO2 emissions.",
+  "structured_output": [
+    {
+      "raw_text": "Here's the excavation fuel split by mode:\n\n- **Idle Mode:**\n  - Fuel: 14.45 L\n  - CO2: 37.57 kg\n\n- **Move Mode:**\n  - Fuel: 21.67 L\n  - CO2: 56.35 kg\n\n- **Work Mode:**\n  - Fuel: 208.05 L\n  - CO2: 540.94 kg\n\nTotal CO2 emissions are 634.85 kg, with a total fuel consumption of 244.17 L."
+    },
+    {
+      "raw_text": "The total transport fuel for the project is 1968.47 liters, resulting in 5.118 tonnes of CO2 emissions."
+    }
+  ],
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+    "subtraces": [
+      {
+        "query": "Show excavation fuel split into idle, move and work modes?",
+        "detected_intents": [],
+        "routed_agents": [],
+        "functions_called": [],
+        "parameters": {},
+        "notes": [
+          "No trace rule matched output type: ",
+          "Fallback LLM supervisor path used."
+        ]
+      },
+      {
+        "query": "The total transport fuel for the project?",
+        "detected_intents": [],
+        "routed_agents": [],
+        "functions_called": [],
+        "parameters": {},
+        "notes": [
+          "No trace rule matched output type: ",
+          "Fallback LLM supervisor path used."
+        ]
+      }
+    ],
+    "routed_agents": [],
+    "functions_called": [],
+    "detected_intents": [],
+    "parameters": {},
+    "notes": [
+      "Multi-query prompt processed."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Show excavation fuel split into idle, move and work modes?",
+        "path": "llm_supervisor"
+      },
+      {
+        "text": "The total transport fuel for the project?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'by_mode'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0228,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0158,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.024275400035548955,
+    "splits": [
+      {
+        "input": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+        "method": "rule",
+        "parts": [
+          "Show excavation fuel split into idle, move and work modes?",
+          "The total transport fuel for the project?"
+        ]
+      }
+    ],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"by_mode\"}"
+          }
+        ],
+        "input_tokens": 1089,
+        "output_tokens": 149,
+        "total_tokens": 1238,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0c5f57108bc6afcd006afd15b8899087d085bd888aba0e79a0",
+          "resp_0c5f57108bc6afcd006afd15ba132887d0a69f907f22f76ba3",
+          "resp_0c5f57108bc6afcd006afd15bb71dc87d094d70d837353faef"
+        ],
+        "request_ids": [
+          "req_66dd26ea457c4a05982ac477f88fd245",
+          "req_97ed09871d8b46eebb7b7c1386ed7bf3",
+          "req_5ae265b1361a45f99b8d098fa1fc45d0"
+        ],
+        "request_seconds": [
+          1.6234,
+          1.3647,
+          1.7513
+        ]
+      },
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1016,
+        "output_tokens": 60,
+        "total_tokens": 1076,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_09efaf2f478c5eb4006afd15bd349487d0a9ade53fdd30f738",
+          "resp_09efaf2f478c5eb4006afd15be7a3887d0aaa12133f7faba6d",
+          "resp_09efaf2f478c5eb4006afd15bffb5487d0a7f196e246aa1dfa"
+        ],
+        "request_ids": [
+          "req_222bb2d229e8485da51f49f962cbf87a",
+          "req_bc6fba533ac741e49ec218273e825530",
+          "req_d086ed18dac64235a5544c8c74681af6"
+        ],
+        "request_seconds": [
+          1.2769,
+          1.4868,
+          1.5045
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0243,
+  "max_turns_reached": false,
+  "latency_s": 9.0665,
+  "non_db_s": 9.0422,
+  "ended": "2026-11-18T03:04:33+00:00"
+}

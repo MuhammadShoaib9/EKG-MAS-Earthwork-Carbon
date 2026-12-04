@@ -1,0 +1,23 @@
+{
+  "run_id": "43caa9e6",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q20",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "For each roadpart, show the CO₂ contribution from all three stages side by side.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:38:33+00:00",
+  "error": "Responses stream ended with terminal event `response.incomplete`. status=incomplete; incomplete_details=IncompleteDetails(reason='max_output_tokens').",
+  "error_type": "ModelBehaviorError",
+  "answer_text": "",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {},
+  "fallback_llm_used": false,
+  "max_turns_reached": false,
+  "output_limit_reached": true,
+  "latency_s": 52.1338,
+  "ended": "2026-11-18T07:39:25+00:00"
+}

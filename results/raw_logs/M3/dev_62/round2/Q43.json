@@ -1,0 +1,183 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q43",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:26:53+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The most critical driver of CO₂ emissions in the excavation stage, when varied by 10%, is the \"Bucket_m3\" parameter.",
+  "structured_output": {
+    "raw_text": "The most critical driver of CO₂ emissions in the excavation stage, when varied by 10%, is the \"Bucket_m3\" parameter."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Among all excavation parameters, which one is the most critical driver of CO₂ when varied by 10%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "sensitivity_sweep_payload",
+        "args": [
+          "'excavation'",
+          "10.0",
+          "'both'"
+        ],
+        "kwargs": {},
+        "seconds": 0.1405,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 32,
+    "cypher_seconds": 0.04955179986427538,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "SensitivityAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "SensitivityAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "SensitivityAgent",
+            "name": "run_sensitivity_sweep",
+            "arguments": "{\"stage\":\"excavation\",\"delta_pct\":10,\"mode\":\"both\"}"
+          }
+        ],
+        "input_tokens": 4334,
+        "output_tokens": 73,
+        "total_tokens": 4407,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_065f5f300c8fd418006afd533d7e4c87d0983d9d2dde7a5272",
+          "resp_065f5f300c8fd418006afd533fc5a087d0ae4ab47be88f4bda",
+          "resp_065f5f300c8fd418006afd5344c4d487d0b543b93d87794944"
+        ],
+        "request_ids": [
+          "req_600e1336466a4b46bb5e569d81974a91",
+          "req_c4c22f7bdfce442fa84caf96219be97f",
+          "req_3bbdf6f493ad467982816c7f7eb2cab5"
+        ],
+        "request_seconds": [
+          1.2287,
+          5.9064,
+          1.5688
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 32,
+  "cypher_s": 0.0496,
+  "max_turns_reached": false,
+  "latency_s": 8.852,
+  "non_db_s": 8.8024,
+  "ended": "2026-11-18T07:27:02+00:00"
+}

@@ -1,0 +1,118 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q50",
+  "category": "Compound Queries",
+  "query": "What is the total transport CO2, and also the total compaction CO2?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T04:02:05+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total transport CO2 is 5118.02 kg, and the total compaction CO2 is 903.16 kg.",
+  "structured_output": {
+    "raw_text": "The total transport CO2 is 5118.02 kg, and the total compaction CO2 is 903.16 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total transport CO2, and also the total compaction CO2?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total transport CO2, and also the total compaction CO2?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0464,
+        "depth": 2
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0464,
+        "depth": 1
+      },
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0496,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 14,
+    "cypher_seconds": 0.0526932000357192,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "get_project_total_co2",
+            "arguments": "{}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1314,
+        "output_tokens": 73,
+        "total_tokens": 1387,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0e09fc16b70b58de006afd233e4b1887d087838e6c8f7966c1",
+          "resp_0e09fc16b70b58de006afd2340535c87d085bbf913f77d6db7"
+        ],
+        "request_ids": [
+          "req_dfb07b7f9d974ddabf6b4f0be149ee33",
+          "req_b5fbd9c018b64393b194bd16c0a53b9f"
+        ],
+        "request_seconds": [
+          1.9808,
+          1.5177
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 14,
+  "cypher_s": 0.0527,
+  "max_turns_reached": false,
+  "latency_s": 3.5535,
+  "non_db_s": 3.5008,
+  "ended": "2026-11-18T04:02:09+00:00"
+}

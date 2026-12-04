@@ -1,0 +1,82 @@
+{
+  "run_id": "43caa9e6",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q18",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:38:09+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To calculate the transport fuel and CO₂ per task, we need to follow the given equations for transport tasks. We'll separate the calculations into borrow and internal tasks.\n\n### Borrow Tasks\n\n**1. TT_BORROW_RP_0350_0395p24**\n\n- **Volume (Loose):** 2466.595 m³\n- **Carrying Capacity:** 25.0 m³\n- **Roundtrip Distance:** 10000.0 m\n- **Speed Loaded:** 8.0 m/s\n- **Speed Empty:** 12.0 m/s\n- **Fuel Rate:** 20.0 L/h\n- **Load Factor Loaded:** 0.25\n- **Load Factor Empty:** 0.5\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{2466.595}{25.0} \\rceil = 99 \\)\n- One-way Distance \\( D = \\frac{10000.0}{2} = 5000.0 \\) m\n- Time Loaded \\( t_{\\text{loaded}} = \\frac{5000.0}{8.0 \\times 3600} = 0.1736 \\) hours\n- Time Empty \\( t_{\\text{empty}} = \\frac{5000.0}{12.0 \\times 3600} = 0.1157 \\) hours\n- Fuel \\( F = 99 \\times 20.0 \\times (0.25 \\times 0.1736 + 0.5 \\times 0.1157) = 99 \\times 20.0 \\times 0.0868 = 171.864 \\) L\n- CO₂ \\( = 171.864 \\times 2.6 = 446.8464 \\) kg\n\n**2. TT_BORROW_RP_0200_0250**\n\n- **Volume (Loose):** 1606.12 m³\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{1606.12}{25.0} \\rceil = 65 \\)\n- Fuel \\( F = 65 \\times 20.0 \\times 0.0868 = 112.84 \\) L\n- CO₂ \\( = 112.84 \\times 2.6 = 293.384 \\) kg\n\n**3. TT_BORROW_RP_0300_0350**\n\n- **Volume (Loose):** 8144.607 m³\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{8144.607}{25.0} \\rceil = 326 \\)\n- Fuel \\( F = 326 \\times 20.0 \\times 0.0868 = 565.936 \\) L\n- CO₂ \\( = 565.936 \\times 2.6 = 1471.4336 \\) kg\n\n**4. TT_BORROW_RP_0250_0300**\n\n- **Volume (Loose):** 9295.954 m³\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{9295.954}{25.0} \\rceil = 372 \\)\n- Fuel \\( F = 372 \\times 20.0 \\times 0.0868 = 645.696 \\) L\n- CO₂ \\( = 645.696 \\times 2.6 = 1678.8096 \\) kg\n\n### Internal Tasks\n\n**1. TT_INTERNAL_RP_0350_0395p24**\n\n- **Volume (Loose):** 99.264 m³\n- **Carrying Capacity:** 18.0 m³\n- **Roundtrip Distance:** 45.24 m\n- **Speed Loaded:** 4.0 m/s\n- **Speed Empty:** 8.0 m/s\n- **Fuel Rate:** 40.0 L/h\n- **Load Factor Loaded:** 0.4\n- **Load Factor Empty:** 0.75\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{99.264}{18.0} \\rceil = 6 \\)\n- One-way Distance \\( D = \\frac{45.24}{2} = 22.62 \\) m\n- Time Loaded \\( t_{\\text{loaded}} = \\frac{22.62}{4.0 \\times 3600} = 0.00157 \\) hours\n- Time Empty \\( t_{\\text{empty}} = \\frac{22.62}{8.0 \\times 3600} = 0.000785 \\) hours\n- Fuel \\( F = 6 \\times 40.0 \\times (0.4 \\times 0.00157 + 0.75 \\times 0.000785) = 6 \\times 40.0 \\times 0.00157 = 0.3768 \\) L\n- CO₂ \\( = 0.3768 \\times 2.6 = 0.97968 \\) kg\n\n**2. TT_INTERNAL_RP_0200_0250**\n\n- **Volume (Loose):** 7127.544 m³\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{7127.544}{18.0} \\rceil = 396 \\)\n- One-way Distance \\( D = \\frac{397.766}{2} = 198.883 \\) m\n- Time Loaded \\( t_{\\text{loaded}} = \\frac{198.883}{4.0 \\times 3600} = 0.0138 \\) hours\n- Time Empty \\( t_{\\text{empty}} = \\frac{198.883}{8.0 \\times 3600} = 0.0069 \\) hours\n- Fuel \\( F = 396 \\times 40.0 \\times (0.4 \\times 0.0138 + 0.75 \\times 0.0069) = 396 \\times 40.0 \\times 0.0138 = 218.592 \\) L\n- CO₂ \\( = 218.592 \\times 2.6 = 568.3392 \\) kg\n\n**3. TT_INTERNAL_RP_0100_0150**\n\n- **Volume (Loose):** 1268.229 m³\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{1268.229}{18.0} \\rceil = 71 \\)\n- One-way Distance \\( D = \\frac{57.146}{2} = 28.573 \\) m\n- Time Loaded \\( t_{\\text{loaded}} = \\frac{28.573}{4.0 \\times 3600} = 0.00198 \\) hours\n- Time Empty \\( t_{\\text{empty}} = \\frac{28.573}{8.0 \\times 3600} = 0.00099 \\) hours\n- Fuel \\( F = 71 \\times 40.0 \\times (0.4 \\times 0.00198 + 0.75 \\times 0.00099) = 71 \\times 40.0 \\times 0.00198 = 5.6232 \\) L\n- CO₂ \\( = 5.6232 \\times 2.6 = 14.62032 \\) kg\n\n**4. TT_INTERNAL_RP_0150_0200**\n\n- **Volume (Loose):** 3996.24 m³\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{3996.24}{18.0} \\rceil = 223 \\)\n- One-way Distance \\( D = \\frac{196.57}{2} = 98.285 \\) m\n- Time Loaded \\( t_{\\text{loaded}} = \\frac{98.285}{4.0 \\times 3600} = 0.00682 \\) hours\n- Time Empty \\( t_{\\text{empty}} = \\frac{98.285}{8.0 \\times 3600} = 0.00341 \\) hours\n- Fuel \\( F = 223 \\times 40.0 \\times (0.4 \\times 0.00682 + 0.75 \\times 0.00341) = 223 \\times 40.0 \\times 0.00682 = 60.832 \\) L\n- CO₂ \\( = 60.832 \\times 2.6 = 158.1632 \\) kg\n\n**5. TT_INTERNAL_RP_0050_0100**\n\n- **Volume (Loose):** 132.851 m³\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{132.851}{18.0} \\rceil = 8 \\)\n- One-way Distance \\( D = \\frac{50.0}{2} = 25.0 \\) m\n- Time Loaded \\( t_{\\text{loaded}} = \\frac{25.0}{4.0 \\times 3600} = 0.001736 \\) hours\n- Time Empty \\( t_{\\text{empty}} = \\frac{25.0}{8.0 \\times 3600} = 0.000868 \\) hours\n- Fuel \\( F = 8 \\times 40.0 \\times (0.4 \\times 0.001736 + 0.75 \\times 0.000868) = 8 \\times 40.0 \\times 0.001736 = 0.5568 \\) L\n- CO₂ \\( = 0.5568 \\times 2.6 = 1.44768 \\) kg\n\n**6. TT_INTERNAL_RP_0000_0050**\n\n- **Volume (Loose):** 220.624 m³\n\n**Calculations:**\n\n- Trips \\( N = \\lceil \\frac{220.624}{18.0} \\rceil = 13 \\)\n- One-way Distance \\( D = \\frac{50.0}{2} = 25.0 \\) m\n- Time Loaded \\( t_{\\text{loaded}} = \\frac{25.0}{4.0 \\times 3600} = 0.001736 \\) hours\n- Time Empty \\( t_{\\text{empty}} = \\frac{25.0}{8.0 \\times 3600} = 0.000868 \\) hours\n- Fuel \\( F = 13 \\times 40.0 \\times (0.4 \\times 0.001736 + 0.75 \\times 0.000868) = 13 \\times 40.0 \\times 0.001736 = 0.9048 \\) L\n- CO₂ \\( = 0.9048 \\times 2.6 = 2.35248 \\) kg\n\n### Summary\n\n**Borrow Tasks:**\n\n- TT_BORROW_RP_0350_0395p24: Fuel = 171.864 L, CO₂ = 446.8464 kg\n- TT_BORROW_RP_0200_0250: Fuel = 112.84 L, CO₂ = 293.384 kg\n- TT_BORROW_RP_0300_0350: Fuel = 565.936 L, CO₂ = 1471.4336 kg\n- TT_BORROW_RP_0250_0300: Fuel = 645.696 L, CO₂ = 1678.8096 kg\n\n**Internal Tasks:**\n\n- TT_INTERNAL_RP_0350_0395p24: Fuel = 0.3768 L, CO₂ = 0.97968 kg\n- TT_INTERNAL_RP_0200_0250: Fuel = 218.592 L, CO₂ = 568.3392 kg\n- TT_INTERNAL_RP_0100_0150: Fuel = 5.6232 L, CO₂ = 14.62032 kg\n- TT_INTERNAL_RP_0150_0200: Fuel = 60.832 L, CO₂ = 158.1632 kg\n- TT_INTERNAL_RP_0050_0100: Fuel = 0.5568 L, CO₂ = 1.44768 kg\n- TT_INTERNAL_RP_0000_0050: Fuel = 0.9048 L, CO₂ = 2.35248 kg",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Show transport fuel and CO₂ per task, separated by borrow and internal tasks.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18761,
+        "output_tokens": 2654,
+        "total_tokens": 21415,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_04fc4717356f196f006afd55e15c7887d0a2e30bb7a03d7801"
+        ],
+        "request_ids": [
+          "req_582d97a7d63b4891941cdd7125eabcdf"
+        ],
+        "request_seconds": [
+          16.8144
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 16.8172,
+  "non_db_s": 16.8172,
+  "ended": "2026-11-18T07:38:25+00:00"
+}

@@ -1,0 +1,110 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q58",
+  "category": "Robustness Queries",
+  "query": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:28:05+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The current transport CO2 emissions are 5.118 tonnes. \n\nReducing the round-trip haul distance by 120% is not feasible as it implies a negative distance. If you meant reducing it by a certain percentage, please clarify, and I can assist further.",
+  "structured_output": {
+    "raw_text": "The current transport CO2 emissions are 5.118 tonnes. \n\nReducing the round-trip haul distance by 120% is not feasible as it implies a negative distance. If you meant reducing it by a certain percentage, please clarify, and I can assist further."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the transport CO2 if the round-trip haul distance is reduced by 120%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0135,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.007070599996950477,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1232,
+        "output_tokens": 125,
+        "total_tokens": 1357,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_05200f6fa3b6dce4006afd53855f0487d08a333a4dceb5c991",
+          "resp_05200f6fa3b6dce4006afd5386d14c87d0a7b9fdf5763c8276",
+          "resp_05200f6fa3b6dce4006afd5388d2e087d0949dc675ac3e1203"
+        ],
+        "request_ids": [
+          "req_c3ae2068a83942baa82c819c99a9f012",
+          "req_a2fd94a801c34c5ab823368afe573a44",
+          "req_1edd98aacc054c23b2fcb71c9f012a65"
+        ],
+        "request_seconds": [
+          1.4511,
+          1.9804,
+          1.4465
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0071,
+  "max_turns_reached": false,
+  "latency_s": 4.8979,
+  "non_db_s": 4.8908,
+  "ended": "2026-11-18T07:28:10+00:00"
+}

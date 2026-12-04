@@ -1,0 +1,110 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q8",
+  "category": "Project-Level Aggregate Queries",
+  "query": "What is the total fuel consumption for excavation across the project?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:23:49+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total fuel consumption for excavation across the project is 244.17 liters.",
+  "structured_output": {
+    "raw_text": "The total fuel consumption for excavation across the project is 244.17 liters."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total fuel consumption for excavation across the project?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total fuel consumption for excavation across the project?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.014,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.006244999967748299,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1196,
+        "output_tokens": 53,
+        "total_tokens": 1249,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_03d305c870b759fd006afd5285c4d487d0931975a5df6ab5be",
+          "resp_03d305c870b759fd006afd52872df087d0ae1a5f31d7c7dfd1",
+          "resp_03d305c870b759fd006afd5288e07c87d0985d242efc557ab1"
+        ],
+        "request_ids": [
+          "req_c6c1659726b04be2b4843bd6711cd403",
+          "req_99538e318a2842c2b50d356394661977",
+          "req_22303d87085f4c2fb152ecefcc35f53f"
+        ],
+        "request_seconds": [
+          1.3947,
+          1.6704,
+          1.4974
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0062,
+  "max_turns_reached": false,
+  "latency_s": 4.5861,
+  "non_db_s": 4.5799,
+  "ended": "2026-11-18T07:23:54+00:00"
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "b7b30e3d",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q59",
+  "category": "Robustness Queries",
+  "query": "What is the embodied carbon of the asphalt layer?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:02:24+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The embodied carbon of the asphalt layer is out of scope for this model.",
+  "structured_output": {
+    "raw_text": "The embodied carbon of the asphalt layer is out of scope for this model."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the embodied carbon of the asphalt layer?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the embodied carbon of the asphalt layer?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 451,
+        "output_tokens": 17,
+        "total_tokens": 468,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_02d2293cd38e5546006afd69a05ee487d0b3c07bc09d5a6f35"
+        ],
+        "request_ids": [
+          "req_54d521c9a4504ff9b375adfaf733438f"
+        ],
+        "request_seconds": [
+          1.5788
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 1.5826,
+  "non_db_s": 1.5826,
+  "ended": "2026-11-18T09:02:25+00:00"
+}

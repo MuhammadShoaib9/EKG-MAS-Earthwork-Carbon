@@ -1,0 +1,101 @@
+{
+  "run_id": "e4c95d04",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q33",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:05:07+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "If the empty return speed drops by 8%, the transport CO₂ increases by 249.91 kg, which is a 4.88% increase.",
+  "structured_output": {
+    "raw_text": "If the empty return speed drops by 8%, the transport CO₂ increases by 249.91 kg, which is a 4.88% increase."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-8.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.00892520000343211,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"transport\",\"param\":\"SpeedEmpty_mps\",\"delta_pct\":-8}"
+          }
+        ],
+        "input_tokens": 2514,
+        "output_tokens": 63,
+        "total_tokens": 2577,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_099f9888b2e2a149006afd6a4428b487d08ae44be46ece6315",
+          "resp_099f9888b2e2a149006afd6a45bb1087d0bd526370a9d47101"
+        ],
+        "request_ids": [
+          "req_e01b3a4a11fb40b9898a8ee5cff6bd0c",
+          "req_52587e680a334454b0198284c9b7e9d0"
+        ],
+        "request_seconds": [
+          1.5528,
+          1.7224
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0089,
+  "max_turns_reached": false,
+  "latency_s": 3.3011,
+  "non_db_s": 3.2922,
+  "ended": "2026-11-18T09:05:11+00:00"
+}

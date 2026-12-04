@@ -1,0 +1,102 @@
+{
+  "run_id": "e4c95d04",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q16",
+  "category": "Disaggregated Breakdown Queries",
+  "query": "Show excavation fuel and CO₂ per task.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:03:50+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Here is the breakdown of excavation fuel and CO₂ emissions per task:\n\n1. **RP_0000_0050**\n   - Task: EXC_RP_0000_0050\n   - Fuel: 136.69 L\n   - CO₂: 355.4 kg\n\n2. **RP_0050_0100**\n   - Task: EXC_RP_0050_0100\n   - Fuel: 83.18 L\n   - CO₂: 216.28 kg\n\n3. **RP_0100_0150**\n   - Task: EXC_RP_0100_0150\n   - Fuel: 20.66 L\n   - CO₂: 53.72 kg\n\n4. **RP_0150_0200**\n   - Task: EXC_RP_0150_0200\n   - Fuel: 1.74 L\n   - CO₂: 4.52 kg\n\n5. **RP_0200_0250**\n   - Task: EXC_RP_0200_0250\n   - Fuel: 0.01 L\n   - CO₂: 0.03 kg\n\n6. **RP_0250_0300**\n   - Task: EXC_RP_0250_0300\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n7. **RP_0300_0350**\n   - Task: EXC_RP_0300_0350\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n8. **RP_0350_0395p24**\n   - Task: EXC_RP_0350_0395p24\n   - Fuel: 1.89 L\n   - CO₂: 4.91 kg\n\nTotal excavation fuel consumption is 244.17 L, and total CO₂ emissions are 634.85 kg.",
+  "structured_output": {
+    "raw_text": "Here is the breakdown of excavation fuel and CO₂ emissions per task:\n\n1. **RP_0000_0050**\n   - Task: EXC_RP_0000_0050\n   - Fuel: 136.69 L\n   - CO₂: 355.4 kg\n\n2. **RP_0050_0100**\n   - Task: EXC_RP_0050_0100\n   - Fuel: 83.18 L\n   - CO₂: 216.28 kg\n\n3. **RP_0100_0150**\n   - Task: EXC_RP_0100_0150\n   - Fuel: 20.66 L\n   - CO₂: 53.72 kg\n\n4. **RP_0150_0200**\n   - Task: EXC_RP_0150_0200\n   - Fuel: 1.74 L\n   - CO₂: 4.52 kg\n\n5. **RP_0200_0250**\n   - Task: EXC_RP_0200_0250\n   - Fuel: 0.01 L\n   - CO₂: 0.03 kg\n\n6. **RP_0250_0300**\n   - Task: EXC_RP_0250_0300\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n7. **RP_0300_0350**\n   - Task: EXC_RP_0300_0350\n   - Fuel: 0.0 L\n   - CO₂: 0.0 kg\n\n8. **RP_0350_0395p24**\n   - Task: EXC_RP_0350_0395p24\n   - Fuel: 1.89 L\n   - CO₂: 4.91 kg\n\nTotal excavation fuel consumption is 244.17 L, and total CO₂ emissions are 634.85 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Show excavation fuel and CO₂ per task.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "Show excavation fuel and CO₂ per task.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'by_task'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0172,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 2,
+    "cypher_seconds": 0.0068962999794166535,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"by_task\"}"
+          }
+        ],
+        "input_tokens": 3067,
+        "output_tokens": 439,
+        "total_tokens": 3506,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0eb24b769cb52943006afd69f73df087d08496954adebf8744",
+          "resp_0eb24b769cb52943006afd69f8d8a887d08ad9c218837a7c6d"
+        ],
+        "request_ids": [
+          "req_8a9abbe00a4d4cdaa25baa635f437dab",
+          "req_30e168691d8a4d4184893f1618cfa056"
+        ],
+        "request_seconds": [
+          1.563,
+          3.9168
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 2,
+  "cypher_s": 0.0069,
+  "max_turns_reached": false,
+  "latency_s": 5.5067,
+  "non_db_s": 5.4998,
+  "ended": "2026-11-18T09:03:56+00:00"
+}

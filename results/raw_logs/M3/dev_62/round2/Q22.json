@@ -1,0 +1,106 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q22",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare borrow hauling vs internal hauling emissions.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:25:16+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "Correction: The comparison of emissions is between transport and the combined compaction and excavation stages, not specifically between borrow hauling and internal hauling.\n\nThe transport stage, which includes both borrow and internal hauling, is the dominant source of emissions, contributing 76.9% of the total CO2 emissions. The combined compaction and excavation stages contribute the remaining 23.1%.\n\nIf you need a more detailed breakdown specifically between borrow and internal hauling, please let me know!",
+  "structured_output": {
+    "raw_text": "Correction: The comparison of emissions is between transport and the combined compaction and excavation stages, not specifically between borrow hauling and internal hauling.\n\nThe transport stage, which includes both borrow and internal hauling, is the dominant source of emissions, contributing 76.9% of the total CO2 emissions. The combined compaction and excavation stages contribute the remaining 23.1%.\n\nIf you need a more detailed breakdown specifically between borrow and internal hauling, please let me know!"
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Compare borrow hauling vs internal hauling emissions.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Compare borrow hauling vs internal hauling emissions.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0286,
+        "depth": 1
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0287,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.01343230000929907,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1107,
+        "output_tokens": 107,
+        "total_tokens": 1214,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_061bc051add4b8e5006afd52dc971c87d0b49aa5fb0832bf49",
+          "resp_061bc051add4b8e5006afd52de1db087d0887271bb10048b0b"
+        ],
+        "request_ids": [
+          "req_c9b689a3a01149a5b4c1f5a318a7460c",
+          "req_abf7c4b974684b08b328fc36b5f3c969"
+        ],
+        "request_seconds": [
+          1.4886,
+          3.1495
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0134,
+  "max_turns_reached": false,
+  "latency_s": 4.6712,
+  "non_db_s": 4.6578,
+  "ended": "2026-11-18T07:25:21+00:00"
+}

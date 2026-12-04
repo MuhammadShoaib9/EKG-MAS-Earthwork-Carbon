@@ -1,0 +1,33 @@
+{
+  "run_id": "a5279be5",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 1,
+  "settings": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0.0,
+    "max_tokens": 8192,
+    "max_turns": 10,
+    "repeats": 5
+  },
+  "config_file": {
+    "name": "M3",
+    "backend": "m1_v2",
+    "data": "graph",
+    "router": "off",
+    "splitter": "off",
+    "architecture": "no_supervisor",
+    "agents": "analyst entry agent + 4 specialists"
+  },
+  "python": "3.14.6",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "openai": "3.41.0",
+    "openai-agents": "0.24.0",
+    "neo4j": "6.4.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "started": "2026-11-18T03:58:32+00:00",
+  "ended": "2026-11-18T04:02:59+00:00"
+}

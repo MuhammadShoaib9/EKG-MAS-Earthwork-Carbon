@@ -1,0 +1,110 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q47",
+  "category": "Project-Level Aggregate Queries",
+  "query": "How many litres of diesel do the compactors burn in total?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:27:15+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The compactors burn a total of 347.37 litres of diesel.",
+  "structured_output": {
+    "raw_text": "The compactors burn a total of 347.37 litres of diesel."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How many litres of diesel do the compactors burn in total?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "How many litres of diesel do the compactors burn in total?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.011,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 3,
+    "cypher_seconds": 0.0060685999924317,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "CompactionAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "CompactionAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "CompactionAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1182,
+        "output_tokens": 50,
+        "total_tokens": 1232,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0ef07b9daf5fa0d4006afd5353419887d0a0905a7bfa84426a",
+          "resp_0ef07b9daf5fa0d4006afd5354f04c87d0b2651295be610a8c",
+          "resp_0ef07b9daf5fa0d4006afd53568fd887d085b43c2fef3b0e2b"
+        ],
+        "request_ids": [
+          "req_0d874584f4584bcfbdf4ce98fb8d2113",
+          "req_06e5838e6ed64a3d854303f71014257d",
+          "req_9faca702e0494a319214f1a96e2f166d"
+        ],
+        "request_seconds": [
+          1.6918,
+          1.6115,
+          1.6589
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 3,
+  "cypher_s": 0.0061,
+  "max_turns_reached": false,
+  "latency_s": 4.9797,
+  "non_db_s": 4.9736,
+  "ended": "2026-11-18T07:27:20+00:00"
+}

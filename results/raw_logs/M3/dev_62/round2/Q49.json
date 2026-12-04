@@ -1,0 +1,101 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q49",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which roadpart has the highest compaction fuel?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:27:22+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The road part with the highest compaction fuel is **RP_0250_0300**, with a fuel consumption of 93.33 liters.",
+  "structured_output": {
+    "raw_text": "The road part with the highest compaction fuel is **RP_0250_0300**, with a fuel consumption of 93.33 liters."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Which roadpart has the highest compaction fuel?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which roadpart has the highest compaction fuel?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "identify_hotspot_payload",
+        "args": [
+          "'compaction'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0308,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.01280550000956282,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "identify_hotspot",
+            "arguments": "{\"stage\":\"compaction\"}"
+          }
+        ],
+        "input_tokens": 1301,
+        "output_tokens": 50,
+        "total_tokens": 1351,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0886f2cb5b68e3a6006afd535b320487d0bf5f89619c008bd1",
+          "resp_0886f2cb5b68e3a6006afd535c86e087d0a11a1b71c15c702a"
+        ],
+        "request_ids": [
+          "req_42c1e61496a543f8b949a4b1598b312d",
+          "req_e285cbdce1c54996881415ab40bcb42d"
+        ],
+        "request_seconds": [
+          1.2982,
+          1.4474
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0128,
+  "max_turns_reached": false,
+  "latency_s": 2.7807,
+  "non_db_s": 2.7679,
+  "ended": "2026-11-18T07:27:25+00:00"
+}

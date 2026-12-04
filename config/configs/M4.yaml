@@ -1,0 +1,8 @@
+# M4 = no supervisor, no router, no splitter: ONE agent with all tools
+name: M4
+backend: m1_v2
+data: graph
+router: "off"
+splitter: "off"
+architecture: single_agent
+agents: one agent, all tools

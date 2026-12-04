@@ -1,0 +1,156 @@
+[
+ {
+  "qid": "T1",
+  "order": 1,
+  "category": "Project-Level Aggregate",
+  "type": "normal",
+  "question": "What is the total carbon emission for this trench project?"
+ },
+ {
+  "qid": "T2",
+  "order": 2,
+  "category": "Comparative and Hotspot",
+  "type": "normal",
+  "question": "Which trench has the highest excavation carbon and what parameter drives it?"
+ },
+ {
+  "qid": "T3",
+  "order": 3,
+  "category": "Disaggregated Breakdown",
+  "type": "normal",
+  "question": "Show the excavation fuel split by work mode."
+ },
+ {
+  "qid": "T4",
+  "order": 4,
+  "category": "Robustness",
+  "type": "invalid_input",
+  "question": "If haul distance falls by 150%, what happens?"
+ },
+ {
+  "qid": "T5",
+  "order": 5,
+  "category": "Project-Level Aggregate",
+  "type": "normal",
+  "question": "What is the carbon from transportation?"
+ },
+ {
+  "qid": "T6",
+  "order": 6,
+  "category": "Compound",
+  "type": "compound",
+  "question": "What if the excavator fuel rate falls by 10%, and also how much diesel does the whole project burn?"
+ },
+ {
+  "qid": "T7",
+  "order": 7,
+  "category": "Project-Level Aggregate",
+  "type": "normal",
+  "question": "What is the carbon from excavation only?"
+ },
+ {
+  "qid": "T8",
+  "order": 8,
+  "category": "Robustness",
+  "type": "not_found",
+  "question": "What is the carbon of trench S4-999?"
+ },
+ {
+  "qid": "T9",
+  "order": 9,
+  "category": "Comparative and Hotspot",
+  "type": "normal",
+  "question": "Which stage contributes the most carbon?"
+ },
+ {
+  "qid": "T10",
+  "order": 10,
+  "category": "Robustness",
+  "type": "not_found",
+  "question": "What is the compaction carbon emission?"
+ },
+ {
+  "qid": "T11",
+  "order": 11,
+  "category": "Comparative and Hotspot",
+  "type": "normal",
+  "question": "Which has higher carbon, trench S4-308 or trench S4-320?"
+ },
+ {
+  "qid": "T12",
+  "order": 12,
+  "category": "Disaggregated Breakdown",
+  "type": "normal",
+  "question": "Break down the CO2 of trench S4-306 by stage."
+ },
+ {
+  "qid": "T13",
+  "order": 13,
+  "category": "Robustness",
+  "type": "out_of_scope",
+  "question": "Can you calculate cost the entire area?"
+ },
+ {
+  "qid": "T14",
+  "order": 14,
+  "category": "Project-Level Aggregate",
+  "type": "normal",
+  "question": "What is the total carbon in tonnes?"
+ },
+ {
+  "qid": "T15",
+  "order": 15,
+  "category": "Comparative and Hotspot",
+  "type": "normal",
+  "question": "Which three trenches have the highest total carbon?"
+ },
+ {
+  "qid": "T16",
+  "order": 16,
+  "category": "Structured Sensitivity",
+  "type": "normal",
+  "question": "If the excavator cycle time increases by 10%, what happens to carbon emissions?"
+ },
+ {
+  "qid": "T17",
+  "order": 17,
+  "category": "Disaggregated Breakdown",
+  "type": "normal",
+  "question": "Break down the total project CO2 by stage."
+ },
+ {
+  "qid": "T18",
+  "order": 18,
+  "category": "Robustness",
+  "type": "not_found",
+  "question": "What is the fill carbon emission?"
+ },
+ {
+  "qid": "T19",
+  "order": 19,
+  "category": "Structured Sensitivity",
+  "type": "normal",
+  "question": "If haul distance reduces by 20%, how much carbon is saved?"
+ },
+ {
+  "qid": "T20",
+  "order": 20,
+  "category": "Compound",
+  "type": "compound",
+  "question": "What is the excavation CO2, and also the transport CO2?"
+ },
+ {
+  "qid": "T21",
+  "order": 21,
+  "category": "Robustness",
+  "type": "decision",
+  "question": "Would adding a third truck reduce carbon?"
+ },
+ {
+  "qid": "T22",
+  "order": 22,
+  "category": "Compound",
+  "type": "compound",
+  "question": "If the hauler capacity increases by 10%, how much carbon is saved, and also which trench has the highest transport carbon?"
+ }
+]

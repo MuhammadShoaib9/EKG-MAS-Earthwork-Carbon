@@ -1,0 +1,94 @@
+{
+  "run_id": "35f40256",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q37",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Assess the CO₂ benefit of improving compaction roller speed by 15%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:03:56+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"sensitivity\",\n  \"stage\": \"compaction\",\n  \"parameter\": \"Speed_kmh\",\n  \"change_pct\": 15.0,\n  \"delta_pct\": 15.0,\n  \"base_CO2_kg\": 903.16,\n  \"new_CO2_kg\": 785.36,\n  \"delta_CO2_kg\": -117.8,\n  \"impact_pct\": -13.04,\n  \"base_fuel_L\": 347.37,\n  \"new_fuel_L\": 302.06,\n  \"delta_fuel_L\": -45.31,\n  \"direction\": \"decrease\"\n}",
+  "structured_output": {
+    "type": "sensitivity",
+    "stage": "compaction",
+    "parameter": "Speed_kmh",
+    "change_pct": 15.0,
+    "delta_pct": 15.0,
+    "base_CO2_kg": 903.16,
+    "new_CO2_kg": 785.36,
+    "delta_CO2_kg": -117.8,
+    "impact_pct": -13.04,
+    "base_fuel_L": 347.37,
+    "new_fuel_L": 302.06,
+    "delta_fuel_L": -45.31,
+    "direction": "decrease"
+  },
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "run_sensitivity"
+  ],
+  "trace": {
+    "query": "Assess the CO₂ benefit of improving compaction roller speed by 15%.",
+    "detected_intents": [
+      "sensitivity"
+    ],
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "run_sensitivity"
+    ],
+    "parameters": {
+      "stage": "compaction",
+      "parameter": "Speed_kmh",
+      "delta_pct": 15.0
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Assess the CO₂ benefit of improving compaction roller speed by 15%.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "15.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.009551099967211485,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0096,
+  "max_turns_reached": false,
+  "latency_s": 0.0178,
+  "non_db_s": 0.0082,
+  "ended": "2026-11-18T08:03:56+00:00"
+}

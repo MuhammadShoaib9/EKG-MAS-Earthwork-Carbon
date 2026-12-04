@@ -1,0 +1,110 @@
+{
+  "run_id": "ee14be57",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q61",
+  "category": "Robustness Queries",
+  "query": "What is the excavation fuel consumption for RP_0250_0300?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T07:28:14+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The excavation fuel consumption for RP_0250_0300 is 0.0 liters, resulting in 0.0 kg of CO2 emissions.",
+  "structured_output": {
+    "raw_text": "The excavation fuel consumption for RP_0250_0300 is 0.0 liters, resulting in 0.0 kg of CO2 emissions."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the excavation fuel consumption for RP_0250_0300?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the excavation fuel consumption for RP_0250_0300?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'totals'",
+          "'RP_0250_0300'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0308,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.016715100005967543,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "ExcavationAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "ExcavationAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "ExcavationAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"road_part\":\"RP_0250_0300\"}"
+          }
+        ],
+        "input_tokens": 1210,
+        "output_tokens": 74,
+        "total_tokens": 1284,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0045bfb89d650e31006afd5390647887d084b21e69df108e2b",
+          "resp_0045bfb89d650e31006afd5392afc487d08b6f83a575c21598",
+          "resp_0045bfb89d650e31006afd5394829487d0a0037c7c5e77e634"
+        ],
+        "request_ids": [
+          "req_9b959068823b48e5996949b399be165f",
+          "req_ef49dfc3235d4c05a96b4c1b507048dd",
+          "req_39755289522e4aa5947177a705785e6c"
+        ],
+        "request_seconds": [
+          3.6021,
+          1.7749,
+          1.4389
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0167,
+  "max_turns_reached": false,
+  "latency_s": 6.8545,
+  "non_db_s": 6.8378,
+  "ended": "2026-11-18T07:28:21+00:00"
+}

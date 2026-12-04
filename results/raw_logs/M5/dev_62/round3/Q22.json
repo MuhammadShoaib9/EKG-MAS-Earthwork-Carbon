@@ -1,0 +1,82 @@
+{
+  "run_id": "e2520871",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q22",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare borrow hauling vs internal hauling emissions.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:15:30+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To compare borrow hauling vs internal hauling emissions, we need to calculate the CO2 emissions for each type of transport task using the provided equations and data from the IFC model extract.\n\n### Borrow Hauling Emissions\n\n**Tasks:**\n- TT_BORROW_RP_0350_0395p24\n- TT_BORROW_RP_0200_0250\n- TT_BORROW_RP_0300_0350\n- TT_BORROW_RP_0250_0300\n\n**Parameters for Articulated Dump Truck:**\n- CarryingCapacity_m3 = 25.0\n- FuelConsumptionRate_L_per_h = 20.0\n- SpeedLoaded_mps = 8.0\n- SpeedEmpty_mps = 12.0\n- LoadFactorLoaded = 0.25\n- LoadFactorEmpty = 0.5\n- BorrowPitRoundTripDistance_m = 10000.0\n- DieselEF_kgCO2_per_L = 2.6\n\n**Calculations:**\n\n1. **TT_BORROW_RP_0350_0395p24:**\n   - TransportVolume_Loose_m3 = 2466.595\n   - Trips N = ceil(2466.595 / 25.0) = 99\n   - One-way distance D = 10000 / 2 = 5000 m\n   - t_loaded = (5000 / 8.0) / 3600 = 0.1736 hours\n   - t_empty = (5000 / 12.0) / 3600 = 0.1157 hours\n   - Fuel F = 99 * 20.0 * (0.25 * 0.1736 + 0.5 * 0.1157) = 99 * 20.0 * (0.0434 + 0.0579) = 199.8 L\n   - CO2 = 199.8 * 2.6 = 519.48 kg\n\n2. **TT_BORROW_RP_0200_0250:**\n   - TransportVolume_Loose_m3 = 1606.12\n   - Trips N = ceil(1606.12 / 25.0) = 65\n   - Fuel F = 65 * 20.0 * (0.0434 + 0.0579) = 131.0 L\n   - CO2 = 131.0 * 2.6 = 340.6 kg\n\n3. **TT_BORROW_RP_0300_0350:**\n   - TransportVolume_Loose_m3 = 8144.607\n   - Trips N = ceil(8144.607 / 25.0) = 326\n   - Fuel F = 326 * 20.0 * (0.0434 + 0.0579) = 656.4 L\n   - CO2 = 656.4 * 2.6 = 1707.64 kg\n\n4. **TT_BORROW_RP_0250_0300:**\n   - TransportVolume_Loose_m3 = 9295.954\n   - Trips N = ceil(9295.954 / 25.0) = 372\n   - Fuel F = 372 * 20.0 * (0.0434 + 0.0579) = 748.8 L\n   - CO2 = 748.8 * 2.6 = 1946.88 kg\n\n**Total Borrow Hauling CO2 = 519.48 + 340.6 + 1707.64 + 1946.88 = 4514.6 kg**\n\n### Internal Hauling Emissions\n\n**Tasks:**\n- TT_INTERNAL_RP_0350_0395p24\n- TT_INTERNAL_RP_0200_0250\n- TT_INTERNAL_RP_0100_0150\n- TT_INTERNAL_RP_0150_0200\n- TT_INTERNAL_RP_0050_0100\n- TT_INTERNAL_RP_0000_0050\n\n**Parameters for Tractor Scraper:**\n- CarryingCapacity_m3 = 18.0\n- FuelConsumptionRate_L_per_h = 40.0\n- SpeedLoaded_mps = 4.0\n- SpeedEmpty_mps = 8.0\n- LoadFactorLoaded = 0.4\n- LoadFactorEmpty = 0.75\n\n**Calculations:**\n\n1. **TT_INTERNAL_RP_0350_0395p24:**\n   - TransportVolume_Loose_m3 = 99.264\n   - Trips N = ceil(99.264 / 18.0) = 6\n   - One-way distance D = 45.24 / 2 = 22.62 m\n   - t_loaded = (22.62 / 4.0) / 3600 = 0.00157 hours\n   - t_empty = (22.62 / 8.0) / 3600 = 0.00079 hours\n   - Fuel F = 6 * 40.0 * (0.4 * 0.00157 + 0.75 * 0.00079) = 0.38 L\n   - CO2 = 0.38 * 2.6 = 0.988 kg\n\n2. **TT_INTERNAL_RP_0200_0250:**\n   - TransportVolume_Loose_m3 = 7127.544\n   - Trips N = ceil(7127.544 / 18.0) = 396\n   - One-way distance D = 397.766 / 2 = 198.883 m\n   - t_loaded = (198.883 / 4.0) / 3600 = 0.0138 hours\n   - t_empty = (198.883 / 8.0) / 3600 = 0.0069 hours\n   - Fuel F = 396 * 40.0 * (0.4 * 0.0138 + 0.75 * 0.0069) = 218.16 L\n   - CO2 = 218.16 * 2.6 = 567.216 kg\n\n3. **TT_INTERNAL_RP_0100_0150:**\n   - TransportVolume_Loose_m3 = 1268.229\n   - Trips N = ceil(1268.229 / 18.0) = 71\n   - One-way distance D = 57.146 / 2 = 28.573 m\n   - t_loaded = (28.573 / 4.0) / 3600 = 0.00199 hours\n   - t_empty = (28.573 / 8.0) / 3600 = 0.00099 hours\n   - Fuel F = 71 * 40.0 * (0.4 * 0.00199 + 0.75 * 0.00099) = 4.51 L\n   - CO2 = 4.51 * 2.6 = 11.726 kg\n\n4. **TT_INTERNAL_RP_0150_0200:**\n   - TransportVolume_Loose_m3 = 3996.24\n   - Trips N = ceil(3996.24 / 18.0) = 223\n   - One-way distance D = 196.57 / 2 = 98.285 m\n   - t_loaded = (98.285 / 4.0) / 3600 = 0.00682 hours\n   - t_empty = (98.285 / 8.0) / 3600 = 0.00341 hours\n   - Fuel F = 223 * 40.0 * (0.4 * 0.00682 + 0.75 * 0.00341) = 61.52 L\n   - CO2 = 61.52 * 2.6 = 159.952 kg\n\n5. **TT_INTERNAL_RP_0050_0100:**\n   - TransportVolume_Loose_m3 = 132.851\n   - Trips N = ceil(132.851 / 18.0) = 8\n   - One-way distance D = 50.0 / 2 = 25.0 m\n   - t_loaded = (25.0 / 4.0) / 3600 = 0.00174 hours\n   - t_empty = (25.0 / 8.0) / 3600 = 0.00087 hours\n   - Fuel F = 8 * 40.0 * (0.4 * 0.00174 + 0.75 * 0.00087) = 0.51 L\n   - CO2 = 0.51 * 2.6 = 1.326 kg\n\n6. **TT_INTERNAL_RP_0000_0050:**\n   - TransportVolume_Loose_m3 = 220.624\n   - Trips N = ceil(220.624 / 18.0) = 13\n   - One-way distance D = 50.0 / 2 = 25.0 m\n   - t_loaded = (25.0 / 4.0) / 3600 = 0.00174 hours\n   - t_empty = (25.0 / 8.0) / 3600 = 0.00087 hours\n   - Fuel F = 13 * 40.0 * (0.4 * 0.00174 + 0.75 * 0.00087) = 0.83 L\n   - CO2 = 0.83 * 2.6 = 2.158 kg\n\n**Total Internal Hauling CO2 = 0.988 + 567.216 + 11.726 + 159.952 + 1.326 + 2.158 = 743.366 kg**\n\n### Comparison\n\n- **Borrow Hauling CO2 Emissions:** 4514.6 kg\n- **Internal Hauling CO2 Emissions:** 743.366 kg\n\nBorrow hauling results in significantly higher CO2 emissions compared to internal hauling.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Compare borrow hauling vs internal hauling emissions.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18753,
+        "output_tokens": 2182,
+        "total_tokens": 20935,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_08148a5f28488d48006afd6cb2512087d0ac6f0ac4a4479b31"
+        ],
+        "request_ids": [
+          "req_11289f2ce84a4fbda81c439e6d0a276d"
+        ],
+        "request_seconds": [
+          20.331
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 20.3346,
+  "non_db_s": 20.3346,
+  "ended": "2026-11-18T09:15:50+00:00"
+}

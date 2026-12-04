@@ -1,0 +1,109 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q32",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:02:11+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "A 12% increase in the loaded speed results in a 4.7% decrease in CO₂ emissions for the transport stage.",
+  "structured_output": {
+    "raw_text": "A 12% increase in the loaded speed results in a 4.7% decrease in CO₂ emissions for the transport stage."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "How sensitive is transport CO₂ to a 12% rise in loaded speed?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "12.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.012293600011616945,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "SensitivityAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "SensitivityAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "SensitivityAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"transport\",\"param\":\"SpeedLoaded_mps\",\"delta_pct\":12}"
+          }
+        ],
+        "input_tokens": 1918,
+        "output_tokens": 71,
+        "total_tokens": 1989,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_005008342dc058aa006afd1533d7e087d0b7ebe8b09c66064e",
+          "resp_005008342dc058aa006afd15357da087d09787db3f694267cf",
+          "resp_005008342dc058aa006afd1537f2ac87d092762c66f5a9df44"
+        ],
+        "request_ids": [
+          "req_1abca4f95a6f4cc3845b4206f27553ff",
+          "req_b8de28df16494d23bcfcfd386a88850b",
+          "req_2a9de28cbf3f4c40b51d3f49076cc8f6"
+        ],
+        "request_seconds": [
+          1.6476,
+          2.4274,
+          1.7937
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0123,
+  "max_turns_reached": false,
+  "latency_s": 5.9027,
+  "non_db_s": 5.8904,
+  "ended": "2026-11-18T03:02:17+00:00"
+}

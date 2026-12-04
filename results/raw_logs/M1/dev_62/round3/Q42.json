@@ -1,0 +1,348 @@
+{
+  "run_id": "35f40256",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q42",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:03:56+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"favourable_sweep\",\n  \"stage\": \"compaction\",\n  \"magnitude_pct\": 10.0,\n  \"ranking\": [\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"FuelRate_Lph\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 812.85,\n      \"delta_CO2_kg\": -90.32,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 312.63,\n      \"delta_fuel_L\": -34.74,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 1,\n      \"abs_delta_CO2_kg\": 90.32\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"Passes_N\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 812.85,\n      \"delta_CO2_kg\": -90.32,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 312.63,\n      \"delta_fuel_L\": -34.74,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 2,\n      \"abs_delta_CO2_kg\": 90.32\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"LF\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 812.85,\n      \"delta_CO2_kg\": -90.32,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 312.63,\n      \"delta_fuel_L\": -34.74,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 3,\n      \"abs_delta_CO2_kg\": 90.32\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"Speed_kmh\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 821.06,\n      \"delta_CO2_kg\": -82.11,\n      \"impact_pct\": -9.09,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 315.79,\n      \"delta_fuel_L\": -31.58,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 4,\n      \"abs_delta_CO2_kg\": 82.11\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"Width_m\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 821.06,\n      \"delta_CO2_kg\": -82.11,\n      \"impact_pct\": -9.09,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 315.79,\n      \"delta_fuel_L\": -31.58,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 5,\n      \"abs_delta_CO2_kg\": 82.11\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"Thickness_mm\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 821.06,\n      \"delta_CO2_kg\": -82.11,\n      \"impact_pct\": -9.09,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 315.79,\n      \"delta_fuel_L\": -31.58,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 6,\n      \"abs_delta_CO2_kg\": 82.11\n    }\n  ],\n  \"parameters_ranked_by_saving\": [\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"FuelRate_Lph\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 812.85,\n      \"delta_CO2_kg\": -90.32,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 312.63,\n      \"delta_fuel_L\": -34.74,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 1,\n      \"abs_delta_CO2_kg\": 90.32\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"Passes_N\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 812.85,\n      \"delta_CO2_kg\": -90.32,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 312.63,\n      \"delta_fuel_L\": -34.74,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 2,\n      \"abs_delta_CO2_kg\": 90.32\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"LF\",\n      \"change_pct\": -10.0,\n      \"delta_pct\": -10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 812.85,\n      \"delta_CO2_kg\": -90.32,\n      \"impact_pct\": -10.0,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 312.63,\n      \"delta_fuel_L\": -34.74,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 3,\n      \"abs_delta_CO2_kg\": 90.32\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"Speed_kmh\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 821.06,\n      \"delta_CO2_kg\": -82.11,\n      \"impact_pct\": -9.09,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 315.79,\n      \"delta_fuel_L\": -31.58,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 4,\n      \"abs_delta_CO2_kg\": 82.11\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"Width_m\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 821.06,\n      \"delta_CO2_kg\": -82.11,\n      \"impact_pct\": -9.09,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 315.79,\n      \"delta_fuel_L\": -31.58,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 5,\n      \"abs_delta_CO2_kg\": 82.11\n    },\n    {\n      \"type\": \"sensitivity\",\n      \"stage\": \"compaction\",\n      \"parameter\": \"Thickness_mm\",\n      \"change_pct\": 10.0,\n      \"delta_pct\": 10.0,\n      \"base_CO2_kg\": 903.16,\n      \"new_CO2_kg\": 821.06,\n      \"delta_CO2_kg\": -82.11,\n      \"impact_pct\": -9.09,\n      \"base_fuel_L\": 347.37,\n      \"new_fuel_L\": 315.79,\n      \"delta_fuel_L\": -31.58,\n      \"direction\": \"decrease\",\n      \"impact_rank\": 6,\n      \"abs_delta_CO2_kg\": 82.11\n    }\n  ],\n  \"best_parameter\": \"FuelRate_Lph\",\n  \"best_saving_CO2_kg\": 90.32\n}",
+  "structured_output": {
+    "type": "favourable_sweep",
+    "stage": "compaction",
+    "magnitude_pct": 10.0,
+    "ranking": [
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "FuelRate_Lph",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 812.85,
+        "delta_CO2_kg": -90.32,
+        "impact_pct": -10.0,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 312.63,
+        "delta_fuel_L": -34.74,
+        "direction": "decrease",
+        "impact_rank": 1,
+        "abs_delta_CO2_kg": 90.32
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "Passes_N",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 812.85,
+        "delta_CO2_kg": -90.32,
+        "impact_pct": -10.0,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 312.63,
+        "delta_fuel_L": -34.74,
+        "direction": "decrease",
+        "impact_rank": 2,
+        "abs_delta_CO2_kg": 90.32
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "LF",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 812.85,
+        "delta_CO2_kg": -90.32,
+        "impact_pct": -10.0,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 312.63,
+        "delta_fuel_L": -34.74,
+        "direction": "decrease",
+        "impact_rank": 3,
+        "abs_delta_CO2_kg": 90.32
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "Speed_kmh",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 821.06,
+        "delta_CO2_kg": -82.11,
+        "impact_pct": -9.09,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 315.79,
+        "delta_fuel_L": -31.58,
+        "direction": "decrease",
+        "impact_rank": 4,
+        "abs_delta_CO2_kg": 82.11
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "Width_m",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 821.06,
+        "delta_CO2_kg": -82.11,
+        "impact_pct": -9.09,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 315.79,
+        "delta_fuel_L": -31.58,
+        "direction": "decrease",
+        "impact_rank": 5,
+        "abs_delta_CO2_kg": 82.11
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "Thickness_mm",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 821.06,
+        "delta_CO2_kg": -82.11,
+        "impact_pct": -9.09,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 315.79,
+        "delta_fuel_L": -31.58,
+        "direction": "decrease",
+        "impact_rank": 6,
+        "abs_delta_CO2_kg": 82.11
+      }
+    ],
+    "parameters_ranked_by_saving": [
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "FuelRate_Lph",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 812.85,
+        "delta_CO2_kg": -90.32,
+        "impact_pct": -10.0,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 312.63,
+        "delta_fuel_L": -34.74,
+        "direction": "decrease",
+        "impact_rank": 1,
+        "abs_delta_CO2_kg": 90.32
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "Passes_N",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 812.85,
+        "delta_CO2_kg": -90.32,
+        "impact_pct": -10.0,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 312.63,
+        "delta_fuel_L": -34.74,
+        "direction": "decrease",
+        "impact_rank": 2,
+        "abs_delta_CO2_kg": 90.32
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "LF",
+        "change_pct": -10.0,
+        "delta_pct": -10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 812.85,
+        "delta_CO2_kg": -90.32,
+        "impact_pct": -10.0,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 312.63,
+        "delta_fuel_L": -34.74,
+        "direction": "decrease",
+        "impact_rank": 3,
+        "abs_delta_CO2_kg": 90.32
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "Speed_kmh",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 821.06,
+        "delta_CO2_kg": -82.11,
+        "impact_pct": -9.09,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 315.79,
+        "delta_fuel_L": -31.58,
+        "direction": "decrease",
+        "impact_rank": 4,
+        "abs_delta_CO2_kg": 82.11
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "Width_m",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 821.06,
+        "delta_CO2_kg": -82.11,
+        "impact_pct": -9.09,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 315.79,
+        "delta_fuel_L": -31.58,
+        "direction": "decrease",
+        "impact_rank": 5,
+        "abs_delta_CO2_kg": 82.11
+      },
+      {
+        "type": "sensitivity",
+        "stage": "compaction",
+        "parameter": "Thickness_mm",
+        "change_pct": 10.0,
+        "delta_pct": 10.0,
+        "base_CO2_kg": 903.16,
+        "new_CO2_kg": 821.06,
+        "delta_CO2_kg": -82.11,
+        "impact_pct": -9.09,
+        "base_fuel_L": 347.37,
+        "new_fuel_L": 315.79,
+        "delta_fuel_L": -31.58,
+        "direction": "decrease",
+        "impact_rank": 6,
+        "abs_delta_CO2_kg": 82.11
+      }
+    ],
+    "best_parameter": "FuelRate_Lph",
+    "best_saving_CO2_kg": 90.32
+  },
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "run_sensitivity_sweep"
+  ],
+  "trace": {
+    "query": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+    "detected_intents": [
+      "sensitivity_sweep"
+    ],
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "run_sensitivity_sweep"
+    ],
+    "parameters": {
+      "stage": "compaction",
+      "delta_pct": 10.0
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which single compaction parameter, when improved by 10%, yields the greatest CO₂ saving?",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "_invalid_change",
+        "args": [
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 1
+      },
+      {
+        "name": "favourable_sweep_payload",
+        "args": [
+          "'compaction'",
+          "10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0833,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 24,
+    "cypher_seconds": 0.038968499953625724,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 24,
+  "cypher_s": 0.039,
+  "max_turns_reached": false,
+  "latency_s": 0.0836,
+  "non_db_s": 0.0446,
+  "ended": "2026-11-18T08:03:56+00:00"
+}

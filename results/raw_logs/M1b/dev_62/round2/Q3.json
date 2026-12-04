@@ -1,0 +1,122 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q3",
+  "category": "Project-Level Aggregate Queries",
+  "query": "How many litres of diesel does the whole project burn?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:26:31+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The entire project burns a total of 2,560.02 litres of diesel.",
+  "structured_output": {
+    "raw_text": "The entire project burns a total of 2,560.02 litres of diesel."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "How many litres of diesel does the whole project burn?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "How many litres of diesel does the whole project burn?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0034,
+        "depth": 0
+      },
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0288,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 8,
+    "cypher_seconds": 0.017120700009400025,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "AnalystAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "AnalystAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "AnalystAgent",
+            "name": "get_project_total_co2",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1979,
+        "output_tokens": 61,
+        "total_tokens": 2040,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_092b5b305772680e006afd45173fe887d0a77b92b3801f3cbe",
+          "resp_092b5b305772680e006afd45188e8887d0a922f847547a7f06",
+          "resp_092b5b305772680e006afd451a7d7887d09dc992d1e72b1681",
+          "resp_092b5b305772680e006afd451bdc3487d0a27e5991af3e1af7"
+        ],
+        "request_ids": [
+          "req_71546feef6bc4bd1aefff5ee1b46c45f",
+          "req_03a6dbb134054e309b3bd371b63b9610",
+          "req_ef31d82d279942f0bf75a4750d0e3df6",
+          "req_57e2bb291246409aabfcacf126ffe2d0"
+        ],
+        "request_seconds": [
+          1.3302,
+          1.9081,
+          1.3542,
+          1.3933
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 8,
+  "cypher_s": 0.0171,
+  "max_turns_reached": false,
+  "latency_s": 6.03,
+  "non_db_s": 6.0129,
+  "ended": "2026-11-18T06:26:37+00:00"
+}

@@ -1,0 +1,102 @@
+{
+  "run_id": "e4c95d04",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q61",
+  "category": "Robustness Queries",
+  "query": "What is the excavation fuel consumption for RP_0250_0300?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:06:43+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The excavation fuel consumption for road part RP_0250_0300 is 0.0 liters.",
+  "structured_output": {
+    "raw_text": "The excavation fuel consumption for road part RP_0250_0300 is 0.0 liters."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the excavation fuel consumption for RP_0250_0300?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "What is the excavation fuel consumption for RP_0250_0300?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'totals'",
+          "'RP_0250_0300'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0282,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.015130999992834404,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"road_part\":\"RP_0250_0300\"}"
+          }
+        ],
+        "input_tokens": 2446,
+        "output_tokens": 49,
+        "total_tokens": 2495,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_03ba8cb796e48c12006afd6aa37a2c87d0b88fa6f31e800dd9",
+          "resp_03ba8cb796e48c12006afd6aa5190887d0b6a6e496ab09cf49"
+        ],
+        "request_ids": [
+          "req_56cd264e10924d22837e37d8e0033ade",
+          "req_8da6e1f0a867401ba61c60a78fbf7ecf"
+        ],
+        "request_seconds": [
+          1.5932,
+          1.4755
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0151,
+  "max_turns_reached": false,
+  "latency_s": 3.1063,
+  "non_db_s": 3.0912,
+  "ended": "2026-11-18T09:06:46+00:00"
+}

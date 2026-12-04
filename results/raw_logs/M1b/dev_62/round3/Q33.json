@@ -1,0 +1,125 @@
+{
+  "run_id": "51835bf7",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q33",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:07:45+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "To determine the change in transport CO₂ due to an 8% drop in empty return speed, we would need to adjust the model parameters and recalculate. However, this specific scenario is out of scope for the current model, as it does not directly account for speed variations.",
+  "structured_output": {
+    "raw_text": "To determine the change in transport CO₂ due to an 8% drop in empty return speed, we would need to adjust the model parameters and recalculate. However, this specific scenario is out of scope for the current model, as it does not directly account for speed variations."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "By how much does transport CO₂ change if the empty return speed drops 8%?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "validate_graph_readiness_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0025,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0137,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.010704399988753721,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 4,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "EarthworkSupervisor",
+            "name": "validate_graph_readiness",
+            "arguments": "{}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          }
+        ],
+        "input_tokens": 1874,
+        "output_tokens": 102,
+        "total_tokens": 1976,
+        "requests": 4,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0b9fe89953d9fe09006afd5cd1b5b487d0890edc9b2d0fbfaa",
+          "resp_0b9fe89953d9fe09006afd5cd30ae087d08e92c70b86661b93",
+          "resp_0b9fe89953d9fe09006afd5cd46bc487d0b25000d15f9af20b",
+          "resp_0b9fe89953d9fe09006afd5cd5d3f087d0922cef2b7a5a7602"
+        ],
+        "request_ids": [
+          "req_93eb170c8ea34e418d76a65a5259937f",
+          "req_f4854bdc9431461b8a3f671f16f7b070",
+          "req_e14f4b9e7c95476e98b3f460d534c5fa",
+          "req_22e61076618740d6817d15366250252e"
+        ],
+        "request_seconds": [
+          1.3137,
+          1.3873,
+          1.3818,
+          1.87
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0107,
+  "max_turns_reached": false,
+  "latency_s": 5.977,
+  "non_db_s": 5.9663,
+  "ended": "2026-11-18T08:07:51+00:00"
+}

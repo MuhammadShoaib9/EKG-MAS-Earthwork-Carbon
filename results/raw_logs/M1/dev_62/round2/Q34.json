@@ -1,0 +1,94 @@
+{
+  "run_id": "215e2ca4",
+  "config": "M1",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q34",
+  "category": "Structured Sensitivity Analysis Queries",
+  "query": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:25:50+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "{\n  \"type\": \"sensitivity\",\n  \"stage\": \"transport\",\n  \"parameter\": \"LF_Loaded\",\n  \"change_pct\": 20.0,\n  \"delta_pct\": 20.0,\n  \"base_CO2_kg\": 5118.02,\n  \"new_CO2_kg\": 5566.84,\n  \"delta_CO2_kg\": 448.82,\n  \"impact_pct\": 8.77,\n  \"base_fuel_L\": 1968.47,\n  \"new_fuel_L\": 2141.09,\n  \"delta_fuel_L\": 172.62,\n  \"direction\": \"increase\"\n}",
+  "structured_output": {
+    "type": "sensitivity",
+    "stage": "transport",
+    "parameter": "LF_Loaded",
+    "change_pct": 20.0,
+    "delta_pct": 20.0,
+    "base_CO2_kg": 5118.02,
+    "new_CO2_kg": 5566.84,
+    "delta_CO2_kg": 448.82,
+    "impact_pct": 8.77,
+    "base_fuel_L": 1968.47,
+    "new_fuel_L": 2141.09,
+    "delta_fuel_L": 172.62,
+    "direction": "increase"
+  },
+  "routed_agents_legacy_inferred": [
+    "SensitivityAgent"
+  ],
+  "functions_called_legacy_inferred": [
+    "run_sensitivity"
+  ],
+  "trace": {
+    "query": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+    "detected_intents": [
+      "sensitivity"
+    ],
+    "routed_agents": [
+      "SensitivityAgent"
+    ],
+    "functions_called": [
+      "run_sensitivity"
+    ],
+    "parameters": {
+      "stage": "transport",
+      "parameter": "LF_Loaded",
+      "delta_pct": 20.0
+    },
+    "notes": []
+  },
+  "fallback_llm_used": false,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": true,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Quantify the CO₂ impact of raising the transport loaded load factor by 20%.",
+        "path": "deterministic_router"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "20.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.009348500025225803,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0093,
+  "max_turns_reached": false,
+  "latency_s": 0.0195,
+  "non_db_s": 0.0102,
+  "ended": "2026-11-18T06:25:50+00:00"
+}

@@ -1,0 +1,125 @@
+{
+  "run_id": "78799046",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 2,
+  "qid": "Q28",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T06:29:54+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total borrow hauling fuel consumption is 1745.95 liters, while the total internal scraper fuel consumption is 222.52 liters.",
+  "structured_output": {
+    "raw_text": "The total borrow hauling fuel consumption is 1745.95 liters, while the total internal scraper fuel consumption is 222.52 liters."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Compare total borrow hauling fuel consumption vs total internal scraper fuel consumption.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'internal_vs_borrow'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0296,
+        "depth": 0
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'internal_vs_borrow'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0303,
+        "depth": 1
+      }
+    ],
+    "cypher_calls": 4,
+    "cypher_seconds": 0.021524500014493242,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"internal_vs_borrow\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"internal_vs_borrow\"}"
+          }
+        ],
+        "input_tokens": 1247,
+        "output_tokens": 130,
+        "total_tokens": 1377,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_04c14b731c6dc0b5006afd45e2847087d0ab00b60f723e6d08",
+          "resp_04c14b731c6dc0b5006afd45e42dbc87d0afebf581c7ffd002",
+          "resp_04c14b731c6dc0b5006afd45e6e17487d0a6e85d63c17f81bc"
+        ],
+        "request_ids": [
+          "req_eb133df163a8415793a4049824b4fb6a",
+          "req_1702fa93d02d4c678d2cb885908b047e",
+          "req_62e5cca86c4a4c628a0a763fe22d1237"
+        ],
+        "request_seconds": [
+          1.6672,
+          2.6725,
+          1.5992
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 4,
+  "cypher_s": 0.0215,
+  "max_turns_reached": false,
+  "latency_s": 5.9755,
+  "non_db_s": 5.954,
+  "ended": "2026-11-18T06:30:00+00:00"
+}

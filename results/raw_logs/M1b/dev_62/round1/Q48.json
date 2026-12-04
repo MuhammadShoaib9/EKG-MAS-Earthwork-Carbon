@@ -1,0 +1,109 @@
+{
+  "run_id": "b1915613",
+  "config": "M1b",
+  "queryset": "dev_62",
+  "round": 1,
+  "qid": "Q48",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which road section drives most of the hauling emissions?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T03:03:40+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The road section driving most of the hauling emissions is **RP_0250_0300**, with 1959.03 kg of CO2 emissions and 753.47 liters of fuel used.",
+  "structured_output": {
+    "raw_text": "The road section driving most of the hauling emissions is **RP_0250_0300**, with 1959.03 kg of CO2 emissions and 753.47 liters of fuel used."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Which road section drives most of the hauling emissions?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "rule_llm",
+      "router": false,
+      "architecture": "supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which road section drives most of the hauling emissions?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "identify_hotspot_payload",
+        "args": [
+          "'transport'"
+        ],
+        "kwargs": {},
+        "seconds": 0.0332,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.016270499967504293,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "AnalystAgent",
+        "handoffs": [
+          {
+            "from": "EarthworkSupervisor",
+            "to": "AnalystAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "identify_hotspot",
+            "arguments": "{\"stage\":\"transport\"}"
+          }
+        ],
+        "input_tokens": 1361,
+        "output_tokens": 74,
+        "total_tokens": 1435,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_0d3a71c99cfe2fa8006afd158c635c87d0862ea130f2226b60",
+          "resp_0d3a71c99cfe2fa8006afd158df3f087d0a072dfd2b29c4dc0",
+          "resp_0d3a71c99cfe2fa8006afd158f8f8487d0a728321d8686ae34"
+        ],
+        "request_ids": [
+          "req_986ffaad8375486e913f0567261a5be9",
+          "req_fcbb1aaa49344918a0f2093d34c141fc",
+          "req_0a0475a8634c4f51a12e4c6fc8d5e7f2"
+        ],
+        "request_seconds": [
+          1.5482,
+          1.5823,
+          1.789
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0163,
+  "max_turns_reached": false,
+  "latency_s": 4.9591,
+  "non_db_s": 4.9428,
+  "ended": "2026-11-18T03:03:45+00:00"
+}

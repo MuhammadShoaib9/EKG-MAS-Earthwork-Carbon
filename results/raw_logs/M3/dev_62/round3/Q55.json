@@ -1,0 +1,125 @@
+{
+  "run_id": "b7b30e3d",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q55",
+  "category": "Compound Queries",
+  "query": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance is cut by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:02:06+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total transport CO2 is 5.118 tonnes. \n\nRegarding the total compaction CO2 and total excavation CO2, these are out of scope for the current model. \n\nAs for the change in transport CO2 if the round-trip haul distance is cut by 10%, this specific scenario isn't directly modeled, so I can't provide a number for that change.",
+  "structured_output": {
+    "raw_text": "The total transport CO2 is 5.118 tonnes. \n\nRegarding the total compaction CO2 and total excavation CO2, these are out of scope for the current model. \n\nAs for the change in transport CO2 if the round-trip haul distance is cut by 10%, this specific scenario isn't directly modeled, so I can't provide a number for that change."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance is cut by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'by_mode'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0284,
+        "depth": 1
+      },
+      {
+        "name": "calculate_transport_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.0291,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 6,
+    "cypher_seconds": 0.03216299993800931,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 3,
+        "final_agent": "TransportAgent",
+        "handoffs": [
+          {
+            "from": "AnalystAgent",
+            "to": "TransportAgent"
+          }
+        ],
+        "tool_calls": [
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          },
+          {
+            "agent": "TransportAgent",
+            "name": "calculate_transport_co2",
+            "arguments": "{\"output\":\"by_mode\"}"
+          }
+        ],
+        "input_tokens": 1445,
+        "output_tokens": 187,
+        "total_tokens": 1632,
+        "requests": 3,
+        "model_returned": null,
+        "response_ids": [
+          "resp_002dea91c40625d9006afd698e5cdc87d09a12a1c912962090",
+          "resp_002dea91c40625d9006afd699015d087d09fa3ca97d45afc5a",
+          "resp_002dea91c40625d9006afd6991bfc887d0bbb58462607e63a0"
+        ],
+        "request_ids": [
+          "req_bde11c8ee75a45539b7e14f54946b13d",
+          "req_a153a187ea274d0da11c2c08d3f37e5c",
+          "req_02d5038092534fc4855d4e82470ed0cf"
+        ],
+        "request_seconds": [
+          1.7417,
+          1.626,
+          2.274
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 6,
+  "cypher_s": 0.0322,
+  "max_turns_reached": false,
+  "latency_s": 5.6794,
+  "non_db_s": 5.6472,
+  "ended": "2026-11-18T09:02:11+00:00"
+}

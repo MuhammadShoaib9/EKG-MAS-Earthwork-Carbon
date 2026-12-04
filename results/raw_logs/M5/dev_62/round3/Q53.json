@@ -1,0 +1,82 @@
+{
+  "run_id": "e2520871",
+  "config": "M5",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q53",
+  "category": "Compound Queries",
+  "query": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:22:02+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "### Excavation Fuel Calculation\n\n**Parameters:**\n- **Excavator:** Medium-size excavator\n- **Fuel Consumption Rate:** 39.7 L/h\n- **Load Factor (LF):** 0.51\n- **Mode Times:**\n  - Idle: 25%\n  - Move: 15%\n  - Work: 60%\n- **Mode Powers:**\n  - Idle: 10%\n  - Move: 25%\n  - Work: 60%\n\n**Tasks and Volumes:**\n1. **EXC_RP_0350_0395p24:** 79.411 m³\n2. **EXC_RP_0200_0250:** 0.537 m³\n3. **EXC_RP_0100_0150:** 869.589 m³\n4. **EXC_RP_0150_0200:** 73.118 m³\n5. **EXC_RP_0050_0100:** 3500.662 m³\n6. **EXC_RP_0000_0050:** 5752.485 m³\n\n**Calculations:**\n\nFor each task, calculate the fuel consumption:\n\n- **Bucket Passes:** \\( \\text{cut\\_volume\\_bank} / \\text{bucket\\_capacity} \\)\n- **Work Hours:** \\( \\text{passes} \\times \\text{cycle\\_min} / 60 \\)\n- **Total Hours:** \\( \\text{work\\_hours} / (\\text{ModeTime\\_Work\\_pct} / 100) \\)\n- **Fuel for Each Mode:**\n  - Idle: \\( r \\times (\\text{ModePower\\_Idle\\_pct} / 100) \\times LF \\times \\text{total\\_hours} \\times (\\text{ModeTime\\_Idle\\_pct} / 100) \\)\n  - Move: \\( r \\times (\\text{ModePower\\_Move\\_pct} / 100) \\times LF \\times \\text{total\\_hours} \\times (\\text{ModeTime\\_Move\\_pct} / 100) \\)\n  - Work: \\( r \\times (\\text{ModePower\\_Work\\_pct} / 100) \\times LF \\times \\text{total\\_hours} \\times (\\text{ModeTime\\_Work\\_pct} / 100) \\)\n\n**Example Calculation for EXC_RP_0350_0395p24:**\n\n- **Bucket Passes:** \\( 79.411 / 3.2 = 24.816 \\)\n- **Work Hours:** \\( 24.816 \\times 0.32 / 60 = 0.132 \\)\n- **Total Hours:** \\( 0.132 / 0.6 = 0.22 \\)\n\n**Fuel:**\n- Idle: \\( 39.7 \\times 0.1 \\times 0.51 \\times 0.22 \\times 0.25 = 0.112 \\) L\n- Move: \\( 39.7 \\times 0.25 \\times 0.51 \\times 0.22 \\times 0.15 = 0.167 \\) L\n- Work: \\( 39.7 \\times 0.6 \\times 0.51 \\times 0.22 \\times 0.6 = 1.282 \\) L\n\n**Repeat for all tasks and sum up the fuel for each mode.**\n\n### Transport Fuel Calculation\n\n**Transport Tasks:**\n- **Internal Transport:** TractorScraper\n- **Borrow Transport:** ArticulatedDumpTruck\n\n**Parameters:**\n- **TractorScraper:**\n  - Capacity: 18 m³\n  - Fuel Rate: 40 L/h\n  - Speeds: Loaded 4 m/s, Empty 8 m/s\n  - Load Factors: Loaded 0.4, Empty 0.75\n\n- **ArticulatedDumpTruck:**\n  - Capacity: 25 m³\n  - Fuel Rate: 20 L/h\n  - Speeds: Loaded 8 m/s, Empty 12 m/s\n  - Load Factors: Loaded 0.25, Empty 0.5\n\n**Example Calculation for TT_INTERNAL_RP_0350_0395p24:**\n\n- **Volume Loose:** 99.264 m³\n- **Trips:** \\( \\lceil 99.264 / 18 \\rceil = 6 \\)\n- **One-way Distance:** 22.62 m\n- **Round-trip Distance:** 45.24 m\n\n**Time:**\n- Loaded: \\( (22.62 / 4) / 3600 = 0.00157 \\) hours\n- Empty: \\( (22.62 / 8) / 3600 = 0.00079 \\) hours\n\n**Fuel:**\n- Loaded: \\( 6 \\times 40 \\times 0.4 \\times 0.00157 = 0.151 \\) L\n- Empty: \\( 6 \\times 40 \\times 0.75 \\times 0.00079 = 0.142 \\) L\n\n**Repeat for all tasks and sum up the fuel.**\n\n### Total Transport Fuel\n\nSum the fuel for all transport tasks to get the total transport fuel for the project.",
+  "structured_output": {},
+  "routed_agents_legacy_inferred": [
+    "EarthworkAgent"
+  ],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "routed_agents": [
+      "EarthworkAgent"
+    ],
+    "functions_called": [],
+    "notes": [
+      "LLM only, IFC extract in the prompt, no tools."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_tools",
+      "data": "ifc_extract_in_prompt",
+      "extract_chars": 54796
+    },
+    "parts": [
+      {
+        "text": "Show excavation fuel split into idle, move and work modes, and also the total transport fuel for the project.",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [],
+    "cypher_calls": 0,
+    "cypher_seconds": 0.0,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 1,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [],
+        "input_tokens": 18767,
+        "output_tokens": 1143,
+        "total_tokens": 19910,
+        "requests": 1,
+        "model_returned": null,
+        "response_ids": [
+          "resp_059f3421b52f09b4006afd6e3b283887d0ad76f87b3b1c8c14"
+        ],
+        "request_ids": [
+          "req_2043207d398b4b5e8d9a39b91603b329"
+        ],
+        "request_seconds": [
+          9.3469
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 0,
+  "cypher_s": 0.0,
+  "max_turns_reached": false,
+  "latency_s": 9.3507,
+  "non_db_s": 9.3507,
+  "ended": "2026-11-18T09:22:12+00:00"
+}

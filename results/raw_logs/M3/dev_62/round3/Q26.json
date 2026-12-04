@@ -1,0 +1,106 @@
+{
+  "run_id": "b7b30e3d",
+  "config": "M3",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q26",
+  "category": "Comparative and Hotspot Identification Queries",
+  "query": "Which stage burns the least diesel?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T08:59:51+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The excavation stage burns the least diesel, with 244.17 liters.",
+  "structured_output": {
+    "raw_text": "The excavation stage burns the least diesel, with 244.17 liters."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "Which stage burns the least diesel?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "no_supervisor"
+    },
+    "parts": [
+      {
+        "text": "Which stage burns the least diesel?",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "project_total_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0455,
+        "depth": 1
+      },
+      {
+        "name": "compare_stages_payload",
+        "args": [],
+        "kwargs": {},
+        "seconds": 0.0456,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 7,
+    "cypher_seconds": 0.019500000023981556,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "AnalystAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "AnalystAgent",
+            "name": "compare_stages",
+            "arguments": "{}"
+          }
+        ],
+        "input_tokens": 1105,
+        "output_tokens": 29,
+        "total_tokens": 1134,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_05f0abe67434a1e2006afd6907932c87d08e0aee9268562b0d",
+          "resp_05f0abe67434a1e2006afd6908d94887d09cba152da7c1472e"
+        ],
+        "request_ids": [
+          "req_90d0cf3f7bae45fba65e40fcbee89916",
+          "req_4c29f22bbd49408193965c1c5ac02798"
+        ],
+        "request_seconds": [
+          1.2136,
+          1.5671
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 7,
+  "cypher_s": 0.0195,
+  "max_turns_reached": false,
+  "latency_s": 2.8322,
+  "non_db_s": 2.8127,
+  "ended": "2026-11-18T08:59:54+00:00"
+}

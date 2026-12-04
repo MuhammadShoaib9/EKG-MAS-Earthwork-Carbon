@@ -1,0 +1,131 @@
+{
+  "run_id": "e4c95d04",
+  "config": "M4",
+  "queryset": "dev_62",
+  "round": 3,
+  "qid": "Q55",
+  "category": "Compound Queries",
+  "query": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance is cut by 10%?",
+  "model_configured": "gpt-4o-2024-08-06",
+  "started": "2026-11-18T09:06:26+00:00",
+  "error": "",
+  "error_type": "",
+  "answer_text": "The total CO2 emissions are as follows:\n\n- **Compaction CO2**: 903.16 kg\n- **Excavation CO2**: 634.85 kg\n\nIf the round-trip haul distance is reduced by 10%, the transport CO2 emissions decrease by 511.8 kg.",
+  "structured_output": {
+    "raw_text": "The total CO2 emissions are as follows:\n\n- **Compaction CO2**: 903.16 kg\n- **Excavation CO2**: 634.85 kg\n\nIf the round-trip haul distance is reduced by 10%, the transport CO2 emissions decrease by 511.8 kg."
+  },
+  "routed_agents_legacy_inferred": [],
+  "functions_called_legacy_inferred": [],
+  "trace": {
+    "query": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance is cut by 10%?",
+    "detected_intents": [],
+    "routed_agents": [],
+    "functions_called": [],
+    "parameters": {},
+    "notes": [
+      "No trace rule matched output type: ",
+      "Fallback LLM supervisor path used."
+    ]
+  },
+  "fallback_llm_used": true,
+  "log": {
+    "settings": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "max_turns": 10,
+      "splitter": "off",
+      "router": false,
+      "architecture": "single_agent"
+    },
+    "parts": [
+      {
+        "text": "What is the total compaction CO2, the total excavation CO2, and the transport CO2 change if the round-trip haul distance",
+        "path": "llm_supervisor"
+      }
+    ],
+    "calls": [
+      {
+        "name": "_invalid_change",
+        "args": [
+          "-10.0"
+        ],
+        "kwargs": {},
+        "seconds": 0.0,
+        "depth": 2
+      },
+      {
+        "name": "calculate_excavation_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.029,
+        "depth": 1
+      },
+      {
+        "name": "calculate_compaction_payload",
+        "args": [
+          "'totals'",
+          "''"
+        ],
+        "kwargs": {},
+        "seconds": 0.032,
+        "depth": 0
+      }
+    ],
+    "cypher_calls": 10,
+    "cypher_seconds": 0.05357660003937781,
+    "splits": [],
+    "splitter_runs": [],
+    "llm_runs": [
+      {
+        "turns": 2,
+        "final_agent": "EarthworkAgent",
+        "handoffs": [],
+        "tool_calls": [
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_compaction_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          },
+          {
+            "agent": "EarthworkAgent",
+            "name": "calculate_excavation_co2",
+            "arguments": "{\"output\":\"totals\"}"
+          },
+          {
+            "agent": "EarthworkAgent",
+            "name": "run_sensitivity",
+            "arguments": "{\"stage\":\"transport\",\"param\":\"RoundTrip_m\",\"delta_pct\":-10}"
+          }
+        ],
+        "input_tokens": 2731,
+        "output_tokens": 146,
+        "total_tokens": 2877,
+        "requests": 2,
+        "model_returned": null,
+        "response_ids": [
+          "resp_089f0df1df27ca03006afd6a9328ec87d08a17127ebbe7592c",
+          "resp_089f0df1df27ca03006afd6a9534c087d0b50f9865a700f4d8"
+        ],
+        "request_ids": [
+          "req_cff9ccea0bb94b15bc32b32033c643f3",
+          "req_0e2bbda60a624d6f90457a1ae392b15a"
+        ],
+        "request_seconds": [
+          1.9959,
+          1.6433
+        ]
+      }
+    ],
+    "max_turns_reached": false
+  },
+  "cypher_calls": 10,
+  "cypher_s": 0.0536,
+  "max_turns_reached": false,
+  "latency_s": 3.6887,
+  "non_db_s": 3.6351,
+  "ended": "2026-11-18T09:06:30+00:00"
+}
