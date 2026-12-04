@@ -1,6 +1,6 @@
 # EKG-MAS: IFC-based earthwork knowledge graph and multi-agent LLM framework for carbon calculation
 
-Code, data and raw results for the article "IFC-Based Knowledge Graph-Augmented Multi-Agent LLM Framework" (Automation in Construction, revised submission).
+Code, data and raw results for the article "IFC-Based Knowledge Graph-Augmented Multi-Agent LLM Framework".
 
 The framework converts an enriched IFC4X3 earthwork model into a Neo4j knowledge graph and answers natural-language questions on the fuel use and CO2 emissions of excavation, transport and compaction. Query splitter, keyword router, LLM supervisor and five specialist agents call deterministic tools that read the graph with Cypher queries.
 
